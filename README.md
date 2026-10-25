@@ -2,7 +2,7 @@
 
 Hugo Extended + PaperMod，部署到 Cloudflare Pages。
 
-博客地址：https://junjie-blog-b6a.pages.dev/
+博客地址：https://buhaodeshiyehao.pages.dev/
 
 ## 本地预览
 
