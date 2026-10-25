@@ -1,0 +1,9 @@
+/public/
+/resources/_gen/
+/.hugo_build.lock
+/output/
+/.playwright-cli/
+/node_modules/
+/.wrangler/
+.env
+.env.*
