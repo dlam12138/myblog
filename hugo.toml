@@ -20,6 +20,9 @@ timeZone = "Asia/Shanghai"
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
 
+[params.assets]
+  favicon = "/favicon-32x32.png"
+
 [params.homeInfoParams]
   Title = "你好，欢迎来到我的博客 👋"
   Content = "一个记录生活、科研和各种折腾的小地方。"
