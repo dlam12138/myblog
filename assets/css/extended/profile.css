@@ -1,0 +1,17 @@
+/* Match PaperMod's simple profile landing page; crop only the displayed avatar. */
+body:has(.profile) {
+  background: var(--code-bg);
+}
+:root[data-theme="dark"] body:has(.profile) {
+  background: var(--theme);
+}
+.profile img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: 40% 35%;
+}
+.profile_inner > span {
+  max-width: 32em;
+  line-height: 1.8;
+}

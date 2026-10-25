@@ -24,9 +24,18 @@ timeZone = "Asia/Shanghai"
 [params.assets]
   favicon = "/favicon-32x32.png"
 
-[params.homeInfoParams]
-  Title = "你好，欢迎来到我的博客 👋"
-  Content = "一个记录生活、科研和各种折腾的小地方。"
+[params.profileMode]
+  enabled = true
+  title = "不好的事也好"
+  subtitle = "一个记录生活、科研和各种折腾的小地方。"
+  imageUrl = "/images/avatar.jpg"
+  imageTitle = "不好的事也好的头像"
+  imageWidth = 150
+  imageHeight = 150
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/dlam12138"
 
 [[menu.main]]
   name = "首页"
@@ -34,7 +43,7 @@ timeZone = "Asia/Shanghai"
   weight = 10
 
 [[menu.main]]
-  name = "日志"
+  name = "博客"
   url = "/posts/"
   weight = 20
 
