@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "https://junjie-blog-b6a.pages.dev/"
 locale = "zh-CN"
 defaultContentLanguage = "zh"
 title = "Junjie 的个人博客"
