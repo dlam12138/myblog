@@ -1,0 +1,35 @@
+{{ define "main" }}
+<article class="post-single photo-album">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{ with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+  </header>
+  {{ with .Content }}<div class="post-content md-content">{{ . }}</div>{{ end }}
+  {{ $photos := .Resources.ByType "image" }}
+  {{ if $photos }}
+  <p class="album-count">{{ len $photos }} 张照片 · 点击查看大图</p>
+  <div class="photo-grid">
+    {{ range $photos }}
+    {{ $thumbnail := . }}
+    {{ if in (slice "jpeg" "png" "webp") .MediaType.SubType }}
+      {{ if gt .Width 900 }}{{ $thumbnail = .Resize "900x webp q85" }}{{ end }}
+    {{ end }}
+    {{ $alt := .Params.alt | default .Params.caption | default "相册照片" }}
+    <figure class="photo-item">
+      <a class="photo-link" href="{{ .RelPermalink }}" aria-label="查看大图：{{ $alt }}">
+        <img src="{{ $thumbnail.RelPermalink }}" alt="{{ $alt }}" width="{{ $thumbnail.Width }}" height="{{ $thumbnail.Height }}" loading="lazy" decoding="async">
+      </a>
+      {{ with .Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+  {{ else }}
+  <div class="album-empty">
+    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="3"/><circle cx="18" cy="18" r="3"/><path d="m8 34 10-10 7 7 6-6 10 10"/></svg>
+    <h2>留一个位置，给下一次快门</h2>
+    <p>照片还在路上，想留下的瞬间会慢慢出现在这里。</p>
+  </div>
+  {{ end }}
+</article>
+{{ end }}

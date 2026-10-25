@@ -11,6 +11,7 @@ timeZone = "Asia/Shanghai"
   pagerSize = 10
 
 [params]
+  mainSections = ["posts"]
   env = "production"
   author = "不好的事也好"
   description = "记录生活、学习、科研与摄影"
@@ -46,3 +47,13 @@ timeZone = "Asia/Shanghai"
   name = "分类"
   url = "/categories/"
   weight = 40
+
+[[menu.main]]
+  name = "相册"
+  url = "/photos/"
+  weight = 50
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 60

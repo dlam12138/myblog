@@ -29,6 +29,26 @@ git commit -m "Add new diary"
 git push
 ```
 
+## 关于页与相册
+
+关于页直接编辑 `content/about.md`，把斜体提纲换成自己的文字即可。
+
+相册在 `/photos/`，独立于日志列表。把照片复制到 `content/photos/`（与 `index.md` 同级）即可显示，默认按文件名排序；可用 `001-xxx.jpg`、`002-xxx.jpg` 控制顺序。推荐上传压缩后的 JPG、PNG 或 WebP，避免超大的原图。点击缩略图会打开原图，浏览器返回即可回到相册。
+
+若要添加配文与图片描述，在 `content/photos/index.md` 的最后一个 `+++` **之前**添加下面内容，每张照片一组：
+
+```toml
+[[resources]]
+src = '001-sunset.jpg'
+[resources.params]
+alt = '傍晚的天空和远处的树影'
+caption = '那天回家路上的晚霞。'
+```
+
+`src` 必须与照片文件名一致；`alt` 描述照片内容，`caption` 是照片下方的配文。照片将公开可访问，上传前请自行去除不想公开的 GPS 等 EXIF 信息。
+
+本地预览满意后，和文章一样通过 Git 提交、推送发布。
+
 ## Cloudflare Pages
 
 - GitHub 仓库：`dlam12138/myblog`
