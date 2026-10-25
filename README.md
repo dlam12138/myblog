@@ -1,4 +1,4 @@
-# Junjie 的个人博客
+# 不好的事也好
 
 Hugo Extended + PaperMod，部署到 Cloudflare Pages。
 
