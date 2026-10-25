@@ -58,7 +58,7 @@ timeZone = "Asia/Shanghai"
   weight = 40
 
 [[menu.main]]
-  name = "相册"
+  name = "摄影"
   url = "/photos/"
   weight = 50
 

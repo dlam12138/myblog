@@ -29,25 +29,42 @@ git commit -m "Add new diary"
 git push
 ```
 
-## 关于页与相册
+## 关于页与摄影
 
 关于页直接编辑 `content/about.md`，把斜体提纲换成自己的文字即可。
 
-相册在 `/photos/`，独立于日志列表。把照片复制到 `content/photos/`（与 `index.md` 同级）即可显示，默认按文件名排序；可用 `001-xxx.jpg`、`002-xxx.jpg` 控制顺序。推荐上传压缩后的 JPG、PNG 或 WebP，避免超大的原图。点击缩略图会打开原图，浏览器返回即可回到相册。
+摄影页在 `/photos/`，按你指定的主题展示。主题可折叠，右侧时间线可以选择主题；手机上时间线改为顶部横向索引。照片保留原比例、横向拼成满宽的行，点击可查看原图。
 
-若要添加配文与图片描述，在 `content/photos/index.md` 的最后一个 `+++` **之前**添加下面内容，每张照片一组：
+将照片复制到 `content/photos/`（可按主题建立子文件夹）。在 `content/photos/index.md` 最后一个 `+++` **之前**添加主题与照片，例如：
 
 ```toml
-[[resources]]
-src = '001-sunset.jpg'
-[resources.params]
+[[exhibitions]]
+id = 'evening'                  # 唯一标识，用于时间线和链接，建议设定后不再改动
+title = '你的第一个主题'
+date = '2026.10'                # 也可以写成日期范围；不填则不显示日期
+description = '写下这组作品的背景或拍摄感受。' # 可省略
+
+[[exhibitions.photos]]
+src = 'evening/001-sunset.jpg'
 alt = '傍晚的天空和远处的树影'
 caption = '那天回家路上的晚霞。'
+
+[[exhibitions.photos]]
+src = 'evening/002-street.jpg'
+alt = '夕阳下的街道'
+
+[[exhibitions]]
+id = 'another-theme'
+title = '你的下一个主题'
+date = '2026.09'
+# 没添加照片的主题会显示“作品正在整理中”。
 ```
 
-`src` 必须与照片文件名一致；`alt` 描述照片内容，`caption` 是照片下方的配文。照片将公开可访问，上传前请自行去除不想公开的 GPS 等 EXIF 信息。
+主题、照片都按配置中的顺序展示，时间线日期不会自动排序。`src` 是相对于 `content/photos/` 的文件路径，`alt` 描述画面内容，`caption` 为可选配文。推荐上传 JPG、PNG 或 WebP；宽幅照片会自动生成适合屏幕的缩略图。照片将公开可访问，上传前请自行去除不想公开的 GPS 等 EXIF 信息。
 
-本地预览满意后，和文章一样通过 Git 提交、推送发布。
+尚未配置主题、也没有照片时，`hugo server` 会显示三个**仅供本地查看**的占位主题，以便预览排版和动画；正式构建不会包含它们。配置自己的主题后，占位主题自动消失。未分组的旧照片仍会自动汇入“影像集”。
+
+先本地预览，确认满意、决定发布后再提交并推送。不要为了查看样式而反复推送。
 
 ## Cloudflare Pages
 
