@@ -40,7 +40,7 @@
           <div class="exhibition-heading">
             {{ with $theme.date }}<p class="exhibition-date">{{ . }}</p>{{ end }}
             <h2 id="{{ $id }}-title">
-              <button type="button" class="exhibition-toggle" aria-expanded="true" aria-controls="{{ $id }}-panel" disabled>
+              <button type="button" class="exhibition-toggle" aria-expanded="false" aria-controls="{{ $id }}-panel" disabled>
                 <span>{{ $theme.title }}</span>
                 <svg class="exhibition-chevron" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
               </button>
@@ -48,36 +48,42 @@
           </div>
           {{ if not $theme.preview }}<span class="exhibition-count">{{ len ($theme.photos | default slice) }} 张作品</span>{{ end }}
         </header>
-        <div class="exhibition-panel" id="{{ $id }}-panel">
+        <div class="exhibition-panel is-collapsed" id="{{ $id }}-panel" inert>
           <div class="exhibition-panel-inner">
             {{ with $theme.description }}<p class="exhibition-description">{{ . }}</p>{{ end }}
-            <div class="exhibition-photos">
+            <div class="exhibition-photos{{ if $theme.rows }} exhibition-photos--curated{{ end }}">
               {{ if $theme.preview }}
                 {{ range $theme.ratios }}
                 <figure class="exhibition-photo" style="--photo-ratio: {{ . }}">
                   <div class="photo-placeholder"><span>作品待放入</span></div>
                 </figure>
                 {{ end }}
+              {{ else if $theme.rows }}
+                {{ $offset := 0 }}
+                {{ $total := len ($theme.photos | default slice) }}
+                {{ range $theme.rows }}
+                  {{ $count := int . }}
+                  {{ $end := add $offset $count }}
+                  {{ if or (lt $count 1) (gt $end $total) }}
+                    {{ errorf "Photography theme %q: row sizes must be positive and match the photo count" $theme.title }}
+                  {{ else }}
+                    {{ $rowPhotos := first $count (after $offset $theme.photos) }}
+                    {{ $rowRatio := 0.0 }}
+                    {{ range $rowPhotos }}
+                      {{ with $page.Resources.GetMatch .src }}{{ $rowRatio = add $rowRatio (div (float .Width) (float .Height)) }}{{ end }}
+                    {{ end }}
+                    <div class="exhibition-photo-row">
+                      {{ range $rowPhotos }}
+                        {{ partial "photography/photo.html" (dict "page" $page "theme" $theme "photo" . "rowRatio" $rowRatio) }}
+                      {{ end }}
+                    </div>
+                  {{ end }}
+                  {{ $offset = $end }}
+                {{ end }}
+                {{ if ne $offset $total }}{{ errorf "Photography theme %q: row sizes must include all %d photos" $theme.title $total }}{{ end }}
               {{ else }}
                 {{ range $theme.photos }}
-                  {{ $photo := $page.Resources.GetMatch .src }}
-                  {{ if not $photo }}
-                    {{ errorf "Photography theme %q: image %q not found in content/photos/" $theme.title .src }}
-                  {{ else }}
-                    {{ $thumb := $photo }}
-                    {{ $large := $photo }}
-                    {{ if in (slice "jpeg" "png" "webp") $photo.MediaType.SubType }}
-                      {{ if gt $photo.Width 1000 }}{{ $thumb = $photo.Resize "1000x webp q85" }}{{ end }}
-                      {{ if gt $photo.Width 2000 }}{{ $large = $photo.Resize "2000x webp q85" }}{{ end }}
-                    {{ end }}
-                    {{ $alt := .alt | default .caption | default $theme.title }}
-                    <figure class="exhibition-photo" style="--photo-ratio: {{ div (float $photo.Width) (float $photo.Height) }}">
-                      <a class="exhibition-photo-link" href="{{ $photo.RelPermalink }}" aria-label="查看大图：{{ $alt }}">
-                        <img src="{{ $thumb.RelPermalink }}" srcset="{{ $thumb.RelPermalink }} {{ $thumb.Width }}w{{ if ne $thumb.RelPermalink $large.RelPermalink }}, {{ $large.RelPermalink }} {{ $large.Width }}w{{ end }}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 80vw, 60vw" alt="{{ $alt }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy" decoding="async">
-                      </a>
-                      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
-                    </figure>
-                  {{ end }}
+                  {{ partial "photography/photo.html" (dict "page" $page "theme" $theme "photo" .) }}
                 {{ else }}
                   <p class="exhibition-empty">这个主题的作品，正在整理中。</p>
                 {{ end }}

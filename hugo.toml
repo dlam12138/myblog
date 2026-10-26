@@ -22,7 +22,10 @@ timeZone = "Asia/Shanghai"
   ShowCodeCopyButtons = true
 
 [params.assets]
-  favicon = "/favicon-32x32.png"
+  favicon = "/avatar-icon-32.png"
+  favicon16x16 = "/avatar-icon-16.png"
+  favicon32x32 = "/avatar-icon-32.png"
+  apple_touch_icon = "/avatar-icon-180.png"
 
 [params.profileMode]
   enabled = true

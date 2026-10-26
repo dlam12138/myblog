@@ -1,0 +1,29 @@
+{{ $page := .page }}
+{{ $theme := .theme }}
+{{ $entry := .photo }}
+{{ $rowRatio := .rowRatio }}
+{{ $photo := $page.Resources.GetMatch $entry.src }}
+{{ if not $photo }}
+  {{ errorf "Photography theme %q: image %q not found in content/photos/" $theme.title $entry.src }}
+{{ else }}
+  {{ $thumb := $photo }}
+  {{ $large := $photo }}
+  {{ if in (slice "jpeg" "png" "webp") $photo.MediaType.SubType }}
+    {{ if gt $photo.Width 1000 }}{{ $thumb = $photo.Resize "1000x webp q85" }}{{ end }}
+    {{ if gt $photo.Width 2000 }}{{ $large = $photo.Resize "2000x webp q85" }}{{ end }}
+  {{ end }}
+  {{ $alt := $entry.alt | default $entry.caption | default $theme.title }}
+  {{ $desktopWidth := 80 }}
+  {{ $tabletWidth := 75 }}
+  {{ with $rowRatio }}
+    {{ $fraction := div (div (float $photo.Width) (float $photo.Height)) . }}
+    {{ $desktopWidth = math.Ceil (mul 80 $fraction) }}
+    {{ $tabletWidth = math.Ceil (mul 75 $fraction) }}
+  {{ end }}
+  <figure class="exhibition-photo{{ if lt $photo.Width $photo.Height }} exhibition-photo--portrait{{ end }}" style="--photo-ratio: {{ div (float $photo.Width) (float $photo.Height) }}">
+    <a class="exhibition-photo-link" href="{{ $photo.RelPermalink }}" aria-label="查看大图：{{ $alt }}">
+      <img src="{{ $thumb.RelPermalink }}" srcset="{{ $thumb.RelPermalink }} {{ $thumb.Width }}w{{ if ne $thumb.RelPermalink $large.RelPermalink }}, {{ $large.RelPermalink }} {{ $large.Width }}w{{ end }}" sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1000px) {{ $tabletWidth }}vw, {{ $desktopWidth }}vw" alt="{{ $alt }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy" decoding="async">
+    </a>
+    {{ with $entry.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+{{ end }}

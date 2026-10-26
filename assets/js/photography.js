@@ -46,9 +46,12 @@
   };
   sections.forEach(section => {
     const button = section.querySelector('.exhibition-toggle');
+    setExpanded(section, false);
     button.disabled = false;
     button.addEventListener('click', () => {
-      setExpanded(section, button.getAttribute('aria-expanded') !== 'true');
+      const expanded = button.getAttribute('aria-expanded') !== 'true';
+      setExpanded(section, expanded);
+      if (expanded) markCurrent(section.id);
     });
   });
   const goTo = async (section, focus = false) => {
@@ -98,6 +101,6 @@
     if (section) goTo(section);
   };
   window.addEventListener('hashchange', followHash);
-  if (location.hash) followHash();
-  else syncTimeline();
+  // A fresh visit always starts folded, including URLs with a theme hash.
+  syncTimeline();
 })();
