@@ -2,7 +2,7 @@
         <div class="record-date">{{ with .date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "01.02" }}</time>{{ else }}<span>—</span>{{ end }}</div>
         <span class="record-node record-node--{{ .type }}" aria-hidden="true"></span>
         <article class="record-content">
-          {{ with .cover }}<img class="record-cover" src="{{ . | relURL }}" alt="" width="148" height="220" loading="lazy" decoding="async">{{ end }}
+          {{ with .cover }}<a class="record-poster" href="{{ . | relURL }}" data-record-poster data-poster-title="{{ $.title }}" aria-label="查看《{{ $.title }}》海报" aria-haspopup="dialog"><img class="record-cover" src="{{ . | relURL }}" alt="" width="148" height="220" loading="lazy" decoding="async"></a>{{ end }}
           <div class="record-copy">
             <p class="record-kind">{{ if eq .type "movie" }}看过 · 影视{{ else }}读过 · 书籍{{ end }}</p>
             <h4>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }} <span class="record-external" aria-hidden="true">↗</span></a>{{ else }}{{ .title }}{{ end }}</h4>

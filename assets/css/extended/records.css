@@ -25,6 +25,28 @@
 .record-item:hover .record-node { background: var(--record-accent); }
 .record-content { min-width: 0; display: flex; align-items: flex-start; gap: 28px; padding: 0 0 48px; }
 .record-cover { flex: 0 0 148px; width: 148px; height: 220px; object-fit: contain; object-position: top; }
+.record-poster { display: block; flex: 0 0 148px; width: 148px; height: 220px; cursor: zoom-in; perspective: 700px; }
+.record-poster .record-cover { display: block; width: 100%; height: 100%; transform: rotateX(var(--poster-x, 0deg)) rotateY(var(--poster-y, 0deg)) scale(1); transform-origin: center; transition: transform .28s cubic-bezier(.2,.65,.3,1), filter .28s ease; }
+.record-poster.is-hovered .record-cover, .record-poster:focus-visible .record-cover { transform: rotateX(var(--poster-x, 0deg)) rotateY(var(--poster-y, 0deg)) scale(1.035); filter: drop-shadow(0 9px 10px rgb(0 0 0 / .2)); }
+.record-poster:focus-visible { outline-offset: 6px; }
+html.record-poster-open { overflow: hidden; scrollbar-gutter: stable; }
+.record-poster-dialog { position: fixed; inset: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 64px 24px 32px; border: 0; background: transparent; color: #f4f4f4; overscroll-behavior: contain; }
+.record-poster-dialog[open] { display: grid; place-items: center; animation: record-poster-appear .24s ease both; }
+.record-poster-dialog::backdrop { background: rgb(12 14 15 / .88); animation: record-poster-appear .24s ease both; }
+.record-poster-view { display: flex; flex-direction: column; align-items: center; gap: 18px; min-width: 0; max-width: 100%; margin: 0; animation: record-poster-lift .28s cubic-bezier(.2,.65,.3,1) both; }
+.record-poster-large { display: block; width: auto; height: auto; max-width: min(82vw, 760px); max-height: max(60px, calc(100dvh - 170px)); object-fit: contain; box-shadow: 0 18px 70px rgb(0 0 0 / .32); }
+.record-poster-view figcaption { max-width: min(82vw, 760px); max-height: 3em; overflow: auto; color: #e6e6e6; text-align: center; font-size: 16px; line-height: 1.5; }
+.record-poster-close { position: absolute; top: 16px; right: 20px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgb(255 255 255 / .22); border-radius: 50%; color: #eee; background: rgb(255 255 255 / .06); cursor: pointer; transition: background .18s ease; }
+.record-poster-close:hover { background: rgb(255 255 255 / .16); }
+.record-poster-close:focus-visible { outline: 2px solid #f4f4f4; outline-offset: 4px; }
+.record-poster-error { color: #ddd; font-size: 14px; text-align: center; }
+.record-poster-dialog [hidden] { display: none; }
+.record-poster-dialog.is-closing, .record-poster-dialog.is-closing::backdrop { animation: record-poster-disappear .18s ease both; }
+.record-poster-dialog.is-closing .record-poster-view { animation: record-poster-lower .18s ease both; }
+@keyframes record-poster-appear { from { opacity: 0; } to { opacity: 1; } }
+@keyframes record-poster-disappear { from { opacity: 1; } to { opacity: 0; } }
+@keyframes record-poster-lift { from { transform: translateY(10px) scale(.97); } to { transform: none; } }
+@keyframes record-poster-lower { from { transform: none; } to { transform: translateY(5px) scale(.98); } }
 .record-copy { min-width: 0; }
 .record-kind { color: var(--secondary); font-size: 13px; line-height: 1.8; letter-spacing: .08em; }
 .record-copy h4 { margin: 5px 0 0; font-size: 25px; font-weight: 600; line-height: 1.55; overflow-wrap: anywhere; }
@@ -99,6 +121,7 @@
   .records-types button { padding-inline: 11px; }
   .record-content { gap: 12px; }
   .record-cover { flex-basis: 84px; width: 84px; height: 124px; }
+  .record-poster { flex-basis: 84px; width: 84px; height: 124px; }
   .record-item { grid-template-columns: 42px 1fr; column-gap: 17px; }
   .record-item::before { left: 42px; }
   .record-node { left: 38px; }
@@ -111,3 +134,7 @@
   .records-year-label select { max-width: 115px; }
 }
 @media (prefers-reduced-motion: reduce) { .records-page * { transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) {
+  .record-poster .record-cover { transform: none !important; filter: none !important; }
+  .record-poster-dialog, .record-poster-dialog::backdrop, .record-poster-dialog * { animation: none !important; transition: none !important; }
+}

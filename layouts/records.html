@@ -91,5 +91,7 @@
 </article>
 {{ $script := resources.Get "js/records.js" | minify | fingerprint }}
 <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+{{ $posters := resources.Get "js/record-posters.js" | minify | fingerprint }}
+<script src="{{ $posters.RelPermalink }}" integrity="{{ $posters.Data.Integrity }}" defer></script>
 <noscript><style>.records-fold-panel.is-folded{grid-template-rows:1fr;opacity:1}.records-fold-toggle:disabled{opacity:1}</style></noscript>
 {{ end }}
