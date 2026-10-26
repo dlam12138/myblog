@@ -71,6 +71,42 @@ date = '2026.09'
 
 先本地预览，确认满意、决定发布后再提交并推送。不要为了查看样式而反复推送。
 
+## 书影时间线
+
+导航「书影」对应 `/records/`，按日期倒序展示影视与书籍，可筛选类型和年份。记录保存在 `data/records.yaml`，已配置豆瓣账号 `252607676`。同步只读取公开列表与 RSS，不使用登录 Cookie 或密码，只收录「看过 / 读过」。日期为豆瓣标记日期，星级为个人评分。
+
+时间线按「年份 → 月份」两层折叠，默认展开最新年份的最新月份。点击标题平滑展开/收起；右侧横线索引点击后会展开对应年份和月份，再滚动定位。横线长度按当前筛选下各月记录数线性计算，鼠标靠近时以左端为锚点伸长，悬停显示月份与数量。减少动态效果的系统设置下关闭动画。未注明日期的手动条目单独归档；无 JavaScript 时所有记录直接展示。
+
+推送 `.github/workflows/sync-douban.yml` 到主分支后，GitHub Actions 约每六小时检查一次，每天一次扫描可访问的全部历史页。仅当数据或封面实际变化时提交，触发 Cloudflare 部署；无变化不提交。定时任务可能延迟，也可从 Actions 手动运行，勾选 `full_history` 刷新历史。
+
+首次接入时，豆瓣公开电影列表标注 151 条，其中 149 条可读取；读书历史页返回 403，当前仅从最近 10 条活动的 RSS 获得阅读记录。后续抓取会累积历史，但无法保证 RSS 窗口之外的记录都能补齐。遇到访问限制会保留已存记录，只有完整验证的历史列表才能据此删除旧条目。封面缓存在 `static/images/records/`，优先获取更清晰的中等尺寸图；图片节点返回非图片内容时尝试原尺寸和备用公开地址。已缓存的图片不重复下载；升级失败保留旧图，新条目获取失败时暂不显示封面。
+
+本地同步：
+
+```powershell
+python -m pip install -r scripts/requirements-douban.txt
+python scripts/sync_douban.py
+# 主动重读所有可访问的历史页
+python scripts/sync_douban.py --full-history --max-covers 200
+```
+
+也可以向 `entries` 添加手动记录；不设置 `source: douban` 的条目会被保留（示例内容请替换）：
+
+```yaml
+profile_url: ""  # 可选：你的豆瓣主页
+entries:
+  - type: movie  # movie 为电影，book 为书籍
+    title: "作品名称"
+    date: "2026-10-26"  # 你的观看/读完日期；不填会归入「未注明日期」
+    rating: 4  # 可省略；个人评分，1–5 星
+    creator: "导演或作者"  # 可省略
+    comment: "你的短评"  # 可省略
+    url: ""  # 可选：豆瓣作品地址
+    cover: ""  # 可选：例如 /images/records/cover.jpg，文件放 static/images/records/
+```
+
+未配置豆瓣且无真实记录时，本地服务器显示明确标注的布局示例，正式构建不包含示例。页面无需访客登录；记录通过网站构建发布，访客只浏览和筛选。
+
 ## Cloudflare Pages
 
 - GitHub 仓库：`dlam12138/myblog`

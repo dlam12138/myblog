@@ -1,0 +1,95 @@
+{{ define "main" }}
+{{ $records := hugo.Data.records.entries | default slice }}
+{{ $preview := and hugo.IsServer (not $records) (not hugo.Data.records.douban_user_id) }}
+{{ if $preview }}
+  {{ $records = slice
+    (dict "type" "movie" "title" "电影条目示例" "date" "2026-10-25" "rating" 4 "comment" "短评会放在这里，留下看完电影后想说的话。")
+    (dict "type" "book" "title" "阅读条目示例" "date" "2026-10-18" "rating" 5 "creator" "作者信息" "comment" "一本书，一段阅读时间。也可以只记书名，不写短评。")
+    (dict "type" "movie" "title" "未评分的条目示例" "date" "2026-09-06")
+    (dict "type" "book" "title" "较早的阅读记录示例" "date" "2025-12-12" "rating" 3)
+    (dict "type" "book" "title" "未填写日期的条目示例") }}
+{{ end }}
+{{ $dated := slice }}{{ $undated := slice }}{{ $years := slice }}
+{{ range $records }}
+  {{ if not (in (slice "movie" "book") .type) }}{{ errorf "Record %q must have type movie or book" .title }}{{ end }}
+  {{ if not .title }}{{ errorf "Each record needs a title" }}{{ end }}
+  {{ with .rating }}{{ if or (lt (float .) 1) (gt (float .) 5) (ne (float .) (float (int .))) }}{{ errorf "Record rating must be an integer between 1 and 5" }}{{ end }}{{ end }}
+  {{ if .date }}
+    {{ $date := time.AsTime .date }}
+    {{ $year := $date.Format "2006" }}
+    {{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
+    {{ $dated = $dated | append (merge . (dict "sortDate" ($date.Format "2006-01-02") "recordYear" $year "recordMonth" ($date.Format "2006-01"))) }}
+  {{ else }}
+    {{ $undated = $undated | append (merge . (dict "recordYear" "undated" "recordMonth" "undated")) }}
+  {{ end }}
+{{ end }}
+{{ $ordered := (sort $dated "sortDate" "desc") | append $undated }}
+<article class="records-page" data-records>
+  <header class="records-header">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="records-eyebrow">BOOKS &amp; FILMS</p>
+    <h1>{{ .Title }}</h1>
+    <p class="records-intro">{{ .Description }}</p>
+    {{ with hugo.Data.records.profile_url }}<a class="records-profile" href="{{ . }}" target="_blank" rel="noopener noreferrer">豆瓣主页 <span aria-hidden="true">↗</span></a>{{ end }}
+    {{ with hugo.Data.records.douban_user_id }}<p class="records-source-note">来自豆瓣公开记录 · 日期为标记日期</p>{{ end }}
+    {{ if $preview }}<p class="records-preview">布局预览 · 以下为示例，非你的真实记录，正式发布时不显示。</p>{{ end }}
+  </header>
+  {{ if $records }}
+  <div class="records-toolbar" data-records-controls hidden>
+    <div class="records-types" role="group" aria-label="记录类型">
+      <button type="button" data-record-type="all" aria-pressed="true">全部</button>
+      <button type="button" data-record-type="movie" aria-pressed="false">观影</button>
+      <button type="button" data-record-type="book" aria-pressed="false">阅读</button>
+    </div>
+    <label class="records-year-label">年份 <select data-record-year aria-label="筛选年份"><option value="all">全部年份</option>{{ range sort $years "value" "desc" }}<option value="{{ . }}">{{ . }}</option>{{ end }}{{ if $undated }}<option value="undated">未注明日期</option>{{ end }}</select></label>
+  </div>
+  <p class="records-result" data-record-result role="status" aria-live="polite">共 {{ len $records }} 条记录</p>
+  <div class="records-timeline">
+    {{ $groupYears := sort $years "value" "desc" }}
+    {{ if $undated }}{{ $groupYears = $groupYears | append "undated" }}{{ end }}
+    {{ $index := slice }}
+    {{ range $yearIndex, $year := $groupYears }}
+      {{ $yearRecords := where $ordered "recordYear" $year }}
+      {{ $months := slice }}
+      {{ range $yearRecords }}{{ if not (in $months .recordMonth) }}{{ $months = $months | append .recordMonth }}{{ end }}{{ end }}
+      {{ $months = sort $months "value" "desc" }}
+      {{ $yearOpen := eq $yearIndex 0 }}
+      <section class="records-year-group" data-record-group="{{ $year }}" id="records-{{ $year }}">
+        <h2 class="records-year-heading"><button type="button" class="records-fold-toggle" data-record-fold aria-expanded="{{ $yearOpen }}" aria-controls="records-year-panel-{{ $year }}" disabled><span>{{ if eq $year "undated" }}未注明日期{{ else }}{{ $year }}{{ end }}</span><span class="records-fold-count" data-group-count>{{ len $yearRecords }} 条</span><span class="records-fold-chevron" aria-hidden="true"></span></button></h2>
+        <div class="records-fold-panel{{ if not $yearOpen }} is-folded{{ end }}" id="records-year-panel-{{ $year }}"><div class="records-fold-inner">
+          {{ range $monthIndex, $month := $months }}
+            {{ $monthRecords := where $yearRecords "recordMonth" $month }}
+            {{ $monthOpen := and $yearOpen (eq $monthIndex 0) }}
+            {{ $monthLabel := "未注明日期" }}{{ if ne $month "undated" }}{{ $monthLabel = printf "%s 月" (substr $month 5 2) }}{{ end }}
+            {{ $index = $index | append (dict "year" $year "month" $month "count" (len $monthRecords)) }}
+            <section class="records-month-group" data-record-month="{{ $month }}" id="records-{{ $month }}-month">
+              <h3 class="records-month-heading"><button type="button" class="records-fold-toggle" data-record-fold aria-expanded="{{ $monthOpen }}" aria-controls="records-month-panel-{{ $month }}" disabled><span>{{ $monthLabel }}</span><span class="records-fold-count" data-group-count>{{ len $monthRecords }} 条</span><span class="records-fold-chevron" aria-hidden="true"></span></button></h3>
+              <div class="records-fold-panel{{ if not $monthOpen }} is-folded{{ end }}" id="records-month-panel-{{ $month }}"><div class="records-fold-inner"><ol>
+                {{ range $monthRecords }}{{ partial "records/item.html" . }}{{ end }}
+              </ol></div></div>
+            </section>
+          {{ end }}
+        </div></div>
+      </section>
+    {{ end }}
+  </div>
+  <nav class="records-index" aria-label="书影月份索引" data-record-index hidden>
+    <span class="records-index-caption">索引</span>
+    <div class="records-index-list">
+      {{ $lastYear := "" }}
+      {{ range $index }}
+        {{ if ne .year $lastYear }}{{ $lastYear = .year }}<button type="button" class="records-index-year" data-index-year="{{ .year }}">{{ if eq .year "undated" }}未注明{{ else }}{{ .year }}{{ end }}</button>{{ end }}
+        <button type="button" class="records-index-tick" data-index-month="{{ .month }}" data-index-count="{{ .count }}" aria-label="{{ .month }}，{{ .count }} 条记录" aria-controls="records-month-panel-{{ .month }}"><span class="records-index-bar" aria-hidden="true"></span></button>
+      {{ end }}
+    </div>
+    <span class="records-index-hint" aria-hidden="true"></span>
+  </nav>
+  <p class="records-no-match" data-record-no-match hidden>这个筛选条件下还没有记录。<button type="button" data-record-reset>查看全部</button></p>
+  {{ else }}
+  <div class="records-empty"><span class="records-empty-line" aria-hidden="true"></span><h2>第一条记录，留在这里。</h2><p>看过的电影与读过的书，将沿着时间慢慢积累。</p></div>
+  {{ end }}
+</article>
+{{ $script := resources.Get "js/records.js" | minify | fingerprint }}
+<script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+<noscript><style>.records-fold-panel.is-folded{grid-template-rows:1fr;opacity:1}.records-fold-toggle:disabled{opacity:1}</style></noscript>
+{{ end }}

@@ -1,0 +1,113 @@
+.main:has(> .records-page) { max-width: min(calc(980px + var(--gap) * 2), calc(100% - 140px)); }
+.records-page { --record-accent: #637c72; --record-rail: var(--tertiary); padding: 22px 0 48px; }
+:root[data-theme="dark"] .records-page { --record-accent: #a2b9ad; }
+.records-header { margin-bottom: 36px; }
+.records-eyebrow { margin: 24px 0 10px; color: var(--secondary); font: 13px/1.5 ui-monospace, Consolas, monospace; letter-spacing: .17em; }
+.records-header h1 { font-size: 42px; line-height: 1.4; letter-spacing: .06em; }
+.records-intro { margin: 12px 0 0; color: var(--secondary); font-size: 18px; line-height: 1.8; }
+.records-profile { display: inline-block; margin-top: 16px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.records-source-note { margin-top: 12px; color: var(--secondary); font-size: 14px; }
+.records-preview { margin-top: 20px; padding-left: 12px; border-left: 2px solid var(--record-accent); color: var(--secondary); font-size: 12px; line-height: 1.8; }
+.records-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; padding: 12px 0; border-block: 1px solid var(--border); }
+.records-types { display: flex; gap: 4px; }
+.records-types button { padding: 8px 15px; border-radius: 5px; color: var(--secondary); font: inherit; font-size: 16px; cursor: pointer; transition: background .18s, color .18s; }
+.records-types button[aria-pressed="true"] { background: var(--code-bg); color: var(--primary); }
+.records-types button:hover { color: var(--primary); }
+.records-year-label { display: flex; align-items: center; gap: 10px; color: var(--secondary); font-size: 14px; }
+.records-year-label select { max-width: 145px; border: 1px solid var(--border); border-radius: 4px; padding: 7px 8px; background: var(--theme); color: var(--primary); font: inherit; font-size: 15px; cursor: pointer; }
+.records-result { margin: 22px 0 30px; color: var(--secondary); font-size: 14px; }
+.records-year-group ol { list-style: none; padding: 0; margin: 0; }
+.record-item { position: relative; display: grid; grid-template-columns: 64px 1fr; column-gap: 30px; min-width: 0; }
+.record-item::before { content: ""; position: absolute; top: 0; bottom: 0; left: 63px; width: 1px; background: var(--record-rail); }
+.record-date { padding-top: 4px; font: 14px/1.7 ui-monospace, Consolas, monospace; color: var(--secondary); }
+.record-node { position: absolute; left: 59px; top: 9px; width: 9px; height: 9px; border: 2px solid var(--record-accent); background: var(--theme); border-radius: 50%; transition: background .18s; }
+.record-node--movie { border-radius: 2px; }
+.record-item:hover .record-node { background: var(--record-accent); }
+.record-content { min-width: 0; display: flex; align-items: flex-start; gap: 28px; padding: 0 0 48px; }
+.record-cover { flex: 0 0 148px; width: 148px; height: 220px; object-fit: contain; object-position: top; }
+.record-copy { min-width: 0; }
+.record-kind { color: var(--secondary); font-size: 13px; line-height: 1.8; letter-spacing: .08em; }
+.record-copy h4 { margin: 5px 0 0; font-size: 25px; font-weight: 600; line-height: 1.55; overflow-wrap: anywhere; }
+.record-copy h4 a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.record-external { font-size: 14px; font-weight: 400; color: var(--secondary); }
+.record-creator { margin-top: 5px; color: var(--secondary); font-size: 12px; line-height: 1.8; }
+.record-rating { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 9px; color: var(--record-accent); font-size: 16px; letter-spacing: 2px; }
+.record-star-empty { color: var(--tertiary); }
+.record-score { color: var(--secondary); font: 13px/1.5 ui-monospace, Consolas, monospace; letter-spacing: 0; }
+.record-comment { margin-top: 12px; color: var(--content); font-size: 16px; line-height: 1.95; white-space: pre-line; overflow-wrap: anywhere; }
+.records-no-match { margin: 60px 0; color: var(--secondary); font-size: 14px; }
+.records-no-match button { margin-left: 12px; color: var(--primary); font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.records-empty { position: relative; margin: 65px 0 30px 10px; padding: 24px 0 24px 30px; border-left: 1px solid var(--record-rail); }
+.records-empty-line { position: absolute; left: -4px; top: 32px; width: 7px; height: 7px; border: 1px solid var(--record-accent); border-radius: 50%; background: var(--theme); }
+.records-empty h2 { font-size: 18px; font-weight: 500; }
+.records-empty p { margin-top: 12px; color: var(--secondary); font-size: 14px; line-height: 1.8; }
+.records-page [hidden] { display: none !important; }
+.records-page :is(button, select, a):focus-visible { outline: 2px solid var(--record-accent); outline-offset: 4px; }
+.records-year-group, .records-month-group { scroll-margin-top: 36px; }
+.records-year-heading { margin: 28px 0 0; border-bottom: 1px solid var(--border); }
+.records-fold-toggle { display: flex; align-items: center; gap: 16px; width: 100%; padding: 18px 0; color: var(--primary); text-align: left; cursor: pointer; font: inherit; }
+.records-year-heading .records-fold-toggle { font: 500 32px/1.4 ui-monospace, Consolas, monospace; letter-spacing: -.04em; }
+.records-fold-count { margin-left: auto; color: var(--secondary); font: 13px/1.5 ui-monospace, Consolas, monospace; letter-spacing: 0; }
+.records-fold-chevron { width: 7px; height: 7px; margin: 0 5px 4px 4px; border-right: 1px solid var(--secondary); border-bottom: 1px solid var(--secondary); transform: rotate(45deg); transition: transform .4s ease; }
+.records-fold-toggle[aria-expanded="false"] .records-fold-chevron { transform: rotate(-45deg); }
+.records-fold-toggle:hover .records-fold-chevron { border-color: var(--primary); }
+.records-month-heading { margin: 0 0 0 64px; border-bottom: 1px solid var(--border); }
+.records-month-heading .records-fold-toggle { padding: 19px 0; font: 500 17px/1.5 ui-monospace, Consolas, monospace; }
+.records-month-group { padding-top: 6px; }
+.records-month-group ol { padding-top: 26px; }
+.records-fold-panel { display: grid; grid-template-rows: 1fr; opacity: 1; transition: grid-template-rows .42s cubic-bezier(.22,.68,.2,1), opacity .3s ease; }
+.records-fold-panel.is-folded { grid-template-rows: 0fr; opacity: 0; }
+.records-fold-inner { min-height: 0; overflow: hidden; }
+.records-index { position: fixed; top: 50%; right: max(26px, calc((100vw - 1280px) / 2)); z-index: 8; width: 86px; transform: translateY(-50%); color: var(--secondary); }
+.records-index-caption { display: block; margin-bottom: 20px; font-size: 16px; letter-spacing: .12em; }
+.records-index-list { max-height: min(62svh, 560px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; padding: 0 0 8px; }
+.records-index-list::-webkit-scrollbar { display: none; }
+.records-index-year { display: block; margin: 16px 0 6px; padding: 4px 0; color: var(--secondary); font: 13px/1.5 ui-monospace, Consolas, monospace; cursor: pointer; }
+.records-index-year:first-child { margin-top: 0; }
+.records-index-tick { display: flex; align-items: center; width: 100%; height: 20px; padding: 0; cursor: pointer; }
+.records-index-bar { display: block; width: var(--tick-width, 12px); height: 2.5px; border-radius: 1px; background: var(--secondary); opacity: calc(.42 + var(--tick-near, 0) * .5); transform: scaleX(calc(1 + var(--tick-near, 0) * .28)); transform-origin: left center; transition: width .3s ease, transform .16s ease, opacity .16s ease, background .2s; }
+.records-index-tick[aria-current] .records-index-bar { background: var(--primary); opacity: 1; }
+.records-index-tick:focus-visible .records-index-bar { transform: scaleX(1.25); opacity: 1; }
+.records-index-hint { position: absolute; right: calc(100% + 12px); transform: translateY(-50%) translateX(5px); padding: 6px 9px; border: 1px solid var(--border); border-radius: 4px; background: var(--theme); color: var(--primary); font: 13px/1.5 ui-monospace, Consolas, monospace; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .16s, transform .16s; }
+.records-index.has-hint .records-index-hint { transform: translateY(-50%); opacity: 1; }
+@media (max-width: 1100px) {
+  .records-index { right: 10px; width: 48px; }
+  .records-index-bar { max-width: 35px; }
+}
+@media (max-width: 800px) {
+  .main:has(> .records-page) { max-width: calc(var(--main-width) + var(--gap) * 2); }
+  .records-page { margin-right: 48px; }
+  .records-index { right: 6px; width: 38px; }
+  .records-index-caption { font-size: 11px; }
+  .records-index-bar { width: calc(var(--tick-width, 10px) * .65); max-width: 30px; }
+  .records-index-tick { height: 24px; }
+}
+@media (max-width: 600px) {
+  .records-page { padding-top: 10px; }
+  .records-header h1 { font-size: 32px; }
+  .records-intro { font-size: 16px; }
+  .records-source-note { font-size: 12px; }
+  .records-types button { font-size: 14px; }
+  .records-year-label, .records-year-label select { font-size: 12px; }
+  .record-date { font-size: 12px; }
+  .record-kind { font-size: 11px; }
+  .record-rating { font-size: 13px; gap: 6px; }
+  .record-comment { font-size: 14px; }
+  .records-fold-count, .record-score { font-size: 11px; }
+  .records-year-heading .records-fold-toggle { font-size: 28px; }
+  .records-month-heading .records-fold-toggle { font-size: 15px; }
+  .records-types button { padding-inline: 11px; }
+  .record-content { gap: 12px; }
+  .record-cover { flex-basis: 84px; width: 84px; height: 124px; }
+  .record-item { grid-template-columns: 42px 1fr; column-gap: 17px; }
+  .record-item::before { left: 42px; }
+  .record-node { left: 38px; }
+  .record-copy h4 { font-size: 19px; }
+  .records-month-heading { margin-left: 42px; }
+  .records-toolbar { gap: 10px; }
+  .records-types { gap: 0; }
+  .records-types button { padding-inline: 8px; }
+  .records-year-label { gap: 5px; }
+  .records-year-label select { max-width: 115px; }
+}
+@media (prefers-reduced-motion: reduce) { .records-page * { transition: none !important; scroll-behavior: auto !important; } }

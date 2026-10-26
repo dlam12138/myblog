@@ -1,0 +1,56 @@
+name: Sync Douban records
+
+on:
+  schedule:
+    - cron: '17 6,12,18 * * *'
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+    inputs:
+      full_history:
+        description: Refresh all publicly accessible collection pages
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: douban-records-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install sync dependencies
+        run: python -m pip install -r scripts/requirements-douban.txt
+      - name: Verify archive handling
+        run: python -m unittest discover -s tests -p 'test_sync_douban.py'
+      - name: Read public records
+        env:
+          FULL_HISTORY: ${{ inputs.full_history == true || github.event.schedule == '17 0 * * *' }}
+        run: |
+          sync_args=()
+          if [ "$FULL_HISTORY" = "true" ]; then
+            sync_args+=(--full-history)
+          fi
+          python scripts/sync_douban.py "${sync_args[@]}"
+      - name: Publish only when records change
+        run: |
+          git add -- data/records.yaml static/images/records
+          if git diff --cached --quiet; then
+            echo "No record changes; no deployment needed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync Douban viewing and reading records'
+          git pull --rebase origin main
+          git push origin HEAD:main

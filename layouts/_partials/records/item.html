@@ -1,0 +1,14 @@
+      <li class="record-item" data-record-item data-type="{{ .type }}" data-year="{{ .recordYear }}">
+        <div class="record-date">{{ with .date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "01.02" }}</time>{{ else }}<span>—</span>{{ end }}</div>
+        <span class="record-node record-node--{{ .type }}" aria-hidden="true"></span>
+        <article class="record-content">
+          {{ with .cover }}<img class="record-cover" src="{{ . | relURL }}" alt="" width="148" height="220" loading="lazy" decoding="async">{{ end }}
+          <div class="record-copy">
+            <p class="record-kind">{{ if eq .type "movie" }}看过 · 影视{{ else }}读过 · 书籍{{ end }}</p>
+            <h4>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }} <span class="record-external" aria-hidden="true">↗</span></a>{{ else }}{{ .title }}{{ end }}</h4>
+            {{ with .creator }}<p class="record-creator">{{ . }}</p>{{ end }}
+            {{ with .rating }}<p class="record-rating" aria-label="个人评分：{{ . }} / 5"><span aria-hidden="true">{{ $rating := int . }}{{ range seq 5 }}<span{{ if gt . $rating }} class="record-star-empty"{{ end }}>★</span>{{ end }}</span><span class="record-score">{{ . }} / 5</span></p>{{ end }}
+            {{ with .comment }}<p class="record-comment">{{ . }}</p>{{ end }}
+          </div>
+        </article>
+      </li>
