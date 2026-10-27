@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:3168086
+  source: douban
+  type: movie
+  title: 挪威的森林
+  url: https://movie.douban.com/subject/3168086/
+  date: '2026-10-27'
+  rating: 1
+  comment: 一坨狗屎
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p720673149.jpg
+  cover: /images/records/douban-movie-3168086.jpg
+  cover_version: 2
 - id: douban:movie:1292434
   source: douban
   type: movie
@@ -1508,6 +1519,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-26T22:01:36+08:00'
+  updated_at: '2026-10-27T20:16:50+08:00'
   collection_totals:
-    movie: 151
+    movie: 152
