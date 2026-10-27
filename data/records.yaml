@@ -12,6 +12,17 @@ entries:
   cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p720673149.jpg
   cover: /images/records/douban-movie-3168086.jpg
   cover_version: 2
+- id: douban:movie:27114240
+  source: douban
+  type: movie
+  title: 冒牌上尉
+  url: https://movie.douban.com/subject/27114240/
+  date: '2026-10-27'
+  rating: 4
+  comment: 地狱空空荡荡
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2516702580.jpg
+  cover: /images/records/douban-movie-27114240.jpg
+  cover_version: 2
 - id: douban:movie:1292434
   source: douban
   type: movie
@@ -1519,6 +1530,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-27T20:16:50+08:00'
+  updated_at: '2026-10-28T02:06:20+08:00'
   collection_totals:
-    movie: 152
+    movie: 153
