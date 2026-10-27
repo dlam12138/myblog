@@ -1,0 +1,13 @@
+{{- if site.Params.visitorStats.enabled }}
+{{- if .IsHome }}
+<div class="visitor-stats" aria-label="网站访问统计" title="访客数由不蒜子估算，自接入后开始累计">
+  <span>累计访客 <span id="busuanzi_value_site_uv">—</span> 人</span>
+  <span aria-hidden="true">·</span>
+  <span>总访问 <span id="busuanzi_value_site_pv">—</span> 次</span>
+</div>
+{{- end }}
+{{- if not hugo.IsServer }}
+{{- $tracker := resources.Get "js/visitor-stats.js" | minify | fingerprint }}
+<script src="{{ $tracker.RelPermalink }}" integrity="{{ $tracker.Data.Integrity }}" data-site-host="{{ (urls.Parse site.BaseURL).Hostname }}" defer></script>
+{{- end }}
+{{- end }}

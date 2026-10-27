@@ -21,6 +21,9 @@ timeZone = "Asia/Shanghai"
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
 
+[params.visitorStats]
+  enabled = true
+
 [params.assets]
   favicon = "/avatar-icon-32.png"
   favicon16x16 = "/avatar-icon-16.png"
