@@ -1,6 +1,27 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:26611804
+  source: douban
+  type: movie
+  title: 三块广告牌
+  url: https://movie.douban.com/subject/26611804/
+  date: '2026-10-28'
+  rating: 3
+  comment: 里面的愤怒看得我难受
+  cover_url: https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2502943384.jpg
+  cover: /images/records/douban-movie-26611804.jpg
+  cover_version: 2
+- id: douban:movie:26303622
+  source: douban
+  type: movie
+  title: 大空头
+  url: https://movie.douban.com/subject/26303622/
+  date: '2026-10-28'
+  rating: 5
+  cover_url: https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2283531871.jpg
+  cover: /images/records/douban-movie-26303622.jpg
+  cover_version: 2
 - id: douban:book:2174010
   source: douban
   type: book
@@ -1541,6 +1562,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-28T13:40:53+08:00'
+  updated_at: '2026-10-28T20:59:55+08:00'
   collection_totals:
-    movie: 153
+    movie: 155
