@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:book:2174010
+  source: douban
+  type: book
+  title: 舞！舞！舞！
+  url: https://book.douban.com/subject/2174010/
+  date: '2026-10-28'
+  cover_url: https://img3.doubanio.com/view/subject/s/public/s2634090.jpg
+  rating: 5
+  comment: where i am
+  cover: /images/records/douban-book-2174010.jpg
+  cover_version: 2
 - id: douban:movie:3168086
   source: douban
   type: movie
@@ -1530,6 +1541,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-28T02:06:20+08:00'
+  updated_at: '2026-10-28T13:40:53+08:00'
   collection_totals:
     movie: 153
