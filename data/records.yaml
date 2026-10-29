@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:6722879
+  source: douban
+  type: movie
+  title: 她
+  url: https://movie.douban.com/subject/6722879/
+  date: '2026-10-29'
+  rating: 5
+  comment: 画面很好看 now and future
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2166850749.jpg
+  cover: /images/records/douban-movie-6722879.jpg
+  cover_version: 2
 - id: douban:movie:26611804
   source: douban
   type: movie
@@ -1562,6 +1573,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-28T20:59:55+08:00'
+  updated_at: '2026-10-30T06:47:34+08:00'
   collection_totals:
-    movie: 155
+    movie: 156
