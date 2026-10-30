@@ -1,6 +1,16 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:1298112
+  source: douban
+  type: movie
+  title: 堕落天使
+  url: https://movie.douban.com/subject/1298112/
+  date: '2026-10-30'
+  rating: 4
+  cover_url: https://img9.doubanio.com/view/photo/s_ratio_poster/public/p449524516.jpg
+  cover: /images/records/douban-movie-1298112.jpg
+  cover_version: 2
 - id: douban:movie:6722879
   source: douban
   type: movie
@@ -1155,7 +1165,7 @@ entries:
   url: https://movie.douban.com/subject/1292052/
   date: '2026-01-03'
   rating: 4
-  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934829882.jpg
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936346968.jpg
   cover: /images/records/douban-movie-1292052.jpg
   cover_version: 2
 - id: douban:movie:1291561
@@ -1573,6 +1583,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-30T06:47:34+08:00'
+  updated_at: '2026-10-31T06:24:54+08:00'
   collection_totals:
-    movie: 156
+    movie: 157
