@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:35633650
+  source: douban
+  type: movie
+  title: 坠落的审判
+  url: https://movie.douban.com/subject/35633650/
+  date: '2026-11-01'
+  rating: 5
+  comment: 心疼那个小孩子 也要少怨天尤人 在自己和别人的问题之间找个平衡
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2896940977.jpg
+  cover: /images/records/douban-movie-35633650.jpg
+  cover_version: 2
 - id: douban:movie:1298112
   source: douban
   type: movie
@@ -1583,6 +1594,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-10-31T06:24:54+08:00'
+  updated_at: '2026-11-01T21:29:16+08:00'
   collection_totals:
-    movie: 157
+    movie: 158
