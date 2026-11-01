@@ -12,6 +12,17 @@ entries:
   cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2896940977.jpg
   cover: /images/records/douban-movie-35633650.jpg
   cover_version: 2
+- id: douban:book:26286208
+  source: douban
+  type: book
+  title: 没有女人的男人们
+  url: https://book.douban.com/subject/26286208/
+  date: '2026-11-01'
+  cover_url: https://img3.doubanio.com/view/subject/s/public/s28004680.jpg
+  rating: 5
+  comment: 关于自我
+  cover: /images/records/douban-book-26286208.jpg
+  cover_version: 2
 - id: douban:movie:1298112
   source: douban
   type: movie
@@ -1594,6 +1605,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-01T21:29:16+08:00'
+  updated_at: '2026-11-02T06:04:48+08:00'
   collection_totals:
     movie: 158
