@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:35235502
+  source: douban
+  type: movie
+  title: 驾驶我的车
+  url: https://movie.douban.com/subject/35235502/
+  date: '2026-11-02'
+  rating: 4
+  comment: 敢爱 敢恨 要做一个活生生的人
+  cover_url: https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2670263616.jpg
+  cover: /images/records/douban-movie-35235502.jpg
+  cover_version: 2
 - id: douban:movie:35633650
   source: douban
   type: movie
@@ -1605,6 +1616,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-02T14:00:06+08:00'
+  updated_at: '2026-11-03T00:00:08+08:00'
   collection_totals:
-    movie: 158
+    movie: 159
