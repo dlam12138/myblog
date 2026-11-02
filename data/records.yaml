@@ -907,7 +907,7 @@ entries:
   url: https://movie.douban.com/subject/1763134/
   date: '2026-02-02'
   rating: 4
-  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2512336853.jpg
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2886976339.jpg
   cover: /images/records/douban-movie-1763134.jpg
   cover_version: 2
 - id: douban:movie:4924715
@@ -1605,6 +1605,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-02T06:04:48+08:00'
+  updated_at: '2026-11-02T14:00:06+08:00'
   collection_totals:
     movie: 158
