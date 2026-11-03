@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:1303145
+  source: douban
+  type: movie
+  title: 薄荷糖
+  url: https://movie.douban.com/subject/1303145/
+  date: '2026-11-03'
+  rating: 5
+  comment: 自毁 你明明可以选不去这么做
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2519637549.jpg
+  cover: /images/records/douban-movie-1303145.jpg
+  cover_version: 2
 - id: douban:movie:35235502
   source: douban
   type: movie
@@ -1616,6 +1627,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-03T00:00:08+08:00'
+  updated_at: '2026-11-03T22:20:50+08:00'
   collection_totals:
-    movie: 159
+    movie: 160
