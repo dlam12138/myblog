@@ -1,6 +1,17 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:book:3928881
+  source: douban
+  type: book
+  title: 萤
+  url: https://book.douban.com/subject/3928881/
+  date: '2026-11-05'
+  cover_url: https://img9.doubanio.com/view/subject/s/public/s3964634.jpg
+  rating: 4
+  comment: 最后一篇没看懂
+  cover: /images/records/douban-book-3928881.jpg
+  cover_version: 2
 - id: douban:movie:1303145
   source: douban
   type: movie
@@ -1627,6 +1638,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-03T22:20:50+08:00'
+  updated_at: '2026-11-05T22:42:11+08:00'
   collection_totals:
     movie: 160
