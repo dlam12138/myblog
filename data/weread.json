@@ -3,14 +3,19 @@
   "periods": {
     "weekly": {
       "period": "2026-11-02",
-      "total_seconds": 4132,
+      "total_seconds": 4688,
       "reading_days": 4,
-      "daily_average_seconds": 826,
+      "daily_average_seconds": 937,
       "books": [
         {
           "title": "萤",
           "author": "[日]村上春树",
           "seconds": 3907
+        },
+        {
+          "title": "1Q84",
+          "author": "[日]村上春树",
+          "seconds": 781
         }
       ],
       "trend": [
@@ -37,15 +42,15 @@
         {
           "date": "2026-11-06",
           "label": "11-06",
-          "seconds": 210
+          "seconds": 766
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 8277,
+      "total_seconds": 8833,
       "reading_days": 5,
-      "daily_average_seconds": 1379,
+      "daily_average_seconds": 1472,
       "books": [
         {
           "title": "没有女人的男人们",
@@ -56,6 +61,11 @@
           "title": "萤",
           "author": "[日]村上春树",
           "seconds": 3907
+        },
+        {
+          "title": "1Q84",
+          "author": "[日]村上春树",
+          "seconds": 781
         }
       ],
       "trend": [
@@ -87,15 +97,15 @@
         {
           "date": "2026-11-06",
           "label": "11-06",
-          "seconds": 210
+          "seconds": 766
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 171545,
+      "total_seconds": 172101,
       "reading_days": 47,
-      "daily_average_seconds": 553,
+      "daily_average_seconds": 555,
       "books": [
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -202,7 +212,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 8277
+          "seconds": 8833
         },
         {
           "date": "2026-12-01",
@@ -213,7 +223,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 171708,
+      "total_seconds": 172264,
       "reading_days": 48,
       "daily_average_seconds": null,
       "books": [
@@ -312,7 +322,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 171545
+          "seconds": 172101
         }
       ]
     }
@@ -1559,7 +1569,7 @@
       },
       {
         "date": "2026-11-06",
-        "seconds": 210
+        "seconds": 766
       },
       {
         "date": "2026-11-07",
@@ -1790,10 +1800,10 @@
         "title": "1Q84",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/25/cpPlatform_mVSPDrGmmewU4zqXSfTYf3/t6_cpPlatform_mVSPDrGmmewU4zqXSfTYf3.jpg",
-        "highlights": 2,
+        "highlights": 9,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1793972032
+        "sort": 1793974137
       },
       {
         "id": "41611866",
@@ -1965,6 +1975,62 @@
       "CB_75F7of7odC1375V75U8WF4m4"
     ],
     "entries": [
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "我是谁，现在要到哪儿去，去干什么，你们肯定没法想象。青豆嘴唇一动不动地对他们说。你们被囚禁在这里，哪儿也去不成。既不能前进，也不能后退。但我不同。我有工作得去处理。我有必须完成的使命，所以先告辞啦。",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "迷你裙一直翻到腰际。管它呢，她想。想看就看。就算看见了裙子底下，也别想看透我这个人。何况修长美丽的双腿正是最令青豆自豪的地方。",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "多数情况下吸引人们关注的，与其说是处于静态时的相貌好坏，不如说是神采灵动时的优雅自然。",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "“那么，一旦做了这样的事，往后的日常风景，该怎么说呢，看上去也许会和平常有点不一样。我也有过这样的经验。但是，不要被外表迷惑。现实永远只有一个。​”",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "“另外，​”司机对着后视镜说，​“有一件事想请您记住：事物往往和外表不一样。​”",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "坐在这儿，悠闲地欣赏音质上佳的音乐，对我来说是没关系的。反正再怎么努力，咱们也不可能脱身。到了这个份上，就只能听天由命啦。我只是说，如果您有急事，也不是没有非常手段。​”",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "话虽然说完了，却留下了余意未尽的块状的小小沉默。在狭窄的车厢内，那小块像虚构的小云朵般飘来飘去，害得青豆总是心绪不宁。",
+        "original": "",
+        "chapter": "第1章 青豆 不要被外表迷惑",
+        "date": "2026-11-06"
+      },
       {
         "book_id": "3300035142",
         "kind": "highlight",
@@ -5958,9 +6024,9 @@
         "date": "2026-09-29"
       }
     ],
-    "total_highlights": 847,
+    "total_highlights": 854,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-06T21:37:20+08:00"
+  "updated_at": "2026-11-06T22:12:44+08:00"
 }
