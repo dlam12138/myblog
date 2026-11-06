@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-02",
-      "total_seconds": 4688,
+      "total_seconds": 7349,
       "reading_days": 4,
-      "daily_average_seconds": 937,
+      "daily_average_seconds": 1224,
       "books": [
         {
           "title": "萤",
@@ -15,7 +15,7 @@
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 781
+          "seconds": 3442
         }
       ],
       "trend": [
@@ -42,15 +42,15 @@
         {
           "date": "2026-11-06",
           "label": "11-06",
-          "seconds": 766
+          "seconds": 3427
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 8833,
+      "total_seconds": 11494,
       "reading_days": 5,
-      "daily_average_seconds": 1472,
+      "daily_average_seconds": 1642,
       "books": [
         {
           "title": "没有女人的男人们",
@@ -65,7 +65,7 @@
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 781
+          "seconds": 3442
         }
       ],
       "trend": [
@@ -97,15 +97,15 @@
         {
           "date": "2026-11-06",
           "label": "11-06",
-          "seconds": 766
+          "seconds": 3427
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 172101,
+      "total_seconds": 174762,
       "reading_days": 47,
-      "daily_average_seconds": 555,
+      "daily_average_seconds": 561,
       "books": [
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -212,7 +212,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 8833
+          "seconds": 11494
         },
         {
           "date": "2026-12-01",
@@ -223,7 +223,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 172264,
+      "total_seconds": 174925,
       "reading_days": 48,
       "daily_average_seconds": null,
       "books": [
@@ -322,14 +322,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 172101
+          "seconds": 174762
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-06",
+    "through": "2026-11-07",
     "days": [
       {
         "date": "2026-01-01",
@@ -1569,11 +1569,11 @@
       },
       {
         "date": "2026-11-06",
-        "seconds": 766
+        "seconds": 3427
       },
       {
         "date": "2026-11-07",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-08",
@@ -1800,10 +1800,10 @@
         "title": "1Q84",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/25/cpPlatform_mVSPDrGmmewU4zqXSfTYf3/t6_cpPlatform_mVSPDrGmmewU4zqXSfTYf3.jpg",
-        "highlights": 9,
+        "highlights": 33,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1793974137
+        "sort": 1793979146
       },
       {
         "id": "41611866",
@@ -1975,6 +1975,198 @@
       "CB_75F7of7odC1375V75U8WF4m4"
     ],
     "entries": [
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "所以当我置身于数学中，有时会觉得自己渐渐变得透明起来。这常常让人恐惧。",
+        "original": "",
+        "chapter": "第4章 天吾 假如你希望这样",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "在人生中，事物未必采取最短距离向下流动。",
+        "original": "",
+        "chapter": "第4章 天吾 假如你希望这样",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "这个电话打过去可能给对方带来麻烦，这种散文式的思维好像从不会浮现在他那蛋形的脑袋里。",
+        "original": "",
+        "chapter": "第4章 天吾 假如你希望这样",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "工作，干活，毫无意义地死掉。连他曾经在这个世界上存在过的事，不久也将被忘却。还这么年轻，怪可怜的。别人也许会这么说，也许不会。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "我在此地，同时又不在此地。我同时处于两个场所。尽管违反爱因斯坦的定理，但也没办法。这就是杀人者的禅。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "世上有形形色色的死法，但恐怕再不会有如此惬意的死法了。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "风儿掠过波西米亚绿色的草原。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "青豆追忆着。但时间在记忆中纠缠在一起，像乱成一团的毛线，失去了笔直的中轴，前后混乱，左右不分。抽",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "必须聚精会神地走下阶梯。但她无法中止思考。当时的情景绵绵不绝地浮上脑际，无比鲜明。夏夜，狭窄的床，隐约的汗味。口中喃喃的絮语。无法言喻的心情。已经遗忘的约定。未曾实现的希望。走投无路的憧憬。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "我移动，故我存在。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "蜘蛛除了结网，并没有别的能耐，除了在那儿死死守候，再也没有其他生活方式可以选择。坚守在某处苦等猎物，直到寿命终结，死去，干枯。",
+        "original": "",
+        "chapter": "第3章 青豆 几个被改变的事实",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "小松的话总是正确的。为什么呢？",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "一旦向社会说了谎话，就不得不把谎言永远继续下去，得一直圆谎。无论在心理上还是技术上，这都不是简单的事",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "一帮家伙挤在昏暗的洞穴里，一面互相吹捧、互舔伤口、乱使绊子，一面还大言不惭地标榜什么文学的使命。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "世上的人大多不懂得小说的真正价值，却又不愿被世间的潮流遗弃，只要有本书得了奖成了话题，就会买来看",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "自己是否真的渴望成为职业小说家，天吾不清楚。自己有没有写小说的才华，这也不清楚。心中清楚的只有一个事实：每天非得写小说不可。写文章对他来说就如同呼吸一样。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "他便像月球背面的岩石那样沉默",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "锐利的精神不可能产生于舒适的环境中。这是他的信条。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "不会不必要地炫耀自己，却博览群书，知识全面而细致。不仅如此，还独具慧眼，能凭直觉看穿他人、看透作品。其中多有偏见，不过对他而言，偏见也是真实的重要因素之一。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "不过，给她一个机会总不算坏事吧？​”天吾说。“你的意思是把她扔进水里，看看她是浮起来还是沉下去？​”",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "文章这东西，要么是天生就有文才，要么是死命努力学会的。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "它说来就来忽然造访，像无声的海啸，排山倒海地汹涌而至。等回过神来，它已经矗立在眼前，手脚已经麻痹，时间长河忽然断流，周围的空气变得稀薄，呼吸无法正常进行。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "世界像一锅稀粥，黏糊糊地没有骨骼，无从把握。它还没有在脑中形成记忆，就从窗外一掠而过。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "既无前因又无后果，仿佛被洪水淹没的街市上的尖塔，这段记忆孤零零地，在滚滚浊流中探出头来。",
+        "original": "",
+        "chapter": "第2章 天吾 另有主意",
+        "date": "2026-11-06"
+      },
       {
         "book_id": "3300035142",
         "kind": "highlight",
@@ -6024,9 +6216,9 @@
         "date": "2026-09-29"
       }
     ],
-    "total_highlights": 854,
+    "total_highlights": 878,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-06T22:12:44+08:00"
+  "updated_at": "2026-11-07T07:30:36+08:00"
 }
