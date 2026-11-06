@@ -1,0 +1,13 @@
+.profile .home-highlight { width: min(660px, 100%); margin: 18px auto 0; padding: 24px; border: 1px solid var(--border); border-radius: 6px; background: var(--theme); text-align: center; }
+.home-highlight-content { min-width: 0; }
+.home-highlight blockquote { margin: -3px 0 18px; padding: 0; border: 0; font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; font-size: 19px; line-height: 1.95; letter-spacing: .025em; color: var(--content); text-indent: 2em; text-align: left; white-space: pre-line; overflow-wrap: anywhere; }
+.home-highlight-date { margin-bottom: 12px; color: var(--secondary); font-size: 12px; line-height: 1.8; }
+.home-highlight-book { color: var(--primary); font-size: 14px; line-height: 1.8; }
+.home-highlight-author, .home-highlight-chapter { color: var(--secondary); font-size: 12px; line-height: 1.8; }
+.home-highlight [hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .profile .home-highlight { margin-top: 10px; padding: 18px 15px; }
+  .home-highlight blockquote { font-size: 17px; line-height: 1.95; }
+  .home-highlight-date { font-size: 11px; }
+  .home-highlight-book { font-size: 13px; }
+}

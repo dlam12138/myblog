@@ -1,0 +1,32 @@
+{{- $snapshot := hugo.Data.weread | default dict -}}
+{{- $pool := slice -}}
+{{- $fallback := slice -}}
+{{- range $snapshot.notebooks.entries -}}
+  {{- if eq .kind "highlight" -}}
+    {{- $match := where $snapshot.notebooks.books "id" .book_id -}}
+    {{- if $match -}}
+      {{- $book := index $match 0 -}}
+      {{- $item := dict "text" .text "book" $book.title "author" $book.author "date" .date "chapter" .chapter -}}
+      {{- $fallback = $fallback | append $item -}}
+      {{- if and (ge (len .text) 18) (le (len .text) 240) -}}{{- $pool = $pool | append $item -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $pool -}}{{- $pool = $fallback -}}{{- end -}}
+{{- if $pool -}}
+  {{- $first := index $pool 0 -}}
+  <figure class="home-highlight" data-home-highlight aria-label="我的阅读划线">
+    <div class="home-highlight-content">
+      <blockquote data-highlight-text>{{ $first.text }}</blockquote>
+      <figcaption>
+        <p class="home-highlight-date" data-highlight-date>{{ with $first.date }}你在 {{ (time.AsTime .).Format "2006/1/2" }} 留下的划线{{ end }}</p>
+        <p class="home-highlight-book" data-highlight-book>《{{ $first.book }}》</p>
+        <p class="home-highlight-author" data-highlight-author>{{ $first.author }}</p>
+        <p class="home-highlight-chapter" data-highlight-chapter>{{ $first.chapter }}</p>
+      </figcaption>
+    </div>
+  </figure>
+  <script type="application/json" id="home-highlights-data">{{ $pool | jsonify | safeJS }}</script>
+  {{- $script := resources.Get "js/home-highlight.js" | minify | fingerprint -}}
+  <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+{{- end -}}

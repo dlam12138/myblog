@@ -1,0 +1,1761 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-06T21:02:49.114815+08:00",
+  "calendar": {
+    "year": 2026,
+    "through": "2026-11-06",
+    "days": [
+      {
+        "date": "2026-01-01",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-02",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-03",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-04",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-05",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-01-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-07",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-08",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-09",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-10",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-11",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-12",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-13",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-01-14",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-15",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-16",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-01-17",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-18",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-19",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-01-20",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-01-21",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-01-22",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-23",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-01-24",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-01-25",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-26",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-27",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-28",
+        "seconds": 0
+      },
+      {
+        "date": "2026-01-29",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-01-30",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-01-31",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-02-01",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-02-02",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-02-03",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-02-04",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-02-05",
+        "seconds": 600
+      },
+      {
+        "date": "2026-02-06",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-02-07",
+        "seconds": 600
+      },
+      {
+        "date": "2026-02-08",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-09",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-02-10",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-02-11",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-12",
+        "seconds": 600
+      },
+      {
+        "date": "2026-02-13",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-02-14",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-15",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-02-16",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-02-17",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-18",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-02-19",
+        "seconds": 600
+      },
+      {
+        "date": "2026-02-20",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-02-21",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-22",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-02-23",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-24",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-02-25",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-26",
+        "seconds": 0
+      },
+      {
+        "date": "2026-02-27",
+        "seconds": 600
+      },
+      {
+        "date": "2026-02-28",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-03-01",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-03-02",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-03-03",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-04",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-03-05",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-07",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-03-08",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-03-09",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-03-10",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-11",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-03-12",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-13",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-14",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-03-15",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-03-16",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-17",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-18",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-19",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-20",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-21",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-03-22",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-03-23",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-24",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-25",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-26",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-27",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-03-28",
+        "seconds": 600
+      },
+      {
+        "date": "2026-03-29",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-03-30",
+        "seconds": 0
+      },
+      {
+        "date": "2026-03-31",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-01",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-04-02",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-03",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-04-04",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-05",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-04-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-07",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-08",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-04-09",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-04-10",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-04-11",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-12",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-04-13",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-14",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-15",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-16",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-04-17",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-18",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-04-19",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-04-20",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-21",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-22",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-04-23",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-04-24",
+        "seconds": 0
+      },
+      {
+        "date": "2026-04-25",
+        "seconds": 600
+      },
+      {
+        "date": "2026-04-26",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-04-27",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-04-28",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-04-29",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-04-30",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-05-01",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-05-02",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-03",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-04",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-05-05",
+        "seconds": 600
+      },
+      {
+        "date": "2026-05-06",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-05-07",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-05-08",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-05-09",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-05-10",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-05-11",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-05-12",
+        "seconds": 600
+      },
+      {
+        "date": "2026-05-13",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-05-14",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-15",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-05-16",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-05-17",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-18",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-05-19",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-20",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-21",
+        "seconds": 600
+      },
+      {
+        "date": "2026-05-22",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-23",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-24",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-05-25",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-26",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-05-27",
+        "seconds": 0
+      },
+      {
+        "date": "2026-05-28",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-29",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-05-30",
+        "seconds": 600
+      },
+      {
+        "date": "2026-05-31",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-01",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-06-02",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-03",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-06-04",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-06-05",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-06-06",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-06-07",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-06-08",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-09",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-06-10",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-06-11",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-06-12",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-13",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-06-14",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-06-15",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-06-16",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-17",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-06-18",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-06-19",
+        "seconds": 600
+      },
+      {
+        "date": "2026-06-20",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-21",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-06-22",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-23",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-24",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-06-25",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-06-26",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-06-27",
+        "seconds": 0
+      },
+      {
+        "date": "2026-06-28",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-06-29",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-06-30",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-07-01",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-07-02",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-07-03",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-07-04",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-05",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-07-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-07",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-08",
+        "seconds": 600
+      },
+      {
+        "date": "2026-07-09",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-07-10",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-07-11",
+        "seconds": 600
+      },
+      {
+        "date": "2026-07-12",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-07-13",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-07-14",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-07-15",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-07-16",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-17",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-07-18",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-19",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-07-20",
+        "seconds": 600
+      },
+      {
+        "date": "2026-07-21",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-07-22",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-23",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-07-24",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-07-25",
+        "seconds": 600
+      },
+      {
+        "date": "2026-07-26",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-27",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-07-28",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-29",
+        "seconds": 0
+      },
+      {
+        "date": "2026-07-30",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-07-31",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-01",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-02",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-03",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-08-04",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-08-05",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-06",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-07",
+        "seconds": 600
+      },
+      {
+        "date": "2026-08-08",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-09",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-10",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-08-11",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-12",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-08-13",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-14",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-15",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-08-16",
+        "seconds": 600
+      },
+      {
+        "date": "2026-08-17",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-18",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-08-19",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-08-20",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-21",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-08-22",
+        "seconds": 0
+      },
+      {
+        "date": "2026-08-23",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-08-24",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-08-25",
+        "seconds": 600
+      },
+      {
+        "date": "2026-08-26",
+        "seconds": 600
+      },
+      {
+        "date": "2026-08-27",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-08-28",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-08-29",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-08-30",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-08-31",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-01",
+        "seconds": 600
+      },
+      {
+        "date": "2026-09-02",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-03",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-04",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-05",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-06",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-07",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-09-08",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-09-09",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-10",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-11",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-09-12",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-09-13",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-09-14",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-15",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-09-16",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-09-17",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-09-18",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-09-19",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-09-20",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-09-21",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-22",
+        "seconds": 600
+      },
+      {
+        "date": "2026-09-23",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-09-24",
+        "seconds": 0
+      },
+      {
+        "date": "2026-09-25",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-26",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-09-27",
+        "seconds": 600
+      },
+      {
+        "date": "2026-09-28",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-29",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-09-30",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-10-01",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-02",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-10-03",
+        "seconds": 2100
+      },
+      {
+        "date": "2026-10-04",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-10-05",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-10-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-07",
+        "seconds": 600
+      },
+      {
+        "date": "2026-10-08",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-10-09",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-10-10",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-10-11",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-10-12",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-10-13",
+        "seconds": 5700
+      },
+      {
+        "date": "2026-10-14",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-10-15",
+        "seconds": 600
+      },
+      {
+        "date": "2026-10-16",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-17",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-10-18",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-19",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-10-20",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-10-21",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-10-22",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-10-23",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-10-24",
+        "seconds": 3600
+      },
+      {
+        "date": "2026-10-25",
+        "seconds": 600
+      },
+      {
+        "date": "2026-10-26",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-27",
+        "seconds": 0
+      },
+      {
+        "date": "2026-10-28",
+        "seconds": 8100
+      },
+      {
+        "date": "2026-10-29",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-10-30",
+        "seconds": 600
+      },
+      {
+        "date": "2026-10-31",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-11-01",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-11-02",
+        "seconds": 0
+      },
+      {
+        "date": "2026-11-03",
+        "seconds": 0
+      },
+      {
+        "date": "2026-11-04",
+        "seconds": 12000
+      },
+      {
+        "date": "2026-11-05",
+        "seconds": 1200
+      },
+      {
+        "date": "2026-11-06",
+        "seconds": 0
+      },
+      {
+        "date": "2026-11-07",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-08",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-09",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-10",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-11",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-12",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-13",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-14",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-15",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-16",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-17",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-18",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-19",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-20",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-21",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-22",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-23",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-24",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-25",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-26",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-27",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-28",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-29",
+        "seconds": null
+      },
+      {
+        "date": "2026-11-30",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-01",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-02",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-03",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-04",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-05",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-06",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-07",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-08",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-09",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-10",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-11",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-12",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-13",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-14",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-15",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-16",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-17",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-18",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-19",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-20",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-21",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-22",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-23",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-24",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-25",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-26",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-27",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-28",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-29",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-30",
+        "seconds": null
+      },
+      {
+        "date": "2026-12-31",
+        "seconds": null
+      }
+    ]
+  },
+  "periods": {
+    "weekly": {
+      "period": "weekly",
+      "total_seconds": 13200,
+      "reading_days": 2,
+      "daily_average_seconds": 2640,
+      "trend": [],
+      "books": [
+        {
+          "title": "缓慢阅读手记",
+          "author": "示例作者 A",
+          "seconds": 6336
+        },
+        {
+          "title": "山间来信",
+          "author": "示例作者 B",
+          "seconds": 4224
+        },
+        {
+          "title": "日常的形状",
+          "author": "示例作者 C",
+          "seconds": 2640
+        }
+      ]
+    },
+    "monthly": {
+      "period": "monthly",
+      "total_seconds": 25200,
+      "reading_days": 3,
+      "daily_average_seconds": 4200,
+      "trend": [],
+      "books": [
+        {
+          "title": "缓慢阅读手记",
+          "author": "示例作者 A",
+          "seconds": 12096
+        },
+        {
+          "title": "山间来信",
+          "author": "示例作者 B",
+          "seconds": 8064
+        },
+        {
+          "title": "日常的形状",
+          "author": "示例作者 C",
+          "seconds": 5040
+        }
+      ]
+    },
+    "annually": {
+      "period": "annually",
+      "total_seconds": 1062900,
+      "reading_days": 225,
+      "daily_average_seconds": 3429,
+      "trend": [],
+      "books": [
+        {
+          "title": "缓慢阅读手记",
+          "author": "示例作者 A",
+          "seconds": 510192
+        },
+        {
+          "title": "山间来信",
+          "author": "示例作者 B",
+          "seconds": 340128
+        },
+        {
+          "title": "日常的形状",
+          "author": "示例作者 C",
+          "seconds": 212580
+        }
+      ]
+    },
+    "overall": {
+      "period": "overall",
+      "total_seconds": 1062900,
+      "reading_days": 225,
+      "daily_average_seconds": 3429,
+      "trend": [],
+      "books": [
+        {
+          "title": "缓慢阅读手记",
+          "author": "示例作者 A",
+          "seconds": 510192
+        },
+        {
+          "title": "山间来信",
+          "author": "示例作者 B",
+          "seconds": 340128
+        },
+        {
+          "title": "日常的形状",
+          "author": "示例作者 C",
+          "seconds": 212580
+        }
+      ]
+    }
+  },
+  "notebooks": {
+    "books": [
+      {
+        "id": "1",
+        "title": "缓慢阅读手记",
+        "author": "示例作者 A",
+        "highlights": 12,
+        "thoughts": 3,
+        "bookmarks": 2,
+        "sort": 20
+      },
+      {
+        "id": "2",
+        "title": "山间来信",
+        "author": "示例作者 B",
+        "highlights": 19,
+        "thoughts": 4,
+        "bookmarks": 2,
+        "sort": 19
+      },
+      {
+        "id": "3",
+        "title": "日常的形状",
+        "author": "示例作者 C",
+        "highlights": 26,
+        "thoughts": 5,
+        "bookmarks": 2,
+        "sort": 18
+      }
+    ],
+    "showcase_book_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entries": [
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "读书的时间，也可以是一天里安静的留白。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 1 章 · 示例章节",
+        "date": "2026-11-06"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "今天的这一页，让我想起在回家路上看到的暮色。",
+        "original": "",
+        "chapter": "第 2 章 · 示例章节",
+        "date": "2026-11-04"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "记录一句话，是为了在另一个时刻再次遇见它。",
+        "original": "",
+        "chapter": "第 3 章 · 示例章节",
+        "date": "2026-11-02"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "没有读完的书，也留下了走过的痕迹。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 4 章 · 示例章节",
+        "date": "2026-10-31"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "重要的不是一口气读了多少，而是愿意一次又一次地翻开。",
+        "original": "",
+        "chapter": "第 5 章 · 示例章节",
+        "date": "2026-10-29"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "把日常的小事写下来，时间就有了可以辨认的形状。",
+        "original": "",
+        "chapter": "第 1 章 · 示例章节",
+        "date": "2026-10-27"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "读书的时间，也可以是一天里安静的留白。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 2 章 · 示例章节",
+        "date": "2026-10-25"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "今天的这一页，让我想起在回家路上看到的暮色。",
+        "original": "",
+        "chapter": "第 3 章 · 示例章节",
+        "date": "2026-10-23"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "记录一句话，是为了在另一个时刻再次遇见它。",
+        "original": "",
+        "chapter": "第 4 章 · 示例章节",
+        "date": "2026-10-21"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "没有读完的书，也留下了走过的痕迹。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 5 章 · 示例章节",
+        "date": "2026-10-19"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "重要的不是一口气读了多少，而是愿意一次又一次地翻开。",
+        "original": "",
+        "chapter": "第 1 章 · 示例章节",
+        "date": "2026-10-17"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "把日常的小事写下来，时间就有了可以辨认的形状。",
+        "original": "",
+        "chapter": "第 2 章 · 示例章节",
+        "date": "2026-10-15"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "读书的时间，也可以是一天里安静的留白。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 3 章 · 示例章节",
+        "date": "2026-10-13"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "今天的这一页，让我想起在回家路上看到的暮色。",
+        "original": "",
+        "chapter": "第 4 章 · 示例章节",
+        "date": "2026-10-11"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "记录一句话，是为了在另一个时刻再次遇见它。",
+        "original": "",
+        "chapter": "第 5 章 · 示例章节",
+        "date": "2026-10-09"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "没有读完的书，也留下了走过的痕迹。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 1 章 · 示例章节",
+        "date": "2026-10-07"
+      },
+      {
+        "book_id": "2",
+        "kind": "highlight",
+        "text": "重要的不是一口气读了多少，而是愿意一次又一次地翻开。",
+        "original": "",
+        "chapter": "第 2 章 · 示例章节",
+        "date": "2026-10-05"
+      },
+      {
+        "book_id": "3",
+        "kind": "highlight",
+        "text": "把日常的小事写下来，时间就有了可以辨认的形状。",
+        "original": "",
+        "chapter": "第 3 章 · 示例章节",
+        "date": "2026-10-03"
+      },
+      {
+        "book_id": "1",
+        "kind": "thought",
+        "text": "读书的时间，也可以是一天里安静的留白。",
+        "original": "把脚步放慢一点，留心那些平时忽略的细节。",
+        "chapter": "第 4 章 · 示例章节",
+        "date": "2026-10-01"
+      }
+    ],
+    "total_highlights": 57,
+    "total_thoughts": 12,
+    "total_bookmarks": 6
+  }
+}

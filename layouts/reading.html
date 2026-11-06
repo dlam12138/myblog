@@ -1,0 +1,90 @@
+{{ define "main" }}
+{{ $local := eq hugo.Environment "local-preview" }}
+{{ $snapshot := hugo.Data.weread | default dict }}
+{{ $demo := false }}
+{{ if and $local (not $snapshot.periods) }}
+  {{ $snapshot = resources.Get "data/reading-demo.json" | transform.Unmarshal }}
+  {{ $demo = true }}
+{{ end }}
+<article class="reading-page" data-reading>
+  <header class="reading-header">
+    <div><p class="reading-eyebrow">READING OBSERVATORY</p><h1>{{ .Title }}</h1><p class="reading-intro">{{ .Description }}</p></div>
+    <div class="reading-source"><span>微信读书</span>{{ with $snapshot.updated_at }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "2006.01.02" }} 数据更新</time>{{ end }}{{ if $local }}<a href="{{ "_local/weread/" | relURL }}">配置与同步 <span aria-hidden="true">↗</span></a>{{ end }}</div>
+  </header>
+  {{ if $demo }}<p class="reading-notice">布局示例 · 非真实记录 <span>配置账号后自动替换为你的阅读数据。</span></p>{{ end }}
+  {{ if $snapshot.periods }}
+  {{ $annual := $snapshot.periods.annually }}
+  {{ $calendar := $snapshot.calendar }}
+  {{ $start := time.AsTime (printf "%d-01-01" (int $calendar.year)) }}
+  {{ $offset := mod (add (int $start.Weekday) 6) 7 }}
+  {{ $weeks := div (add (add (len $calendar.days) $offset) 6) 7 }}
+  <section class="reading-activity" aria-labelledby="reading-activity-title">
+    <div class="reading-section-head"><h2 id="reading-activity-title">阅读的痕迹</h2><span class="reading-year">{{ $calendar.year }}</span></div>
+    <div class="reading-heatmap-frame">
+      <div class="reading-calendar-scroll" tabindex="0" aria-label="全年阅读热力图，可横向滚动">
+        <div class="reading-calendar-layout" style="--calendar-weeks:{{ $weeks }}">
+          <div class="reading-weekdays" aria-hidden="true"><span>一</span><span></span><span>三</span><span></span><span>五</span><span></span><span>日</span></div>
+          <div class="reading-calendar-main">
+            <div class="reading-months" aria-hidden="true">{{ range seq 12 }}{{ $monthStart := time.AsTime (printf "%d-%02d-01" (int $calendar.year) .) }}{{ $column := add (div (add (sub (int $monthStart.YearDay) 1) $offset) 7) 1 }}<span style="grid-column:{{ $column }}">{{ . }}月</span>{{ end }}</div>
+            <div class="reading-heatmap" role="grid" aria-label="{{ $calendar.year }}年每日阅读与收听时长">
+              {{ if gt $offset 0 }}{{ range seq $offset }}<span class="reading-day is-padding" role="presentation"></span>{{ end }}{{ end }}
+              {{ range $i, $day := $calendar.days }}
+                {{ $known := ne $day.seconds nil }}
+                {{ $level := 0 }}{{ if $known }}{{ if ge $day.seconds 10800 }}{{ $level = 4 }}{{ else if ge $day.seconds 3600 }}{{ $level = 3 }}{{ else if ge $day.seconds 1800 }}{{ $level = 2 }}{{ else if gt $day.seconds 0 }}{{ $level = 1 }}{{ end }}{{ end }}
+                <button type="button" class="reading-day{{ if not $known }} is-future{{ end }}" role="gridcell" data-day="{{ $day.date }}" data-seconds="{{ if $known }}{{ $day.seconds }}{{ end }}" data-level="{{ $level }}" tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}" aria-label="{{ $day.date }}，{{ if $known }}{{ div (int $day.seconds) 60 }}分钟{{ else }}尚未到来{{ end }}"></button>
+              {{ end }}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reading-calendar-footer"><p>每一个小格，都是与书相处的一天。</p><div class="reading-legend" aria-label="颜色越深阅读越久"><span>少</span>{{ range seq 0 4 }}<i data-level="{{ . }}"></i>{{ end }}<span>多</span></div></div>
+      <p class="reading-day-detail" data-day-detail role="status">选择一天，看看那天留给阅读的时间。</p>
+    </div>
+  </section>
+  <section class="reading-overview" aria-label="阅读统计">
+    <div class="reading-overview-head"><h2>时间的积累</h2><div class="reading-periods" role="group" aria-label="统计周期" data-periods hidden><button type="button" data-period="weekly" aria-pressed="false">本周</button><button type="button" data-period="monthly" aria-pressed="false">本月</button><button type="button" data-period="annually" aria-pressed="true">今年</button><button type="button" data-period="overall" aria-pressed="false">累计</button></div></div>
+    <dl class="reading-metrics">
+      <div><dt>阅读与收听 <span data-period-caption>今年</span></dt><dd data-metric="time">{{ partial "reading/duration.html" $annual.total_seconds }}</dd></div>
+      <div><dt>有效阅读天数</dt><dd data-metric="days">{{ if ne $annual.reading_days nil }}{{ $annual.reading_days }}<small>天</small>{{ else }}—{{ end }}</dd></div>
+      <div><dt>自然日均</dt><dd data-metric="average">{{ if ne $annual.daily_average_seconds nil }}{{ partial "reading/duration.html" $annual.daily_average_seconds }}{{ else }}—{{ end }}</dd></div>
+      <div><dt>累计划线 / 想法</dt><dd class="reading-note-metric">{{ $snapshot.notebooks.total_highlights }}<small>/</small>{{ $snapshot.notebooks.total_thoughts }}</dd></div>
+    </dl>
+    <p class="reading-definition">时长包含阅读与收听；单日满 1 分钟计为有效阅读日。日均按自然日计算。</p>
+  </section>
+  <section class="reading-ranking" aria-labelledby="reading-ranking-title"><div class="reading-section-head"><h2 id="reading-ranking-title">读得最多的书</h2><span data-ranking-period>今年 · 按阅读时长</span></div><ol data-book-ranking>
+    {{ $max := 1 }}{{ range $annual.books }}{{ $max = math.Max $max .seconds }}{{ end }}
+    {{ range $i, $book := $annual.books }}<li><span class="reading-rank">{{ printf "%02d" (add $i 1) }}</span><div class="reading-ranked-book"><strong>{{ .title }}</strong><span>{{ .author }}</span><div class="reading-time-track"><i style="width:{{ mul (div (float .seconds) (float $max)) 100 }}%"></i></div></div><span class="reading-book-time">{{ partial "reading/duration.html" .seconds }}</span></li>{{ else }}<li class="reading-empty-inline">这个周期还没有书籍排行。</li>{{ end }}
+  </ol></section>
+  <section class="reading-notebooks" aria-labelledby="reading-notes-title">
+    <div class="reading-section-head"><div><p class="reading-eyebrow">MARGINALIA</p><h2 id="reading-notes-title">笔记与划线</h2></div><span>{{ len $snapshot.notebooks.books }} 本笔记书籍</span></div>
+    <p class="reading-notes-intro">有些句子值得停留，有些想法值得记下。这里展示最近有笔记的 {{ len $snapshot.notebooks.showcase_book_ids }} 本书。</p>
+    <div class="reading-notes-layout">
+      <aside class="reading-book-filter" data-note-filters hidden><label for="reading-note-book">按书籍浏览</label><select id="reading-note-book" data-note-book><option value="all">全部展示书籍</option>{{ range $snapshot.notebooks.books }}{{ if in $snapshot.notebooks.showcase_book_ids .id }}<option value="{{ .id }}">{{ .title }}</option>{{ end }}{{ end }}</select><p class="reading-note-totals"><span>累计 {{ $snapshot.notebooks.total_highlights }} 条划线</span><span>{{ $snapshot.notebooks.total_thoughts }} 条想法 / 点评</span><span>{{ $snapshot.notebooks.total_bookmarks }} 个书签</span></p><p class="reading-definition">书签仅统计数量。内容按最近记录排序。</p></aside>
+      <div class="reading-notes-main">
+        <div class="reading-notes-tools" data-note-tools hidden><div class="reading-note-tabs" role="group" aria-label="笔记类型"><button type="button" data-note-kind="all" aria-pressed="true">全部</button><button type="button" data-note-kind="highlight" aria-pressed="false">划线</button><button type="button" data-note-kind="thought" aria-pressed="false">想法</button></div><label class="reading-search"><span class="visually-hidden">搜索笔记</span><input type="search" data-note-search placeholder="搜索一句话…" autocomplete="off"></label></div>
+        <p class="reading-note-count" data-note-count role="status">{{ len $snapshot.notebooks.entries }} 条记录</p>
+        <div class="reading-notes-list">
+          {{ range $snapshot.notebooks.entries }}
+            {{ $entry := . }}{{ $book := index (where $snapshot.notebooks.books "id" .book_id) 0 }}
+            <article class="reading-note" data-note data-kind="{{ .kind }}" data-book="{{ .book_id }}">
+              <div class="reading-note-meta"><span>{{ if eq .kind "highlight" }}划线{{ else }}我的想法{{ end }}</span>{{ with .date }}<time datetime="{{ . }}">{{ . }}</time>{{ end }}</div>
+              {{ with .original }}<blockquote class="reading-note-original">{{ . }}</blockquote>{{ end }}
+              {{ if gt (len .text) 600 }}<details class="reading-note-expand"><summary><span>{{ .text | truncate 140 }}</span><span class="reading-expand-label">展开全文</span></summary><p class="reading-note-text">{{ .text }}</p></details>{{ else }}<p class="reading-note-text{{ if eq .kind "highlight" }} is-quotation{{ end }}">{{ .text }}</p>{{ end }}
+              <footer>《{{ $book.title }}》{{ with $book.author }}<span> · {{ . }}</span>{{ end }}{{ with .chapter }}<span> / {{ . }}</span>{{ end }}</footer>
+            </article>
+          {{ end }}
+        </div>
+        <p class="reading-note-empty" data-note-empty hidden>没有找到符合条件的记录，换个词试试。</p>
+        {{ if not $snapshot.notebooks.entries }}<p class="reading-empty-inline">笔记正在慢慢积累。</p>{{ end }}
+        <nav class="reading-note-pagination" aria-label="笔记分页" data-note-pagination hidden><button type="button" data-note-prev>上一页</button><span data-note-page aria-live="polite"></span><button type="button" data-note-next>下一页</button></nav>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="reading-data">{{ $snapshot | jsonify | safeJS }}</script>
+  {{ $script := resources.Get "js/reading.js" | minify | fingerprint }}<script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+  <noscript><p class="reading-definition">启用 JavaScript 可切换统计周期、筛选笔记和查看日期详情。</p></noscript>
+  {{ else }}
+  <div class="reading-empty"><span class="reading-empty-rule"></span><h2>让阅读，留下痕迹。</h2><p>阅读记录正在整理中，稍后再来看看。</p></div>
+  {{ end }}
+</article>
+{{ end }}

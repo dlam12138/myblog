@@ -5,7 +5,7 @@ body:has(.profile) {
 :root[data-theme="dark"] body:has(.profile) {
   background: var(--theme);
 }
-.profile img {
+.profile_inner > img {
   width: 150px;
   height: 150px;
   object-fit: cover;

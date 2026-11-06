@@ -6,7 +6,7 @@
   <span>总访问 <span id="busuanzi_value_site_pv">—</span> 次</span>
 </div>
 {{- end }}
-{{- if not hugo.IsServer }}
+{{- if and (not hugo.IsServer) (ne hugo.Environment "local-preview") }}
 {{- $tracker := resources.Get "js/visitor-stats.js" | minify | fingerprint }}
 <script src="{{ $tracker.RelPermalink }}" integrity="{{ $tracker.Data.Integrity }}" data-site-host="{{ (urls.Parse site.BaseURL).Hostname }}" defer></script>
 {{- end }}

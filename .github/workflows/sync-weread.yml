@@ -1,0 +1,55 @@
+name: Sync WeRead statistics
+
+on:
+  schedule:
+    - cron: '47 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weread-statistics-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Verify reading statistics export
+        run: python -m unittest discover -s tests -p 'test_sync_weread.py'
+      - name: Check configuration
+        id: config
+        env:
+          WEREAD_API_KEY: ${{ secrets.WEREAD_API_KEY }}
+        run: |
+          if [ -n "$WEREAD_API_KEY" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "WEREAD_API_KEY is not configured; skipping sync."
+          fi
+      - name: Read statistics using the official WeRead API
+        if: steps.config.outputs.configured == 'true'
+        env:
+          WEREAD_API_KEY: ${{ secrets.WEREAD_API_KEY }}
+        run: python scripts/sync_weread.py
+      - name: Publish only when statistics change
+        if: steps.config.outputs.configured == 'true'
+        run: |
+          git add -- data/weread.json
+          if git diff --cached --quiet; then
+            echo "No statistic changes; no deployment needed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync WeRead reading statistics'
+          git pull --rebase origin main
+          git push origin HEAD:main

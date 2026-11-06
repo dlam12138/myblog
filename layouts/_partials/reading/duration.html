@@ -1,0 +1,5 @@
+{{- $seconds := int . -}}
+{{- $hours := div $seconds 3600 -}}
+{{- $minutes := div (mod $seconds 3600) 60 -}}
+{{- if gt $hours 0 -}}{{ $hours }}<small>小时</small>{{ end -}}
+{{- $minutes }}<small>分钟</small>
