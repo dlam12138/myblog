@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-02",
-      "total_seconds": 23433,
-      "reading_days": 5,
-      "daily_average_seconds": 3347,
+      "total_seconds": 35892,
+      "reading_days": 6,
+      "daily_average_seconds": 5127,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 19526
+          "seconds": 31985
         },
         {
           "title": "萤",
@@ -47,20 +47,25 @@
         {
           "date": "2026-11-07",
           "label": "11-07",
-          "seconds": 16084
+          "seconds": 16265
+        },
+        {
+          "date": "2026-11-08",
+          "label": "11-08",
+          "seconds": 12278
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 27578,
-      "reading_days": 6,
-      "daily_average_seconds": 3447,
+      "total_seconds": 40037,
+      "reading_days": 7,
+      "daily_average_seconds": 5004,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 19526
+          "seconds": 31985
         },
         {
           "title": "没有女人的男人们",
@@ -107,20 +112,25 @@
         {
           "date": "2026-11-07",
           "label": "11-07",
-          "seconds": 16084
+          "seconds": 16265
+        },
+        {
+          "date": "2026-11-08",
+          "label": "11-08",
+          "seconds": 12278
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 190846,
-      "reading_days": 48,
-      "daily_average_seconds": 611,
+      "total_seconds": 203305,
+      "reading_days": 49,
+      "daily_average_seconds": 651,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 19526
+          "seconds": 31985
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -222,7 +232,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 27578
+          "seconds": 40037
         },
         {
           "date": "2026-12-01",
@@ -233,14 +243,14 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 191009,
-      "reading_days": 49,
+      "total_seconds": 203468,
+      "reading_days": 50,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 19526
+          "seconds": 31985
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -332,7 +342,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 190846
+          "seconds": 203305
         }
       ]
     }
@@ -1583,11 +1593,11 @@
       },
       {
         "date": "2026-11-07",
-        "seconds": 16084
+        "seconds": 16265
       },
       {
         "date": "2026-11-08",
-        "seconds": 0
+        "seconds": 12278
       },
       {
         "date": "2026-11-09",
@@ -1810,10 +1820,10 @@
         "title": "1Q84",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/25/cpPlatform_mVSPDrGmmewU4zqXSfTYf3/t6_cpPlatform_mVSPDrGmmewU4zqXSfTYf3.jpg",
-        "highlights": 95,
+        "highlights": 111,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794066035
+        "sort": 1794116447
       },
       {
         "id": "41611866",
@@ -1985,6 +1995,134 @@
       "CB_75F7of7odC1375V75U8WF4m4"
     ],
     "entries": [
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "没错，这个世界上什么事都可能发生。只有一个办法，凭借自己的双手双脚爬到顶端，亲眼确认那里到底有什么——抑或没有什么。",
+        "original": "",
+        "chapter": "第31章 天吾与青豆 就像豆子裹在豆荚里",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "青豆在他一无所知的地方送走了这二十年岁月，成长为一位美丽的成年女子。然而天吾却在转瞬之间，便将那些场所和时间毫无保留地吸纳进体内，化作自己鲜活的血肉。",
+        "original": "",
+        "chapter": "第29章 青豆 再也不放开这只手",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "如果见到了他，你们要在滑梯上做什么呢？”“一起赏月。”“好浪漫。”Tamaru像是羡慕不已地说。",
+        "original": "",
+        "chapter": "第26章 青豆 好浪漫",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "你们的人生对你们自己而言，一定有重大意义，而且是无可替代的。这我自然明白。但对我来说却是可有可无的无所谓的东西。在我看来，你们都不过是从布景前一闪而逝的微不足道的剪影。",
+        "original": "",
+        "chapter": "第19章 牛河 他能做到而普通人做不到的事",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "看来面对新的一天，在几乎还未开始的时候，他们就已厌烦之极、筋疲力尽了",
+        "original": "",
+        "chapter": "第16章 牛河 能干、坚忍但麻木的机器",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "知识和才能说到底不过是工具，不足以炫耀。",
+        "original": "",
+        "chapter": "第13章 牛河 这就是重新回到原点？",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "然而自我一旦诞生在这个世界上，便只能作为伦理的承担者生存下去。",
+        "original": "",
+        "chapter": "第11章 青豆 既蛮不讲理，又缺乏善心",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "沉默。像还没有镌刻文字的石版一样的沉默。",
+        "original": "",
+        "chapter": "第11章 青豆 既蛮不讲理，又缺乏善心",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "丰沛的才能就像丰沛的水流，恐怕能在各种各样的地方找到出口吧。",
+        "original": "",
+        "chapter": "第10章 牛河 搜集确凿的证据",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "青豆悟到，这就是生存下去的意义。人被赋予希望，以此为燃料为目的度过人生。没有希望，人就活不下去。",
+        "original": "",
+        "chapter": "第5章 青豆 无论如何屏息静气",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "“虽是孑然一身，但并不孤独。”",
+        "original": "",
+        "chapter": "第2章 青豆 孑然一身，却不孤独",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "“没有。我没进过监狱，也没有长期躲在什么地方。人们说，没有这样的机会，就很难把《追忆似水年华》通读一遍。”",
+        "original": "",
+        "chapter": "第2章 青豆 孑然一身，却不孤独",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "连两三天后的命运都不知道，却要为十五年后的健康忧心，有何必要？",
+        "original": "",
+        "chapter": "第1章 牛河 冲击意识的遥远边缘",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "不过，我怎么也无法开始行动。该怎么说呢，一涉及内心的问题，我就是个胆小鬼。这才是致命的问题。”",
+        "original": "",
+        "chapter": "第24章 天吾 趁着暖意尚存",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "我觉得，对我来说更迫切的问题，是迄今为止我没能认真地爱上谁。有生以来，我从没有无条件地爱过一个人，从没有产生过为了谁可以抛舍一切的心情。连一次都没有。”",
+        "original": "",
+        "chapter": "第24章 天吾 趁着暖意尚存",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "3300035142",
+        "kind": "highlight",
+        "text": "我没有时间去承担别人的生命。仅仅是承受自己的生命之重、承受自己那份孤独，就已经竭尽全力了。",
+        "original": "",
+        "chapter": "第21章 青豆 我该怎么办？",
+        "date": "2026-11-08"
+      },
       {
         "book_id": "3300035142",
         "kind": "highlight",
@@ -6722,9 +6860,9 @@
         "date": "2026-09-29"
       }
     ],
-    "total_highlights": 940,
+    "total_highlights": 956,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-08T06:18:18+08:00"
+  "updated_at": "2026-11-08T14:42:25+08:00"
 }
