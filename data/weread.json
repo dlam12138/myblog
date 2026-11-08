@@ -2,70 +2,18 @@
   "schema_version": 2,
   "periods": {
     "weekly": {
-      "period": "2026-11-02",
-      "total_seconds": 37139,
-      "reading_days": 6,
-      "daily_average_seconds": 5305,
-      "books": [
-        {
-          "title": "1Q84",
-          "author": "[日]村上春树",
-          "seconds": 31985
-        },
-        {
-          "title": "萤",
-          "author": "[日]村上春树",
-          "seconds": 3907
-        },
-        {
-          "title": "三体全集（全三册）",
-          "author": "刘慈欣",
-          "seconds": 1236
-        }
-      ],
-      "trend": [
-        {
-          "date": "2026-11-02",
-          "label": "11-02",
-          "seconds": 0
-        },
-        {
-          "date": "2026-11-03",
-          "label": "11-03",
-          "seconds": 999
-        },
-        {
-          "date": "2026-11-04",
-          "label": "11-04",
-          "seconds": 830
-        },
-        {
-          "date": "2026-11-05",
-          "label": "11-05",
-          "seconds": 2093
-        },
-        {
-          "date": "2026-11-06",
-          "label": "11-06",
-          "seconds": 3427
-        },
-        {
-          "date": "2026-11-07",
-          "label": "11-07",
-          "seconds": 16265
-        },
-        {
-          "date": "2026-11-08",
-          "label": "11-08",
-          "seconds": 13525
-        }
-      ]
+      "period": "2026-11-09",
+      "total_seconds": 0,
+      "reading_days": 0,
+      "daily_average_seconds": 0,
+      "books": [],
+      "trend": []
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 41284,
+      "total_seconds": 42379,
       "reading_days": 7,
-      "daily_average_seconds": 5160,
+      "daily_average_seconds": 4708,
       "books": [
         {
           "title": "1Q84",
@@ -85,7 +33,7 @@
         {
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
-          "seconds": 1236
+          "seconds": 2327
         }
       ],
       "trend": [
@@ -127,15 +75,15 @@
         {
           "date": "2026-11-08",
           "label": "11-08",
-          "seconds": 13525
+          "seconds": 14620
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 204552,
+      "total_seconds": 205647,
       "reading_days": 49,
-      "daily_average_seconds": 655,
+      "daily_average_seconds": 657,
       "books": [
         {
           "title": "1Q84",
@@ -242,7 +190,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 41284
+          "seconds": 42379
         },
         {
           "date": "2026-12-01",
@@ -253,7 +201,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 204715,
+      "total_seconds": 205810,
       "reading_days": 50,
       "daily_average_seconds": null,
       "books": [
@@ -352,14 +300,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 204552
+          "seconds": 205647
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-08",
+    "through": "2026-11-09",
     "days": [
       {
         "date": "2026-01-01",
@@ -1607,11 +1555,11 @@
       },
       {
         "date": "2026-11-08",
-        "seconds": 13525
+        "seconds": 14620
       },
       {
         "date": "2026-11-09",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-10",
@@ -1830,10 +1778,10 @@
         "title": "三体全集（全三册）",
         "author": "刘慈欣",
         "cover": "https://cdn.weread.qq.com/weread/cover/80/yuewen_695233/t6_yuewen_6952331784884457.jpg",
-        "highlights": 3,
+        "highlights": 5,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794130259
+        "sort": 1794149946
       },
       {
         "id": "3300035142",
@@ -2015,6 +1963,22 @@
       "CB_6gh4tD4t10BT76t75UDjiAOD"
     ],
     "entries": [
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "现在他知道，“C:＞”提示符后面其实是一个无底深渊。",
+        "original": "",
+        "chapter": "4 三体、周文王、长夜",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "“三天后，也就是十四日，在凌晨一点钟至五点钟，整个宇宙将为你闪烁。”",
+        "original": "",
+        "chapter": "3 射手和农场主",
+        "date": "2026-11-08"
+      },
       {
         "book_id": "695233",
         "kind": "highlight",
@@ -5928,9 +5892,9 @@
         "date": "2026-10-08"
       }
     ],
-    "total_highlights": 959,
+    "total_highlights": 961,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-08T21:51:41+08:00"
+  "updated_at": "2026-11-09T06:28:58+08:00"
 }
