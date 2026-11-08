@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-02",
-      "total_seconds": 35892,
+      "total_seconds": 37139,
       "reading_days": 6,
-      "daily_average_seconds": 5127,
+      "daily_average_seconds": 5305,
       "books": [
         {
           "title": "1Q84",
@@ -16,6 +16,11 @@
           "title": "萤",
           "author": "[日]村上春树",
           "seconds": 3907
+        },
+        {
+          "title": "三体全集（全三册）",
+          "author": "刘慈欣",
+          "seconds": 1236
         }
       ],
       "trend": [
@@ -52,15 +57,15 @@
         {
           "date": "2026-11-08",
           "label": "11-08",
-          "seconds": 12278
+          "seconds": 13525
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 40037,
+      "total_seconds": 41284,
       "reading_days": 7,
-      "daily_average_seconds": 5004,
+      "daily_average_seconds": 5160,
       "books": [
         {
           "title": "1Q84",
@@ -76,6 +81,11 @@
           "title": "萤",
           "author": "[日]村上春树",
           "seconds": 3907
+        },
+        {
+          "title": "三体全集（全三册）",
+          "author": "刘慈欣",
+          "seconds": 1236
         }
       ],
       "trend": [
@@ -117,15 +127,15 @@
         {
           "date": "2026-11-08",
           "label": "11-08",
-          "seconds": 12278
+          "seconds": 13525
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 203305,
+      "total_seconds": 204552,
       "reading_days": 49,
-      "daily_average_seconds": 651,
+      "daily_average_seconds": 655,
       "books": [
         {
           "title": "1Q84",
@@ -232,7 +242,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 40037
+          "seconds": 41284
         },
         {
           "date": "2026-12-01",
@@ -243,7 +253,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 203468,
+      "total_seconds": 204715,
       "reading_days": 50,
       "daily_average_seconds": null,
       "books": [
@@ -342,7 +352,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 203305
+          "seconds": 204552
         }
       ]
     }
@@ -1597,7 +1607,7 @@
       },
       {
         "date": "2026-11-08",
-        "seconds": 12278
+        "seconds": 13525
       },
       {
         "date": "2026-11-09",
@@ -1816,6 +1826,16 @@
   "notebooks": {
     "books": [
       {
+        "id": "695233",
+        "title": "三体全集（全三册）",
+        "author": "刘慈欣",
+        "cover": "https://cdn.weread.qq.com/weread/cover/80/yuewen_695233/t6_yuewen_6952331784884457.jpg",
+        "highlights": 3,
+        "thoughts": 0,
+        "bookmarks": 0,
+        "sort": 1794130259
+      },
+      {
         "id": "3300035142",
         "title": "1Q84",
         "author": "[日]村上春树",
@@ -1987,14 +2007,38 @@
       }
     ],
     "showcase_book_ids": [
+      "695233",
       "3300035142",
       "41611866",
       "CB_7l19Hz9IX2WO77I75U28z9ag",
       "CB_B264q64os13C76w75U2MpDR4",
-      "CB_6gh4tD4t10BT76t75UDjiAOD",
-      "CB_75F7of7odC1375V75U8WF4m4"
+      "CB_6gh4tD4t10BT76t75UDjiAOD"
     ],
     "entries": [
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "她像一颗星星，总是那么遥远，照到我身上的光也总是冷的。",
+        "original": "",
+        "chapter": "2 台球",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "“是的，整个人类历史也是偶然，从石器时代到今天都没什么重大变故，真幸运。但既然是幸运，总有结束的一天；现在我告诉你，结束了，做好思想准备吧。”",
+        "original": "",
+        "chapter": "1 科学边界",
+        "date": "2026-11-08"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "他们曾邀请我加入‘科学边界’，但那样的话，参加这样的研讨会就变成了一项义务，我因为精力有限就谢绝了。”",
+        "original": "",
+        "chapter": "1 科学边界",
+        "date": "2026-11-08"
+      },
       {
         "book_id": "3300035142",
         "kind": "highlight",
@@ -5882,987 +5926,11 @@
         "original": "",
         "chapter": "一",
         "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "你可以用很多说法来称呼这个自我：转变，蜕变，虚伪，背叛。\n而我称之为：教育。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我学会为了我自己而接受自己的决定，为了自己，而不是为了他。因为我需要如此，而不是他罪有应得。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "负罪感从来都与他们 无关。负罪感源于一个人对自身不幸的恐惧，与他人无关。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "她说外公已经取消了第二天的计划，甚至连每星期三固定要去的神殿也不去了，因为他想在家等着，万一我路过呢。安琪还加上一句：再过十二个小时左右我就能见到你啦！但看看谁在计算时间呢？",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "现在想来，我意识到除了理查德和泰勒，我所有的兄弟姐妹都在经济上依赖着我父母。我的家人从中间一分两半——三个离开了大山，四个留了下来。三个获得博士学位，四个没有高中文凭。裂痕已经出现，而且越来越深。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当一个人对家庭的责任与他对朋友、对社会、对自己的责任冲突时，他该怎么做？",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "你该如何感谢一个不肯弃你而去的哥哥？就在你决定不再挣扎，任凭自己下沉时，正是他抓住你的手，将你拽上了岸。这一切，没有语言能够形容。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "泰勒确实把这封信寄给了父母，并且他一旦做出承诺就再未动摇过。那年冬天，我经常给他和斯蒂芬妮打电话，斯蒂芬妮俨然成了我的亲姐姐。每当我需要找人聊聊时，他们随时都在，每次我都有很多话要说。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我们的父母被一连串虐待、操纵和控制所束缚……他们视变化为危险，不管谁要求改变，都会遭到驱逐。这是一种扭曲的家庭忠诚观念……他们称其为信仰，但这不是福音所教导的。保重。我们爱你。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "然而她却拥有我所没有的珍贵东西。尽管我现在拥有很多机会，或者也许正因为这些机会，我才失去了那个珍贵之物。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当生活本身已经如此荒唐，谁知道什么才能算作疯狂？",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我知道，作为一个从垃圾堆里爬出来的无知女孩，竟被允许去那样的地方读书，我应该感激涕零才是，但我丝毫提不起热情。我已开始思考教育让我付出的代价，开始对它心生怨恨。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "过去是一个幽灵，虚无缥缈，没什么影响力。只有未来才有分量。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我的羞耻感源自我有一个将我朝吱嘎作响的大剪刀刀刃推去，而不是将我拉走远离它们的父亲；我的羞耻感源自我躺在地上的那些时刻，源自知道母亲就在隔壁房间闭目塞听，那一刻完全没有选择去尽一个母亲的责任。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当母亲告诉我，说她没有像自己所希望的那样做一个好母亲时，她才第一次成了我的母亲。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "你是我的孩子，我本该好好保护你。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "肖恩总说是你找的茬，我猜我宁愿意相信是这样，因为这更容易。因为你坚强又理智，而任何人都能看出来肖恩不是这样。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "也许吧， 她说，但有时我觉得是我们选择了疾病，因为它们在某种程度上对我们有益。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "面对现实是痛苦的， 她写道，意识到有丑恶的东西存在，而我对此视而不见。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "不管有没有你，我都会这么做。但是没有你，我可能会输。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "在国立古代艺术美术馆，我站在卡拉瓦乔《朱迪斯砍下霍洛芬斯的头颅》面前，丝毫没有联想到杀鸡。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "第二天早餐时，其他人都在谈论他们的家庭。一个人的父亲是外交官；另一个人的父亲是牛津大学的教授。有人问起我的父母，我说我的父亲有一个废料场。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "不知何故，我竟从未意识到，我所经历的一切，姐姐可能在我之前就经历过。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“谁会知道，我们不得不把你送到剑桥，才让你重回厨房？这才是你待的地方。”他说。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他似乎一直处于频繁切换的状态，在不同的维度进进出出，不确定是要做父亲的儿子，还是妻子的丈夫。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "在我看来，爸爸有望成为西部山区财力最雄厚的疯子。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "将自己从精神奴役中解放出来\n只有我们自己才能解放我们的思想",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他说积极自由是自制，由自我掌控的自我统治。他解释说，拥有积极自由就是控制自己的思想，从非理性的恐惧和信仰中解放出来，从上瘾、迷信和所有其他形式的自我强迫中解脱出来。",
-        "original": "",
-        "chapter": "第三部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“如果你在美国，”他低声说，“无论你在哪个角落，我们都可以去找你。我在地下埋了一千加仑汽油。世界末日来临时我可以去接你，带你回家，让你平平安安的。但要是你去了大洋彼岸……”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "过去我总是轻信一切，毫不怀疑，真是令人惊讶。 我写道，全世界都是错的；只有爸爸是对的。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“她只是一个穿着漂亮衣服的伦敦人。直到她相信自己。那时，她穿什么衣服已经无关紧要了。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "决定你是谁的最强大因素来自你的内心。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "无论你成为谁，无论你把自己变成了什么，那就是你本来的样子。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "赞美对我来说是一种毒药，我被它噎住了",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我读这些书是为了学习该思考什么，而不是如何自己思考。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当我知道了地面根本不是地面，我希望自己能站在上面。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“我能在风中站稳，是因为我不是努力尝试站在风中，”我说，“风就是风。人能受得了地面上的阵阵狂风，所以也能禁得住高空的风。它们没有区别。不同的是头脑中怎么想。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "每个人都发生了变化，”他说，“其他学生都很放松，直到我们来到这么高的地方。现在他们很不自在，很紧张。而你似乎正相反。这是我第一次发现你很放松。你走动时的样子，就好像你一直住在这个屋顶上。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我感到自己在他人的审视之下，仿佛整个大厅的人都知道我在，而我本不该在那里。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "学期结束时，我感觉到世界的广大，很难想象再回到山上、回到厨房，甚至回到厨房隔壁房间的钢琴旁，是什么样子。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我本可以告诉他这一切，本可以卸下重担，让我们的关系承载它，变得更强大。可是我没有，我把这个担子留给了自己。我和尼克的感情已经贫血、营养不良、沟通不足，越来越岌岌可危。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "母亲提议去给他买药，买她能买到的最强劲的止痛药，但他拒绝了。这是上帝的痛苦，他说，他要全部感受到。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "多年来，我和父亲一直冲突不断，进行着永无休止的意志的较量。我以为我已经接受这一点，接受了我们那样的关系。但那一刻，我意识到我多么期望能结束我们之间的冲突，多么坚信将来我们会成为一对和平相处的父女。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我仰靠在枕头上，几乎立刻就睡着了，但入睡前我笑出声来。她没有寄来任何对抗链球菌或单核细胞病毒的药物，只有对付青霉素的。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我决定尝试过正常人的生活。十九年来，我一直按照父亲的意愿生活，现在我要试试别的活法。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "因为爸爸总是把信念置于安全之前。因为他相信自己是正确的，在经历了第一次车祸、第二次车祸、垃圾箱疗伤、着火、托盘坠落这些事件后，他仍坚持相信自己是对的。付出代价的是我们。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "这时我才开始体会到金钱的最大优势：考虑金钱以外的事情的能力。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当你是一个地方的一部分，在它的土壤上成长的时候，没有必要说出你来自那里。我从未说过“我来自爱达荷州”，直到我离开了那里。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我原以为那笔钱是被用来控制我的，但它却让我信守了自己的承诺：平生第一次，当我说再也不会为父亲工作时，我相信了。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "主教说我该犒劳一下自己，但我回答说不行，我必须把钱存起来。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“听着，亲爱的，”她说，“你拿到这么多，那是因为你有资格。要不要兑现，你自己决定。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“圣诞快乐，”他说，“你不会像我一样浪费这些钱的。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "好奇心是一种奢侈品，只有经济上有保障的人才有权享有。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我想要的没人能给，因为我想要重塑自我。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我从未允许自己拥有这样的特权：不确定，但拒绝让位于那些声称确定的人。我的一生都活在别人的讲述中。他们的声音铿锵有力，专制而绝对。之前我从未意识到，我的声音也可以与他们的一样有力。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我拿出日记本，写了另一则日记。与上一篇相反，在这一篇里，我对回忆做了修正。这是一个误会，我写道。如果我叫他停，他会停下来的。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他的表情令人难忘：不是愤怒或狂暴。其中没有怒火，只有平静的快乐。然后我有点儿明白了——尽管内心不愿承认——他的快乐正源于对我的羞辱。羞辱我并非事出偶然或副作用。那是他的目的。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "这就是你。你一直假装自己是别人，是比你更好的人。但 这才是你本来的样子。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我感到一阵陶醉和麻木，犹如喝醉了一般。我想对着世界大喊：这就是证据， 没有什么东西能影响到我。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他说他爱我，但这超出了他的能力范围。他不能拯救我。能拯救我的只有我自己。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "对我来说重要的不是爱情或友情，而是 我自欺欺人的能力：相信自己很坚强。查尔斯知道我并非如此，因此我永远不会原谅他。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "机会渺茫，但我是擅长抓住机会的女王。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "不知怎的，她明白我的过失并非故意为之，而是出于无知，于是她温和而坦率地纠正我。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我搬到了离大学半英里远的公寓，有了新室友。罗宾又高又壮，我第一次见她时，她穿着跑步短裤，但我没有对她目瞪口呆。我见到詹妮时，她正在喝健怡可乐。我也没有盯着可乐看，因为我见查尔斯喝过很多次。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我再也不允许自己在一场我并不理解的冲突中首当其冲。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "有的人反对平等的大潮；有的人必须从某些人那里夺取自由。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "就这样爸爸和肖恩成了同志，尽管他们只在一件事上达成了共识：上学让我变得自命不凡，我需要被慢慢拉回从前，被调教一番，变回过去的样子。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“嗯，我很生气，”他说，“即使你没有。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我真想和凡妮莎击掌庆祝，然后我才想起，她早就不和我坐在一起了。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我挂了电话，不太确定刚才听到了什么。我知道这不会持续下去，下一次我们说话的时候，一切都会不一样，此刻的柔情将被遗忘，我们之间会再次上演无休止的斗争。但今晚他想帮我，这就够了。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“没有奖学金就没有奖学金，”他说，“钱的方面也许我能帮上忙。我们会解决的。开心点儿，好吗？”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "电话那头一阵沉默，我想象父亲严肃的表情变得僵硬。我等待着想象中他正酝酿的一击，但只有一个平静的声音说：“会没事的，宝贝。”",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "考试结束了。百叶窗打开了。我走到室外，站在冬日的严寒中，凝望着瓦萨奇山脉的峰顶。我想留下。群山依旧陌生而险恶，但我想留下来。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我，缩进角落，远离其他孩子，准确地再现了童年时期我每次在主日学校上课时的情景。这是我来到这个地方以后唯一熟悉的感觉，我喜欢这种感觉。",
-        "original": "",
-        "chapter": "第二部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我并不后悔，只是感到惭愧。",
-        "original": "",
-        "chapter": "第一部分_1",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "但他凝视的眼神意味深长，他不再直视我，让我觉得路上出现了一个岔路口，我走了一条路，而他走了另一条路。那晚之后，对于是去是留我再无疑问。就好像我们正生活在未来，而我早已离开。",
-        "original": "",
-        "chapter": "第一部分_1",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "如果第一次跌倒是上帝的意志，那么第二次又是谁的意志呢？",
-        "original": "",
-        "chapter": "第一部分_1",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我惊慌失措。我的思绪在愤恨的迷雾中疯狂又狂热地徘徊。那状态就像做梦一般，就好像那种歇斯底里让我从五分钟前还需要相信的虚构中解脱了出来。",
-        "original": "",
-        "chapter": "第一部分_1",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“她做，我也做。”肖恩说。他的声音里没有了斗志。我从未见过肖恩向爸爸屈服，一次也没有，但这次他决定服输。他明白，如果他 不屈服，我肯定会屈服。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我的内心有什么东西突然断裂，犹如大坝决堤一般。我感到摇摇欲坠，无法站稳。我想尖叫，但尖叫被扼住了；我快淹死了。我无处可去。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“在我所有的孩子中，”她说，“我原以为你才是那个穿越熊熊大火冲出这里的人。我从没料到会是泰勒——那令人意外——而不是你 。你不要留下。走吧。不要让任何事阻止你走。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "但愿我最好的朋友回来， 她写道，他受伤之前，我从没受过伤害。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我盯着他的脸，看着缠在他额头和耳朵上的绷带，我的怨恨在滴血。接着我明白了自己为什么不想早点儿来。因为我一直害怕自己的感受，害怕如果他死了，我可能会为此高兴。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "母亲说我该去趟医院。我想象肖恩躺在一张白色的轮床上，生命正从他身上一点点流逝。我感到一阵失落，膝盖一弯差点瘫倒，但接下来的一刻，我感觉到了别的东西：解脱。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "泰勒起身要走。“外面有一个世界，塔拉，”他说，“一旦爸爸不再在你耳边灌输他的观点，世界就会看起来大不一样。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“是时候离开了，塔拉，”泰勒说，“你待得越久，离开的可能性就越小。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "泰勒将自己的车钥匙扔给我。“走吧。”他说。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我恨她的软弱，恨她有一颗易碎的心。他能伤害她，任何人都能那样伤害她，这不可原谅。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我这一生中，这些直觉一直在教导我一个道理——只有依靠自己，胜算才更大。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他接受了这个世界的本来面目，在其中，他是别人的所属物。他从没有过野性，所以听不到来自另一个 世界大山的狂野召唤——在那里，他既不能被拥有，也不能被人骑。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "但我想我看到了父亲，或者我所希望的父亲的样子，一位我渴望已久的守护者，一名想象出来的斗士，一个不会把我扔进暴风雪中的人，一个当我受了伤，能让我重新变得完整的人。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "大家都回到失事地点，尴尬地站在周围，浑身哆嗦，不是出于寒冷就是出于惊吓。我们没看爸爸，不想指责他。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "一月一日的早晨如往常一样来临，打垮了爸爸的精神。他再也不提千年虫。他意志消沉，每天晚上拖着身体从废料场回家，一言不发，表情凝重。他会连续几个小时坐在电视机前，头顶笼罩着一片乌云。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "但上帝并未让洪水泛滥。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“我在上一出剧里见过你。”过了一小会儿，他又说：“我想告诉你一件事。”我做好准备，不知道他要说什么，然后他说：“我想告诉你，你的歌声是我听过的最好听的。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "几乎每晚他都说以后不会再让我去了，说他迟早会在哪天晚上去虫溪剧场把我拖回家。但每次演出一开始他就来了，坐在第一排。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“我会弄到钱的，”那天晚上上床睡觉时，他对母亲说，“你带她去参加试唱吧。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "接下来发生了什么我无法想象，因为没人告诉过我，爸爸是如何把卢克腿上的火扑灭的。然后一个回忆浮现出来——那天晚上在厨房，母亲在他红肿起泡的手上涂上厚厚一层药膏，爸爸疼得龇牙咧嘴——我知道他肯定干了什么。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我一瘸一拐地穿过牧场，直到爸爸消失在视野中，才在麦草上失声崩溃。我颤抖着，大口大口地喘着粗气。我不明白我为什么哭。我还活着。我会没事的。天使们已尽了他们的本分。可我为什么无法停止颤抖呢？",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我在学习的这个技能至关重要，那就是对不懂的东西耐心阅读。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "一天下午，他又逮住我在看数学书，就让我和他抬水穿过田野，去浇他的果树，整整一小时里抬了一桶又一桶。这原本也没什么反常的，但当天正在下暴雨。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "好奇的种子已经播下，只需时间和厌倦让它成长。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我和我的那些哥哥们一样吵闹，但和泰勒在一起时，我变了。也许是音乐的魅力，也许是他的 魅力。不知为何，他让我透过他的眼睛看到了自己。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "这种情况发生在很多家庭里：某个孩子格格不入，跟不上节奏，合不上拍子。在我们家，泰勒就是那个孩子。我们其余人跳吉格舞，而他跳的是华尔兹；他对我们生活中喧闹的音乐充耳不闻，我们也听不见他宁静的复调。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "想起汇而构成人一生的所有决定——人们共同或者独自做出的那些决定，聚合起来，制造了每一桩单独事件。沙粒不可计数，叠压成沉积物，然后成为岩石。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "女人们如何生存，又如何死去，命运早已注定。由勇士们决定，也由女人们自己决定。像沙粒般数不清的选择，层层压缩，聚结成沉积物，变成岩石，直到最后化为坚固的磐石。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "接着她微笑了——不是安慰别人的微笑，而是给自己的微笑。在我看来，这个微笑既带着困惑，又饶有兴致，似乎在说：我说得对吧，没有比现实生活更有意思的了。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "她说爸爸就像一株向日葵，会在雪地里冻死，来年二月需要把他带走，种在阳光下。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "他的眼神越来越黯淡，最后完全失去了光彩。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "偏执狂和原教旨主义如何瓜分了我的人生，它们如何把我在乎的人从我身边带走，只留下学位和证书——一种体面的虚空。现在正在发生的以前也曾发生。母女分离再度重演。磁带在循环播放。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "这些年来，我多次进出她的厨房，但她从未告诉过我，眼睁睁看着女儿把自己隔绝起来，封闭在幻觉和偏执筑起的高墙里，她心里是什么滋味。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我很难相信照片上那个无忧无虑的年轻人是我父亲。他在我印象中是个疲惫不堪的中年男人，整日忧心忡忡，担惊受怕，忙于囤积粮食和弹药。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我们明白，母亲家庭的解体就是我们家的开始。两者无法并存，只有一个家能拥有她。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "你得听他们在说什么，而不是怎么说的。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "高山令其渺小，山风让其缄默。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "母亲常把自己描述成一个讨好者，说她无法阻止自己去猜测别人想要她成为什么样的人，也无法阻止自己极不情愿地强迫自己做出改变。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "若是他们问起我们为何在那里，我什么都不要说。母亲称之为“闭嘴艺术”。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "当我拿到第一份证明我是个人的法律证据时，我的感觉怪怪的，就好像权利被人剥夺了：在此之前，我从未意识到这还需要证明。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我能想象她脑子里想的是什么：自力更生 。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "她不再化妆，也不再为没化妆而道歉。",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "“你从没试过，”她叫道，“怎么知道不喜欢。”",
-        "original": "",
-        "chapter": "第一部分",
-        "date": "2026-09-29"
-      },
-      {
-        "book_id": "CB_75F7of7odC1375V75U8WF4m4",
-        "kind": "highlight",
-        "text": "我们的生活在轮回——四季轮回，昼夜轮回——在永恒的变换中轮回，每完成一次轮回，就意味着一切未有任何改变。",
-        "original": "",
-        "chapter": "序",
-        "date": "2026-09-29"
       }
     ],
-    "total_highlights": 956,
+    "total_highlights": 959,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-08T14:42:25+08:00"
+  "updated_at": "2026-11-08T21:51:41+08:00"
 }
