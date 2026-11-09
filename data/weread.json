@@ -3,17 +3,29 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 0,
-      "reading_days": 0,
-      "daily_average_seconds": 0,
-      "books": [],
-      "trend": []
+      "total_seconds": 1641,
+      "reading_days": 1,
+      "daily_average_seconds": 1641,
+      "books": [
+        {
+          "title": "三体全集（全三册）",
+          "author": "刘慈欣",
+          "seconds": 1352
+        }
+      ],
+      "trend": [
+        {
+          "date": "2026-11-09",
+          "label": "11-09",
+          "seconds": 1641
+        }
+      ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 42379,
-      "reading_days": 7,
-      "daily_average_seconds": 4708,
+      "total_seconds": 44041,
+      "reading_days": 8,
+      "daily_average_seconds": 4893,
       "books": [
         {
           "title": "1Q84",
@@ -33,7 +45,7 @@
         {
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
-          "seconds": 2327
+          "seconds": 3700
         }
       ],
       "trend": [
@@ -41,11 +53,6 @@
           "date": "2026-11-01",
           "label": "11-01",
           "seconds": 4145
-        },
-        {
-          "date": "2026-11-02",
-          "label": "11-02",
-          "seconds": 0
         },
         {
           "date": "2026-11-03",
@@ -75,15 +82,20 @@
         {
           "date": "2026-11-08",
           "label": "11-08",
-          "seconds": 14620
+          "seconds": 14641
+        },
+        {
+          "date": "2026-11-09",
+          "label": "11-09",
+          "seconds": 1641
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 205647,
-      "reading_days": 49,
-      "daily_average_seconds": 657,
+      "total_seconds": 207309,
+      "reading_days": 50,
+      "daily_average_seconds": 662,
       "books": [
         {
           "title": "1Q84",
@@ -190,7 +202,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 42379
+          "seconds": 44041
         },
         {
           "date": "2026-12-01",
@@ -201,8 +213,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 205810,
-      "reading_days": 50,
+      "total_seconds": 207472,
+      "reading_days": 51,
       "daily_average_seconds": null,
       "books": [
         {
@@ -300,7 +312,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 205647
+          "seconds": 207309
         }
       ]
     }
@@ -1555,11 +1567,11 @@
       },
       {
         "date": "2026-11-08",
-        "seconds": 14620
+        "seconds": 14641
       },
       {
         "date": "2026-11-09",
-        "seconds": 0
+        "seconds": 1641
       },
       {
         "date": "2026-11-10",
@@ -1774,14 +1786,24 @@
   "notebooks": {
     "books": [
       {
+        "id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "title": "三体",
+        "author": "刘慈欣",
+        "cover": "https://res.weread.qq.com/wrepub/CB_9hC6Qs6Pa3Wb77Z75U7WK0ns_parsecover",
+        "highlights": 1,
+        "thoughts": 0,
+        "bookmarks": 0,
+        "sort": 1794207009
+      },
+      {
         "id": "695233",
         "title": "三体全集（全三册）",
         "author": "刘慈欣",
         "cover": "https://cdn.weread.qq.com/weread/cover/80/yuewen_695233/t6_yuewen_6952331784884457.jpg",
-        "highlights": 5,
+        "highlights": 13,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794149946
+        "sort": 1794203574
       },
       {
         "id": "3300035142",
@@ -1955,14 +1977,86 @@
       }
     ],
     "showcase_book_ids": [
+      "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
       "695233",
       "3300035142",
       "41611866",
       "CB_7l19Hz9IX2WO77I75U28z9ag",
-      "CB_B264q64os13C76w75U2MpDR4",
-      "CB_6gh4tD4t10BT76t75UDjiAOD"
+      "CB_B264q64os13C76w75U2MpDR4"
     ],
     "entries": [
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "得知消息后，恐惧压倒了一切，他决定牺牲叶文洁，保护自己。",
+        "original": "",
+        "chapter": "2.寂静的春天",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "那么，还有多少在自己看来是正常甚至正义的人类行为是邪恶的呢？",
+        "original": "",
+        "chapter": "8 寂静的春天",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "不就一棵树嘛，这里最不缺的就是树，比它岁数长的老松多的是。",
+        "original": "",
+        "chapter": "8 寂静的春天",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "但燃烧是他们的命运，他们是燃烧的一代。",
+        "original": "",
+        "chapter": "8 寂静的春天",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "在中国，任何超脱飞扬的思想都会砰然坠地的，现实的引力太沉重了。",
+        "original": "",
+        "chapter": "7 疯狂年代",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "琳琳太聪明了，可是搞基础理论，不笨不行啊。",
+        "original": "",
+        "chapter": "7 疯狂年代",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "“不，是失败啊！她的世界太单纯，只有那些空灵的理论。那些东西一崩溃，就没有什么能支撑她活下去了。”",
+        "original": "",
+        "chapter": "5 叶文洁",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "女性的思维方式不同于男性，这没有高下之分，对世界来说都是必不可少的。",
+        "original": "",
+        "chapter": "5 叶文洁",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "695233",
+        "kind": "highlight",
+        "text": "岁月的风霜已消去了他们性情中所有的刚硬和火热，只剩下如水的柔和。",
+        "original": "",
+        "chapter": "5 叶文洁",
+        "date": "2026-11-09"
+      },
       {
         "book_id": "695233",
         "kind": "highlight",
@@ -4914,987 +5008,11 @@
         "original": "",
         "chapter": "序",
         "date": "2026-10-15"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这样我就有机会在上天所赐的衰老之刑面前，挺起腰杆，证明我是个好样的。但要作这个决定，我还需要一点时间。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我还知道很多更悲惨的事——在我看来，人生最大的悲哀，在于受愚弄。这些悲惨的故事还写得完吗？",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "正如毛主席所说，世上没有无缘无故的爱，也没有无缘无故的恨。你什么都不知道就为他们而死，不觉得有点肉麻吗？",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "而当我们长大之时，就有了两种选择：当傻×或是当亡命之徒。我们的选择是不当傻×，要做亡命之徒。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "在我小时，觉得这蓝幽幽的火十分神秘。在漫漫黑夜里，几乎对之顶礼膜拜，完全忘记了它是从大便中冒出来的。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "如果真的去写似水流年，就必须把一切事都写出来，包括乍看不可置信的事，不敢写出这样的事情，就是媚俗。比如不敢写这样的事，就是媚俗。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这是老天爷安排的衰老之刑，这也是你一生唯一的机会，挺起腰杆来，证明你是个好样的！",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "在我的记忆之中，\n有一朵紫罗兰熠熠生辉。\n这轻狂的姑娘！我竟未染指！！\n妈的，我好不后悔！！！",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "叔本华说：人在四十岁之前，过得很慢，过了四十岁，过得就快了。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "小的时候，我头发有三个旋（三旋打架不要命——王二注），现在只剩了一个，其他的两个歇掉了。往日的勇气，和那两个旋儿一道歇光。反正去日无多，我就和别人一样，凑合着过吧。",
-        "original": "",
-        "chapter": "二十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "虽然死法各异，但每个人身上都有足以让他们再活下去的能量。我真希望他们得到延长生命的机会，继续活下去。我自己也再不想掏出肠子挂在别人脖子上。",
-        "original": "",
-        "chapter": "二十一",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这是因为，在横死面前无动于衷，不是我的本性。",
-        "original": "",
-        "chapter": "二十一",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "所以我就去问他：老头，干吗不要脸面？他马上回答：顾不上了！",
-        "original": "",
-        "chapter": "二十一",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "自己活得不痛快，就想和别人打仗，假如大家都这么想，谁也别想过好日子了。",
-        "original": "",
-        "chapter": "二十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "活得没劲的人希望发生战争，那是很自然的想法。我们那一代人，都是在对战争的期待中长大的。以我为例，虽然一不怕疼，二不怕死，但是在和平年月里只能挖挖坑，而中国并不缺少挖坑的人。",
-        "original": "",
-        "chapter": "二十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "刘老先生给自行车打气，对不准气嘴，打不进气，就气急败坏，把自行车推倒。",
-        "original": "",
-        "chapter": "十九",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我现在明白小转铃最爱我，想和她结婚，她却不干了。",
-        "original": "",
-        "chapter": "十九",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "假如我能知道他第二天就要死了，真该把做爱的事缓缓，在棋盘上给他点机会。",
-        "original": "",
-        "chapter": "十八",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "在酷刑中勃起，在屠刀下性交，在临终时咒骂和射精，就是我从小盼望的事。",
-        "original": "",
-        "chapter": "十七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我没有因此学坏，这是因为我已经很坏，我只是因此不太想活了。",
-        "original": "",
-        "chapter": "十七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "出这主意的那位首长，后来生了个孩子没屁眼，是我妈动手术给孩子做了个人工肛门。这个故事告诉我们，随着医学的发展，干点缺德事不要紧，生孩子没屁眼可以做人工肛门，怕什么？",
-        "original": "",
-        "chapter": "十六",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "似水流年是一个人所有的一切，只有这个东西，才真正归你所有。其余的一切，都是片刻的欢娱和不幸，转眼间就已跑到那似水流年里去了。",
-        "original": "",
-        "chapter": "十六",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这些事看起来就如一个人中了邪躺在河底，眼看潺潺流水，粼粼流光，落叶，浮木，空玻璃瓶，一样一样从身上流过去。",
-        "original": "",
-        "chapter": "十六",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "岁月如流，就如月在当空，照着我们每一个人，但是每个人的生活都不一样。",
-        "original": "",
-        "chapter": "十三",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "虽然人皆有好色之心，但是被冷风一吹，李先生的这种心就没了。他想的只是：我要是不去，那女孩子会伤心。",
-        "original": "",
-        "chapter": "十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "线条这家伙就是这样，干的事又疯又傻。她自己也知道自己的所作所为是发疯，但是依然要发疯。这是因为她觉得疯一点过瘾。",
-        "original": "",
-        "chapter": "十二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "然而岁月如流，一切都已发生过了。发生过的事再也没有改变的余地。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "眼前的一切，既有真实的成分，也有虚构的成分。困难的是如何辨认，哪一些是虚构，哪一些是真实。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这个游戏的基本规则就是人家叫你干啥，不要拒绝；遇上不舒服不好受的事应该忍受，不要抱怨。只要严守这两条，师兄也莫奈他何。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "在噩梦里，说什么就有什么。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "人名不真，地点不真，唯一真实的是我写到的事。不管是龟头血肿还是贺先生跳楼，都是真的，我编这种事干什么？",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "流年似水，转眼到了不惑之年。我和大家一样，对周围的事逐渐司空见惯。过去的事过去了，未过去的事也不能叫我惊讶。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "不管他是在什么时候直了的，都只说明一件事：在贺先生身上，还有很多的生命力。别的什么都不说明。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我慢慢走回家去，那天夜里没有月亮，但有星光。对于我这样在那些年里走惯夜路的人来说，这点亮足够了。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "想到这些事我就睡不着，睡不着就要手淫，手淫伤身体。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "堂堂一个doctor，居然会为了争东西和人打起来，而这些东西居然是些屎，shit！回到大陆来，保卫东，保卫西，最后保卫大粪。“如果这不是做噩梦，那我一定是屎壳郎转世了！”",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "天将黑时起了风，冷得很。",
-        "original": "",
-        "chapter": "六",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "一个人宁可叫自己思想的器官混入别人鞋底的微尘，这种气魄实出我想象之外。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "你怎能相信，一个存心要死的人，给世界留下最后的话仅仅是“小孩走开”呢？",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "在我年轻时，死亡是我思考的主题。贺先生是我见过的第一个死人。我想在他身上了解什么是死亡，就如后来想在陈清扬身上了解什么是女人一样。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "那些日子里北京上空充满了阴霾，像一口冻结了的黏痰，终日不散。矿院死了好几个人，除贺先生跳楼，还有上吊的，服毒的，拿剪子把自己扎死的，叫人目不暇接。李先生的事，只是好笑而已，算不了大事情。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我们的看法是：世界上的人分两种，龟头血肿之人和龟头不肿之人。你要龟头不肿的人理解血肿之痛，那是完全不可能的。唯一的办法是照他裆下猛踢一脚，让他也肿起来。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "他认为大道理管小道理，其实是不讲理。大问题管小问题，实则是混淆命题。就算揭批查重要，也不能叫人龟头血肿呀？只论大小重要不重要，不论是非真伪，是混蛋逻辑。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我也把李先生当个朋友。我向来不怕得罪朋友，因为既是朋友，就不怕得罪，不能得罪的就不是朋友，这是我的一贯作风。由这一点你也可猜出，我的朋友为什么这么少。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我还在想：我真需要把这件事想明白，这要花很多时间，眼前没有工夫，也许要到我老了之后。总之，是在我死之前。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "走在大街上，汇入滚滚的人流，我想到三十三年前，我从我爸爸那儿出来，身边也有这么许多人，那一回我急急忙忙奔向前去，在十亿同胞中抢了头名，这才从微生物长成一条大汉。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我很渺小，无论做了什么，都是同样的渺小。但是只要我还在走动，就超越了死亡。现在我是诗人。虽然没发表过一行诗，但是正因为如此，我更伟大。我就像那些行吟诗人，在马上为自己吟诗，度过那些漫漫的寒夜。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "看看这一屋子人，都是叫那些怕见死人的女人轰出家门的，真叫人发指！女人呀女人，是他妈的毒蛇！",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "他和个陌生女孩待在一起，不好意思了，就这么说：“父母之命，媒妁之言……”你看他多干净，其实过一会儿，他就要操人家。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我第一次和铃子搭话，预先找过无数借口，可是都觉得不充分，不足以掩饰我要搞她的动机：那年头男女青年要不是为了这样的目的，可以一辈子不搭话。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我知道这医院不怎么样，可是一下午就把老姚治死，也太快了点儿。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我的确是我妈生的，这一点毫无问题，我也爱我妈，甚至比爱老婆还甚。但是我一定要证明，我和她期望的有所不同。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "写诗乃是我的大秘密，这种经历与性爱相仿：灵感来临时就如高潮，写在纸上就如射精，只有和我有性关系的女人才能看，怎么能叫我妈见到？我顿时觉得自己成了煺毛的鸡连个遮屁眼的东西都没有了。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我妈妈始终爱我。她对小转铃说，人生是一条寂寞的路，要有一本有趣的书来消磨旅途。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "你自己爱干啥就干啥，首先要当个正直的人，其次要当个快乐的人。什么走正路，争头名，咱们不干这事，你是我的儿子！”",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "一是可以不上学，她管开病假条，但是考试要得九十分以上。第二是如果不上学，不准出去玩，以防被人看见。第三是钱在抽屉里，可以自由取用，不过要报账，用途必须正当。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我一步步走进星星的万花筒。没有人能告诉我我在何处，没人能告诉我我是什么人，直到入睡，我心里还带着一丝迷惘。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "如果一个人不会唱，那么全世界的歌对他毫无用处；如果他会唱，那他一定要唱自己的歌。这就是说，诗人这个行当应该取消，每个人都要做自己的诗人。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我念着我的诗：前严整后零乱，最后的章节像星星一样遥远。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "满天都是星星，好像一场冻结了的大雨。这是媚人的星空。我和铃子好时，也常常晚上出去，在星空下走。那时候我们一无所有，也没有什么能妨碍我们享受静夜。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-09"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我要抱着草长马发情的伟大真诚去做一切事，而不是在人前羞羞答答地表演。在我看来，人都是为了要表演，失去了自己的存在。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "以后我要真诚地做一切事情，我要像笛卡尔一样思辨，像堂吉诃德一样攻击风车。无论写诗还是做爱，都要以极大的真诚完成。眼前就是罗得岛，我就在这里跳跃——我这么做什么都不为，这就是存在本身。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "人们可以往复杂的方向进化：在逻辑和功利之间构筑中间理论。通过学习和思想斗争，最后达到这样的境界：可以无比真诚地说出皇帝万岁和皇帝必死，并且认为，这两点之间不存在矛盾。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "假若笛卡尔是王二，他不会思辨。假若堂吉诃德是王二，他不会与风车搏斗。王二就算到了罗得岛，也不会跳跃。因为王二不存在。不但王二不存在，大多数人也不存在，这就是问题症结所在。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我不乐意想到自己写下的东西，就对小转铃说：“铃子，我们有过好时光！那一冬读书的日子，以后还会有吗？”",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "好似万丈高楼一脚蹬空",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "许由就是这样的朋友，但是现在他对我没用处。我心里的一片沉闷，只能向一个女人诉说，真想不出她是谁。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "上班下班，吃饭排粪，连做爱也是其中的一环，一切按照时间表进行，躺在牛皮里还有一点小小的奢望：出国，提副教授。一旦希望破灭，就撒起癔症。真他妈的扯淡！真他妈的扯淡得很！",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "像拾金不昧、帮助盲人老大爷回家之类的好事不是每天都能碰到，而我是一个稳定的好事来源。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬告诉我这件事以后，火车就开走了。以后我再也没见过她。",
-        "original": "",
-        "chapter": "十一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬说，那一刻她感到浑身无力，就瘫软下来，挂在我肩上。那一刻她觉得如春藤绕树，小鸟依人。她再也不想理会别的事，而且在那一瞬间把一切都遗忘。在那一瞬间她爱上了我，而且这件事永远不能改变。",
-        "original": "",
-        "chapter": "十一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬说，那篇材料里什么也没写，只有她真实的罪孽。",
-        "original": "",
-        "chapter": "十一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "但是我在深山里在她屁股上打了两下，彻底玷污了她的清白。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "那一瞬间她终于明白了在世界上有些什么，下一瞬间她就下定了决心，走上前来，接受摧残，心里快乐异常。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬说，人活在世上，就是为了忍受摧残，一直到死。想明了这一点，一切都能泰然处之。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "所以就算是罪孽，她也不知罪在何处。更主要的是，她对这罪恶一无所知。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我身上带有很多伟大友谊，要送给一切人。因为他们都不要，所以都发泄在陈清扬身上了。",
-        "original": "",
-        "chapter": "十",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "她就这样被人驾驶着看到了一切，一切都流进她心里。但是她什么都不理解。但是她很愉快，人家要她做的事她都做到了，剩下的事与她无关。她就这样在台上扮演了破鞋。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬所了解的是，现在她是破鞋。绳子捆在她身上，好像一件紧身衣。这时她浑身的曲线毕露。她看到在场的男人裤裆里都凸起来。她知道是因为她，但为什么这样，她一点不理解。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "她还说，她无疑是当地斗过的破鞋里最漂亮的一个。斗她的时候，周围好几个队的人都去看，这让她觉得无比自豪。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "每次出过斗争差，陈清扬都性欲勃发。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "挨斗时她非常熟练，一听见说到我们，就从书包里掏出一双洗得干干净净用麻绳拴好的解放鞋，往脖子上一挂，等待上台了。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "吃完了我和陈清扬倚着拖拉机站着，过来一帮老婆娘，对她品头论足。结论是她真白，难怪搞破鞋。",
-        "original": "",
-        "chapter": "九",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "当然打陈清扬屁股也不是好事，但是我想别的破鞋和野汉子之间未必有这样的事。这件事离了题，所以就没写。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "每到跨沟越坎之处，她就找个树墩子，姿仪万方地站上去，让我扛她。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "天边起了一片云，惨白惨白，翻着无数死鱼肚皮，瞪起无数死鱼眼睛。山上有一股风，无声无息地吹下去。天地间充满了悲惨的气氛。陈清扬流了很多眼泪。她说是触景伤情。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "发生过的事有无比的魅力。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "当我沿着一条路走下去的时候，心里总想着另一条路上的事。这种时候我心里很乱。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬后来说，在山上她也觉得很有趣。漫山冷雾时，腰上别着刀子，足蹬高统雨靴，走到雨丝里去。但是同样的事做多了就不再有趣。所以她还想下山，忍受人世的摧残。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬后来说，她一辈子只交了我一个朋友。她说，这一切都是因为我在河边的小屋里谈到伟大友谊。人活着总要做几件事情，这就是其中之一。以后她就没和任何人有过交情。同样的事做多了没意思。",
-        "original": "",
-        "chapter": "八",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬后来和我说，每回和我做爱都深受折磨。在内心深处她很想叫出来，想抱住我狂吻，但是她不乐意。她不想爱别人，任何人都不爱；尽管如此，我吻她脚心时，一股辛辣的感觉还是钻到她心里来。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬说，在章风山她骑在我身上一上一下，极目四野，都是灰蒙蒙的水雾。忽然间觉得非常寂寞，非常孤独。虽然我的一部分在她身体里摩擦，她还是非常寂寞，非常孤独。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "“记得记得！那会儿我醒了。你在我肚脐上亲了一下吧？好危险，差一点爱上你。”",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "等到她追出门去，我已经走了很远，我走路很快，而且从来不回头看。就因为这些原因，她根本就不爱我，也说不上喜欢。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "她处处与人合作，苦头吃得少。我们处处都不一样。",
-        "original": "",
-        "chapter": "七",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "于是我想到每个人都有自己的本质，放到合适的地方就大放光彩。",
-        "original": "",
-        "chapter": "六",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "反正要交待问题，具体交待什么，你们自己去商量。要是什么都不交待，就不放你。",
-        "original": "",
-        "chapter": "六",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "没必要说的话就不说。",
-        "original": "",
-        "chapter": "六",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "忽然间我感到很烦很累，不像二十一岁的人。我想，这样下去很快就会老了。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "她总要等有了好心情才肯性交，不是只要性交就有好心情。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我想既然她有二百块钱花不掉，我就替她花",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "那里的人习惯于把一切不是破鞋的人说成破鞋，而对真的破鞋放任自流。",
-        "original": "",
-        "chapter": "五",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "最后他也没从我嘴里套出话来。他甚至搞不清我是不是哑巴。别人说我不是哑巴，他始终不敢相信，因为他从来没听我说过一句话。他到今天想起我来，还是搞不清我是不是哑巴。想起这一点，我就万分的高兴。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "从这些体会里我得到一个结论，就是永远别让别人注意你。北京人说，不怕贼偷，就怕贼惦记。你千万别让人惦记上。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "到了这个时候我才悟到，犯不着向人证明我存在。",
-        "original": "",
-        "chapter": "四",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我始终盼着陈清扬来看我，但陈清扬始终没有来。她来的时候，我没有盼着她来。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "对于我自己来说，存在不存在没有很大的关系。假如没有人来找我，我在附近种点玉米，可以永远不出来。就因为这个原因，我对自己存不存在的事不太关心。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "大家对这种明火执仗的破鞋行径是如此的害怕，以致连说都不敢啦。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "大家都说存在的东西一定不存在，这是因为眼前的一切都是骗局。大家都说不存在的东西一定存在，比如王二，假如他不存在，这个名字是从哪里来的？",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "但是越是无可怀疑的事就越值得怀疑。很可能那条路不通到任何地方，很可能王二不在山里，很可能王二根本就不存在。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "她很难相信自己会莫名其妙地来到这极荒凉的地方，又无端地被人称做破鞋，然后就真的搞起了破鞋。这件事真叫人难以置信。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "陈清扬披头散发眼皮红肿地跑了来，劈头第一句话就是：你别怕，要是你瘫了，我照顾你一辈子。",
-        "original": "",
-        "chapter": "三",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "其实伟大友谊不真也不假，就如世上一切东西一样，你信它是真，它就真下去。你疑它是假，它就是假的。我的话也半真不假。但是我随时准备兑现我的话，哪怕天崩地裂也不退却。就因为这种态度，别人都不相信我。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "我说她竟敢觉得自己清白无辜，这本身就是最大的罪孽。照我的看法，每个人的本性都是好吃懒做，好色贪淫，假如你克勤克俭，守身如玉，这就犯了矫饰之罪，比好吃懒做、好色贪淫更可恶。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "可是我过二十一岁生日时没有预见到这一点。我觉得自己会永远生猛下去，什么也锤不了我。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "从此后受术者只知道吃草干活，别的什么都不知道，连杀都不用捆。",
-        "original": "",
-        "chapter": "二",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "该狗既无左眼，又无右眼，也就不能跑回去让队长看见——天知道它跑到哪儿去了。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "所以我保持沉默。沉默就是默认。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "这些窟窿使她产生一个希望，就是也许能向我证明，她不是破鞋。有一个人承认她不是破鞋，和没人承认大不一样。可是我偏让她失望。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "别人没有义务先弄明白你是否偷汉再决定是否管你叫破鞋。你倒有义务叫别人无法叫你破鞋。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "大家都认为，结了婚的女人不偷汉，就该面色黝黑，乳房下垂。而你脸不黑而且白，乳房不下垂而且高耸，所以你是破鞋。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
-      },
-      {
-        "book_id": "CB_6gh4tD4t10BT76t75UDjiAOD",
-        "kind": "highlight",
-        "text": "所谓破鞋者，乃是一个指称，大家都说你是破鞋，你就是破鞋，没什么道理可讲。大家说你偷了汉，你就是偷了汉，这也没什么道理可讲。",
-        "original": "",
-        "chapter": "一",
-        "date": "2026-10-08"
       }
     ],
-    "total_highlights": 961,
+    "total_highlights": 970,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-09T06:28:58+08:00"
+  "updated_at": "2026-11-09T15:12:10+08:00"
 }
