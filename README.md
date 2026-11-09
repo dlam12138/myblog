@@ -117,6 +117,47 @@ entries:
 
 热力图使用蓝色表示时长，阅读越久颜色越深，浅色和深色模式均保留清晰的圆角格子边框。首页 GitHub 图标下方居中展示个人划线摘录，首行缩进两字符，附书名、作者、章节和划线日期；每次打开或刷新首页随机选一句，优先展示较短摘录，不定时轮播。摘录来自已同步的划线，浏览首页无需调用微信读书 API；没有划线数据时不显示卡片。
 
+## 音乐
+
+导航「音乐」对应 `/music/`。上方按顺序展示推荐专辑，桌面端左侧为高清封面、右侧为完整曲目，下方为推荐理由；手机端改为纵向排列。封面悬停会抽出缓慢旋转的黑胶唱片，点击可展开该专辑的 QQ 音乐与 Apple Music 入口；手机点按同样可用。再次点击、点击外部或按 Escape 收起，键盘 Enter / 空格也可操作。唱片旋转仅为装饰效果，不代表歌曲正在播放。下方单曲按歌单分类展示，可切换分类；点击曲名跳转到配置的音乐平台，不在站内自动播放。
+
+曲目可以额外配置数字 `qq_id`（QQ 音乐 songid，不是 songmid），显示页内播放器入口；点击后才加载 QQ 音乐官方外链 iframe，不预先请求第三方播放器。切换歌曲会卸载上一首，关闭浮窗会移除播放器并恢复按钮焦点。曲名和浮窗始终保留平台收听链接，无 JavaScript 时也可外跳。iframe 的加载完成不代表音频已播放，页面不会伪造播放中状态；是否能播放、试听长度及账号要求由 QQ 音乐决定。当前《yes》两首实测显示歌曲信息，但匿名浏览器点击后仍停在 00:00，尚未验证成功出声。
+
+推荐内容维护在 `data/music.yaml`，封面放在 `static/images/music/`。例如：
+
+```yaml
+albums:
+  - id: my-album
+    title: "专辑名"
+    artist: "音乐人"
+    year: "2026"
+    genre: "INDIE"
+    cover: "/images/music/my-album.jpg"
+    url: "https://你的音乐平台专辑链接"
+    qq_url: "https://y.qq.com/n/ryqq_v2/albumDetail/专辑ID"
+    apple_url: "https://music.apple.com/地区/album/专辑名/专辑ID"
+    reason: "写下你推荐这张专辑的理由。"
+    tracks:
+      - title: "第一首歌"
+        duration: "4:12"
+        url: "https://你的音乐平台单曲链接"
+        # qq_id: 234665103  # 可选：对应曲目的 QQ 音乐数字 songid
+playlists:
+  - id: walking
+    title: "在路上"
+    description: "适合走路时听的歌。"
+    songs:
+      - title: "歌曲名"
+        artist: "音乐人"
+        album: "专辑名"
+        cover: "/images/music/my-album.jpg"
+        duration: "4:12"
+        note: "一句简短的推荐。"
+        url: "https://你的音乐平台单曲链接"
+```
+
+当前专辑保存在 `data/music.yaml`，共有八张用户指定专辑，已移除最初的示例专辑；单曲区展示 QQ 音乐公开歌单 `share`（9805630979）的十三首歌曲，按原歌单顺序排列，封面缓存在 `static/images/music/singles/`。推荐理由保留为「待补充」，可直接编辑各专辑的 `reason`。每张专辑支持独立配置 `qq_url`、`apple_url`，平台入口放在点击封面后展开的区域；曲目列表底部不再重复展示。专辑可单独平滑折叠，默认展开第一张，另有全部展开 / 收起；无 JavaScript 时完整展示所有专辑。不同平台的上架曲目可能不同，以各平台页面为准。尚未填写真实单曲歌单时，`hugo server -D` 或 `local-preview` 环境会从 `assets/data/music-demo.json` 加载明确标注的单曲布局示例，正式构建不会包含这些歌单。填写 `playlists` 后，单曲示例自动退出。动画尊重系统的「减少动态效果」设置；不启用 JavaScript 时直接展示所有歌单，封面链接仍可跳转到音乐平台。
+
 ## 访问统计
 
 首页页脚下方展示「累计访客 / 总访问次数」，使用不蒜子公共计数服务，无需账号或后端配置。脚本在全站正式页面加载，仅统计 `baseURL` 对应域名；本地 `hugo server` 和 Cloudflare 临时预览域名不发送统计请求。修改正式域名时同步更新 `baseURL`。

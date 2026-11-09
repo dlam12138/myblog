@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{ $music := hugo.Data.music | default dict }}
+{{ $playlistDemo := and (or hugo.IsServer (eq hugo.Environment "local-preview")) (not $music.playlists) }}
+{{ if $playlistDemo }}{{ $example := resources.Get "data/music-demo.json" | transform.Unmarshal }}{{ $music = merge $music (dict "playlists" $example.playlists) }}{{ end }}
+<article class="music-page" data-music>
+  <header class="music-header">
+    <p class="music-eyebrow">LISTENING ROOM</p>
+    <h1>{{ .Title }}</h1>
+    <p class="music-intro">{{ .Description }}</p>
+    <div class="music-header-foot"><span>专辑、单曲，以及想分享的理由。</span><a href="#music-singles">去听单曲 <span aria-hidden="true">↓</span></a></div>
+  </header>
+  <section class="music-albums" aria-labelledby="music-albums-title">
+    <div class="music-section-heading"><div><p class="music-eyebrow">01 / ALBUMS</p><h2 id="music-albums-title">值得完整听的专辑</h2></div><div class="music-album-controls"><span>{{ printf "%02d" (len ($music.albums | default slice)) }} 张推荐</span><button type="button" data-albums-all hidden>全部展开</button></div></div>
+    {{ range $i, $album := $music.albums }}
+    <article class="music-album" data-music-reveal data-album>
+      <h3 class="music-album-fold-heading"><button type="button" class="music-album-toggle" data-album-toggle aria-expanded="true" aria-controls="album-panel-{{ .id }}" disabled><span class="music-album-index">{{ printf "%02d" (add $i 1) }}</span><span class="music-album-summary"><strong>{{ .title }}</strong><small>{{ .artist }} · {{ .year }}</small></span><span class="music-album-count">{{ len .tracks }} 首</span><span class="music-album-chevron" aria-hidden="true"></span></button></h3>
+      <div class="music-album-panel" id="album-panel-{{ .id }}"><div class="music-album-panel-inner"><div class="music-album-panel-body">
+      <div class="music-album-main">
+        <div class="music-artwork">
+          <div class="music-record" data-music-record>
+            <a class="music-cover-link" href="{{ (.qq_url | default .apple_url | default .url) }}" target="_blank" rel="noopener noreferrer" data-music-cover aria-label="抽出《{{ .title }}》唱片并选择收听平台" aria-expanded="false" aria-controls="record-options-{{ .id }}">
+              <span class="music-vinyl-shell" aria-hidden="true"><span class="music-vinyl"><span class="music-vinyl-label"><img src="{{ .cover | relURL }}" alt="" width="180" height="180" loading="lazy"></span></span></span>
+              <img class="music-sleeve" src="{{ .cover | relURL }}" alt="{{ .artist }}《{{ .title }}》专辑封面" width="800" height="800" loading="lazy">
+              <span class="music-cover-hint"><span data-record-hint>抽出唱片</span><span aria-hidden="true">↗</span></span>
+            </a>
+            <div class="music-record-panel" id="record-options-{{ .id }}" aria-hidden="true" inert><div><div class="music-record-options"><span>去听这张</span><nav aria-label="《{{ .title }}》封面收听入口">{{ with .qq_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐 ↗</a>{{ end }}{{ with .apple_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>{{ end }}</nav>{{ with .platform_note }}<p class="music-platform-note">{{ . }}</p>{{ end }}</div></div></div>
+            <noscript><nav class="music-record-fallback" aria-label="《{{ .title }}》收听平台">{{ with .qq_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐 ↗</a>{{ end }}{{ with .apple_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>{{ end }}</nav></noscript>
+          </div>
+          <p class="music-artwork-caption"><span>SIDE {{ printf "%02d" (add $i 1) }}</span><span>{{ .genre }}</span></p>
+        </div>
+        <div class="music-album-content">
+          <p class="music-album-meta">{{ .artist }} <span aria-hidden="true">/</span> {{ .year }}</p>
+          <h4>{{ .title }}</h4>
+          <div class="music-track-heading"><span>TRACKLIST</span><span>{{ len .tracks }} 首</span></div>
+          <ol class="music-tracklist">
+            {{ range $n, $track := .tracks }}<li>{{ partial "music/track-number.html" (dict "track" $track "index" $n "class" "music-track-number") }}<span class="music-track-title">{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="在音乐平台打开 {{ .title }}（新窗口）">{{ .title }}</a>{{ else }}<span class="music-track-name">{{ .title }}</span>{{ end }}</span><span class="music-duration">{{ .duration }}</span></li>{{ end }}
+          </ol>
+
+        </div>
+      </div>
+      <div class="music-reason"><p class="music-reason-label"><span aria-hidden="true">“</span>推荐理由</p><p>{{ .reason }}</p></div>
+      </div></div></div>
+    </article>
+    {{ else }}<p class="music-empty">把喜欢的专辑，慢慢放在这里。</p>{{ end }}
+  </section>
+  <section class="music-singles" id="music-singles" aria-labelledby="music-singles-title" data-music-reveal>
+    <div class="music-section-heading"><div><p class="music-eyebrow">02 / PLAYLISTS</p><h2 id="music-singles-title">一首歌的时间</h2></div><span>按心情，随意听听</span></div>
+    {{ if $playlistDemo }}<p class="music-demo music-playlist-demo">单曲区布局示例 · 待替换为你的歌单，仅在本地预览显示。</p>{{ end }}
+    {{ with $music.playlists }}
+    <div class="music-filters" role="group" aria-label="筛选单曲分类" hidden>
+      <button type="button" data-music-filter="all" aria-pressed="true">全部</button>
+      {{ range . }}<button type="button" data-music-filter="{{ .id }}" aria-pressed="false">{{ .title }}<span>{{ len .songs }}</span></button>{{ end }}
+    </div>
+    <div class="music-playlists" data-music-playlists>
+      {{ range . }}
+      <section class="music-playlist" data-music-playlist="{{ .id }}" aria-label="{{ .title }}">
+        <header class="music-playlist-header"><div><h3>{{ .title }}</h3><p>{{ .description }}</p></div><div class="music-playlist-meta"><span>{{ printf "%02d" (len .songs) }} TRACKS</span>{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐歌单 ↗</a>{{ end }}</div></header>
+        <ol class="music-songs">
+          {{ range $i, $song := .songs }}
+          <li>{{ partial "music/track-number.html" (dict "track" $song "index" $i "class" "music-song-number") }}
+            {{ with .cover }}<img class="music-song-cover" src="{{ . | relURL }}" alt="" width="48" height="48" loading="lazy">{{ end }}
+            <div class="music-song-info"><p>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="在音乐平台打开 {{ .title }}（新窗口）">{{ .title }}</a>{{ else }}<span>{{ .title }}</span>{{ end }}</p><span>{{ .artist }}<span class="music-song-album"> · {{ .album }}</span></span></div>
+            <p class="music-song-note">{{ .note }}</p><span class="music-duration">{{ .duration }}</span><span class="music-song-arrow" aria-hidden="true">↗</span>
+          </li>
+          {{ end }}
+        </ol>
+      </section>
+      {{ end }}
+    </div>
+    <p class="music-listening-note">点击曲名，前往音乐平台收听。<span>把喜欢的声音，留在生活里。</span></p>
+    {{ else }}<p class="music-empty">下一首喜欢的歌，也会出现在这里。</p>{{ end }}
+  </section>
+  <aside class="music-qq-player" id="music-qq-player" aria-label="QQ 音乐播放器" hidden>
+    <div class="music-qq-player-head"><p><span class="music-qq-label">QQ 音乐</span><span data-qq-current></span></p><button type="button" data-qq-close aria-label="关闭 QQ 音乐播放器">×</button></div>
+    <div class="music-qq-frame" data-qq-frame></div>
+    <div class="music-qq-player-foot"><p role="status" data-qq-status>请点击播放器内的播放键。</p><a data-qq-external target="_blank" rel="noopener noreferrer">去 QQ 音乐收听 ↗</a></div>
+  </aside>
+
+</article>
+{{ $script := resources.Get "js/music.js" | minify | fingerprint }}<script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+{{ end }}

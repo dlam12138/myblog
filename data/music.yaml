@@ -1,0 +1,596 @@
+# 专辑与歌单按添加顺序展示；推荐理由可直接修改 reason。
+albums:
+- id: yes-ak
+  title: 'yes'
+  artist: 柿原朱美
+  year: '1998'
+  genre: Dance 舞曲
+  cover: /images/music/yes-ak.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/7191042
+  reason: 推荐理由待补充。
+  tracks:
+  - title: the beginning (ビギニング)
+    duration: '4:30'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000TZsom1oqxNg
+    qq_id: 234665103
+  - title: deep (ディープ)
+    duration: '5:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004IhEBV2bH1ZP
+    qq_id: 234665099
+  - title: out of control (アウトオブコントロール)
+    duration: '4:50'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001xdiiW0Zialh
+    qq_id: 234665100
+  - title: yes (イエス)
+    duration: '4:14'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003mLF3G0syIw1
+    qq_id: 234665098
+  - title: blue apple (ブルーアップル)
+    duration: '5:30'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000MZkkm3m9DY5
+    qq_id: 234665104
+  - title: day light (デイライト)
+    duration: '4:44'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000WH2kP20w7PJ
+    qq_id: 234665105
+  - title: girl (ガール)
+    duration: '4:27'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/00027mXz0AL8E8
+    qq_id: 234665097
+  - title: horizon (ホライズン)
+    duration: '5:44'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0040PNyI4YvBNA
+    qq_id: 234665095
+  - title: fast train (ファストトレイン)
+    duration: '5:09'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004651sh1dVSTV
+    qq_id: 234665102
+  - title: sweet september (スイートセプテンバー)
+    duration: '4:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000eMt7T0FW3lb
+    qq_id: 234665096
+  - title: the beginning (ビギニング(リプライズ)) (-reprise)
+    duration: '2:19'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003jDJCf4ALXi1
+    qq_id: 234665101
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/7191042
+  apple_url: https://music.apple.com/jp/album/yes/1471248502
+- id: arabesque
+  title: 关于莉莉周的一切-アラベスク-arabesque
+  artist: 小林武史
+  year: '2001'
+  genre: Soundtrack 原声
+  cover: /images/music/arabesque.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/210310
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/210310
+  apple_url: https://music.apple.com/us/album/1298514637
+  reason: 推荐理由待补充。
+  tracks:
+  - title: Sight
+    duration: '3:19'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0046PA031voQ9R
+    qq_id: 2689776
+  - title: Dulcim
+    duration: '3:36'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000Y1vl31ivUns
+    qq_id: 2689770
+  - title: 月の光(Clair de lune from Suite Bergamasque)
+    duration: '4:43'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002afXmq1bcg5q
+    qq_id: 2689785
+  - title: Chamberlin
+    duration: '1:49'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000qnT0N1yYUOz
+    qq_id: 2689768
+  - title: Under the leaf
+    duration: '2:36'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000a0yXx2U56am
+    qq_id: 2689777
+  - title: エーテルの知恵 - 翼をください(Ether no Chie Tsubasa wo Kusdasai)
+    duration: '4:23'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000hjFcx3ztcPx
+    qq_id: 2689780
+  - title: 夏の风の神(Pour invoquer Pan,dieu du vent d’ete From Six Epigraphes Antiques)
+    duration: '4:17'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002EU5si3dooqQ
+    qq_id: 2689783
+  - title: Pulse
+    duration: '1:52'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001lecZu2t3uVv
+    qq_id: 2689774
+  - title: Mermaid
+    duration: '2:10'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0040aCpV1t6Puj
+    qq_id: 2689772
+  - title: Rumble Fish
+    duration: '5:07'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002Ulbfi3LN5xn
+    qq_id: 2689775
+  - title: 梦(Yume)
+    duration: '4:41'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000KqhZf4CORoB
+    qq_id: 2689784
+  - title: Prudes from Suite Bergamasque
+    duration: '4:07'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004cWAJP2CkNpW
+    qq_id: 2689782
+  - title: アラベスクのうた(越城节)(Aragusuku no Uta)
+    duration: '6:34'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002Vq7u23EtBPq
+    qq_id: 2689778
+  - title: 亜麻色の髪の乙女(La fille aux cheveux de lin)
+    duration: '2:40'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000hkgnz1JaUhp
+    qq_id: 2689781
+  - title: Detune
+    duration: '1:24'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004JMZIJ4Gik8v
+    qq_id: 2689769
+  - title: Proton
+    duration: '2:43'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003hy2sD0FOLvw
+    qq_id: 2689773
+  - title: Ether tune
+    duration: '1:42'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000a2O9s0uce6u
+    qq_id: 2689771
+  - title: アラベスク第1番(Arabesque No.1)
+    duration: '4:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000vV7Ih3Y0C1u
+    qq_id: 2689779
+  platform_note: Apple Music 上架版本为 11 首；右侧按 QQ 音乐原专辑展示 18 首。
+- id: spiral
+  title: SPIRAL
+  artist: She Her Her Hers
+  year: '2018'
+  genre: Rock 摇滚
+  cover: /images/music/spiral.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/4682301
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/4682301
+  apple_url: https://music.apple.com/jp/album/spiral-ep/1435990093
+  reason: 推荐理由待补充。
+  tracks:
+  - title: introduction
+    duration: '1:15'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001DEs3a2MZycc
+    qq_id: 217512262
+  - title: SPIRAL
+    duration: '4:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002kbF6A3tvVJW
+    qq_id: 217512263
+  - title: Foggy Moon
+    duration: '4:39'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003TBcjt3sczcG
+    qq_id: 217512264
+  - title: Swallowtail
+    duration: '5:02'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000p4OL109F0xz
+    qq_id: 217512265
+  - title: because I know
+    duration: '4:54'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003SKdRS10YdEU
+    qq_id: 217512266
+  - title: Episode 33
+    duration: '4:17'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004WFazL13TAWB
+    qq_id: 217512267
+- id: one-more-light
+  title: One More Light (Explicit)
+  artist: Linkin Park
+  year: '2017'
+  genre: Alternative 另类
+  cover: /images/music/one-more-light.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/1894126
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/1894126
+  apple_url: https://music.apple.com/us/album/one-more-light/1204427627
+  reason: 推荐理由待补充。
+  tracks:
+  - title: Nobody Can Save Me
+    duration: '3:45'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002NdV3t27THnV
+    qq_id: 201190795
+  - title: Good Goodbye (feat. Pusha T and Stormzy)
+    duration: '3:31'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0024xY6k1r5H8d
+    qq_id: 201190796
+  - title: Talking to Myself
+    duration: '3:51'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004O8cKq3OB8e8
+    qq_id: 201190797
+  - title: Battle Symphony
+    duration: '3:36'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0000Mq2o1kRYlO
+    qq_id: 201068780
+  - title: Invisible
+    duration: '3:34'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002MeE8Q0FzOE9
+    qq_id: 201190798
+  - title: Heavy (feat. Kiiara) (Explicit)
+    duration: '2:49'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0008JHT73o2Ngq
+    qq_id: 201190799
+  - title: Sorry for Now
+    duration: '3:23'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004DLak63O2Lfw
+    qq_id: 201190800
+  - title: Halfway Right
+    duration: '3:37'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004RY8yW1qsaFL
+    qq_id: 201190802
+  - title: One More Light
+    duration: '4:15'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000JBhKO1SmePi
+    qq_id: 201190803
+  - title: Sharp Edges
+    duration: '2:58'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000dGi930uZ0Pp
+    qq_id: 201190804
+- id: speaker
+  title: 演.说.家 (Explicit)
+  artist: 王以太
+  year: '2019'
+  genre: Rap/Hip Hop
+  cover: /images/music/speaker.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/8375943
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/8375943
+  apple_url: https://music.apple.com/us/album/1751787546
+  reason: 推荐理由待补充。
+  tracks:
+  - title: 人间天堂
+    duration: '3:25'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003ZjAFO3dynKi
+    qq_id: 127261514
+  - title: 还没想好 (Explicit)
+    duration: '3:53'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/00278TB20el18H
+    qq_id: 240286440
+  - title: 挂羊头卖狗肉
+    duration: '4:50'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002NnN260zKuQv
+    qq_id: 127261516
+  - title: Shout It Out
+    duration: '3:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003dSVQh2jk0I4
+    qq_id: 240286441
+  - title: 21世纪病理反应 (Explicit)
+    duration: '3:01'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001tGNUV38VC31
+    qq_id: 127261515
+  - title: LA In The Snow
+    duration: '3:53'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003VvrUg1eK9Md
+    qq_id: 240286442
+  - title: On the road (Explicit)
+    duration: '2:58'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002rgTQJ3P317T
+    qq_id: 240286443
+  - title: 山羊 (Explicit)
+    duration: '2:29'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003j5JDH0jFHVm
+    qq_id: 127261512
+  - title: 艳阳天
+    duration: '3:19'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001wlCZm3Jo87L
+    qq_id: 240286444
+  - title: 面对面的婚礼和并排的墓碑
+    duration: '2:18'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002SCDrs3dyOIR
+    qq_id: 240286445
+  - title: 戒骄戒躁 (Explicit)
+    duration: '3:23'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003KvqsW0BZRB5
+    qq_id: 127261513
+  - title: Real Me
+    duration: '3:15'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0014pYL30vgpSy
+    qq_id: 240286446
+  - title: 阿司匹林
+    duration: '3:22'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/00311qLb4dp3mh
+    qq_id: 240286447
+  - title: Feel Alive (Explicit)
+    duration: '5:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002z2Sox0ToyVx
+    qq_id: 240286448
+- id: parachutes
+  title: Parachutes
+  artist: Coldplay
+  year: '2000'
+  genre: Rock 摇滚
+  cover: /images/music/parachutes.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/153868
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/153868
+  apple_url: https://music.apple.com/us/album/parachutes/1122782080
+  reason: 推荐理由待补充。
+  tracks:
+  - title: Don't Panic
+    duration: '2:17'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0039fR1d3qlpWY
+    qq_id: 2017990
+  - title: Shiver
+    duration: '5:04'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000HHxC50jXc3E
+    qq_id: 2017991
+  - title: Spies
+    duration: '5:18'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003tch592ThjeB
+    qq_id: 2017992
+  - title: Sparks
+    duration: '3:47'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0042u9HE2EOvgq
+    qq_id: 2017993
+  - title: Yellow
+    duration: '4:26'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001Q8jC33iVnj5
+    qq_id: 2017994
+  - title: Trouble
+    duration: '4:33'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001jngWO1mavWW
+    qq_id: 2017995
+  - title: Parachutes
+    duration: 0:46
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0042nqOd1br0qx
+    qq_id: 2017996
+  - title: High Speed
+    duration: '4:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0035DO9g3FB32e
+    qq_id: 2017997
+  - title: We Never Change
+    duration: '4:09'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001or4iV0xCyAW
+    qq_id: 2017998
+  - title: Everything's Not Lost (Includes Hidden Track 'Life Is For Living')
+    duration: '7:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001jpgj03QN8Kh
+    qq_id: 2017999
+- id: oh-wonder
+  title: Oh Wonder
+  artist: Oh Wonder
+  year: '2015'
+  genre: Alternative 另类
+  cover: /images/music/oh-wonder.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/1032932
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/1032932
+  apple_url: https://music.apple.com/us/album/1440871652
+  reason: 推荐理由待补充。
+  tracks:
+  - title: Livewire
+    duration: '3:23'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0047qsQu1ZbEpq
+    qq_id: 102796852
+  - title: Body Gold
+    duration: '3:04'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003tuNDu2GtKxS
+    qq_id: 102796888
+  - title: Technicolour Beat
+    duration: '3:00'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003Zov4e2lQqmq
+    qq_id: 102796889
+  - title: Drive
+    duration: '3:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001U1NYF1R68RC
+    qq_id: 102796890
+  - title: Lose It
+    duration: '3:49'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003DGLCa264qkz
+    qq_id: 102802150
+  - title: Landslide
+    duration: '3:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001NMeZW0PAOJw
+    qq_id: 102805812
+  - title: White Blood
+    duration: '4:17'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003Jr79D096csT
+    qq_id: 102796893
+  - title: Without You
+    duration: '3:44'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002is45l1884NW
+    qq_id: 102796894
+  - title: The Rain
+    duration: '2:54'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000u23CN21bIU1
+    qq_id: 102796895
+  - title: Dazzle
+    duration: '3:07'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002JoUSY1oya0d
+    qq_id: 102796896
+  - title: All We Do
+    duration: '3:34'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000Nfr3R42JzuQ
+    qq_id: 102796897
+  - title: Midnight Moon
+    duration: '3:30'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004GJqN12ZzSCu
+    qq_id: 102796898
+  - title: Shark
+    duration: '3:07'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003ghy2A3JHNY3
+    qq_id: 102796899
+  - title: Heart Hope
+    duration: '4:09'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000E6mnh1RiKim
+    qq_id: 102796900
+  - title: Plans
+    duration: '3:55'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0047ldlD1SOEts
+    qq_id: 102796887
+- id: money
+  title: 钱专
+  artist: 张方钊
+  year: '2025'
+  genre: Rap/Hip Hop
+  cover: /images/music/money.jpg
+  url: https://y.qq.com/n/ryqq_v2/albumDetail/73226089
+  qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/73226089
+  apple_url: https://music.apple.com/cn/album/1835895791
+  reason: 推荐理由待补充。
+  tracks:
+  - title: 钱
+    duration: '3:52'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004PUi3a2BRxi4
+    qq_id: 599889251
+  - title: 穷惯了 (Explicit)
+    duration: '3:16'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/00453mJj0guOaP
+    qq_id: 599889232
+  - title: Skit
+    duration: '1:54'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004Tg94L1NRvCL
+    qq_id: 599889119
+  - title: 工厂
+    duration: '4:05'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002sJzZw0ibPGZ
+    qq_id: 488302110
+  - title: 唉pt.7
+    duration: '3:35'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002lmujo292tAu
+    qq_id: 522886574
+  - title: 阳光实在美好，就算美好的一天吗？
+    duration: '2:24'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000Jj3L00oK5La
+    qq_id: 599889191
+  - title: 念过书 (Explicit)
+    duration: '2:57'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003U8ZjB2VgKhV
+    qq_id: 599889222
+  - title: 时间列车
+    duration: '3:50'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001k0SLF0m6nw8
+    qq_id: 598081420
+  - title: 起舞吧用我这会赚钱的身体
+    duration: '2:40'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002EGPg01d7ceb
+    qq_id: 599889210
+  - title: Re:Intro
+    duration: '3:28'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0023etmm1yypin
+    qq_id: 599889240
+  - title: 我想赚钱就好
+    duration: '2:19'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003rJVbT2Twllh
+    qq_id: 599889192
+  - title: 回避依恋 (Explicit)
+    duration: '2:14'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002ldf5Y0VJVGm
+    qq_id: 599889188
+  - title: 尴尬的
+    duration: '2:24'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004KHzht0KHNsO
+    qq_id: 599889198
+  - title: 双向狂欢 (Explicit)
+    duration: '3:13'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004SLHhW2RV5mw
+    qq_id: 599889228
+  - title: 年轻有为的恶魔 (Explicit)
+    duration: '2:35'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002lSrCE40lCBC
+    qq_id: 599889208
+  - title: 简单的
+    duration: '2:48'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002RnH8710wkBl
+    qq_id: 599889217
+  - title: 潇洒无意义 (Explicit)
+    duration: '2:37'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002NLaV64JDYm0
+    qq_id: 599889207
+  - title: Outro
+    duration: '2:10'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001M74b30LOAk8
+    qq_id: 599889194
+playlists:
+- id: share
+  title: share
+  description: ''
+  url: https://y.qq.com/n/ryqq/playlist/9805630979
+  songs:
+  - title: 我爱你
+    artist: 王菲
+    album: 我爱你
+    cover: /images/music/singles/001V3QSE17J2YI.jpg
+    duration: '5:10'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001r3dXq04leUL
+    qq_id: 463256
+  - title: 你在终点等我
+    artist: 王菲
+    album: 你在终点等我
+    cover: /images/music/singles/0001kHQ70NL99g.jpg
+    duration: '4:45'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004ZNHB33J3m3v
+    qq_id: 108661547
+  - title: 尘埃
+    artist: 王菲
+    album: 尘埃
+    cover: /images/music/singles/0029bxyE0gHRpA.jpg
+    duration: '5:01'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002QBZpq0b1Y6r
+    qq_id: 107739060
+  - title: F_A_R
+    artist: Toe
+    album: Our Latest Number
+    cover: /images/music/singles/0014l28r3EOWA0.jpg
+    duration: '5:40'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003islCH07noAX
+    qq_id: 234052926
+  - title: 月、欠け feat. ACO
+    artist: Toe
+    album: The Future Is Now - EP
+    cover: /images/music/singles/001T00804ehfEU.jpg
+    duration: '4:22'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0045jPV82Z51O7
+    qq_id: 234034319
+  - title: 日落大道 (Live)
+    artist: 梁博
+    album: 歌手 第11期
+    cover: /images/music/singles/000DylJv3XVEyF.jpg
+    duration: '4:35'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004N9Bzc2hAl0G
+    qq_id: 201626479
+  - title: 月蚀
+    artist: 莫文蔚
+    album: 十二楼的莫文蔚
+    cover: /images/music/singles/0004PWxQ3WE5we.jpg
+    duration: '4:14'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001T8HnY19ccRC
+    qq_id: 4931331
+  - title: 白色月季
+    artist: JelloRio李佳隆 / 等一下就回家
+    album: GUOXIA
+    cover: /images/music/singles/004IMNkI21XaMW.jpg
+    duration: '4:03'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/001wwL6u1YyeiE
+    qq_id: 508284390
+  - title: 河马
+    artist: 陈粒
+    album: 河马
+    cover: /images/music/singles/003oR6wI3nMxOE.jpg
+    duration: '3:45'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/002yBNDi04b5HO
+    qq_id: 278831679
+  - title: 盛夏的果实
+    artist: 莫文蔚
+    album: NO.1新曲精选全记录20首
+    cover: /images/music/singles/000KeV8l1PIjxt.jpg
+    duration: '4:11'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/0009BoCc0C2KFN
+    qq_id: 4830161
+  - title: Hurt You Again
+    artist: 朱婧汐Akini Jing
+    album: VILLAIN 反派角色
+    cover: /images/music/singles/001jMmJo1EgeIH.jpg
+    duration: '4:46'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/004JLH2b3ZZxoK
+    qq_id: 462933884
+  - title: Mice on Venus
+    artist: C418
+    album: Minecraft - Volume Alpha
+    cover: /images/music/singles/003PNNFo1Ol1U9.jpg
+    duration: '4:41'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/000UG4Rm2vJ7pY
+    qq_id: 5456918
+  - title: By the Suzhou River
+    artist: The Shanghai Restoration Project / 张乐
+    album: The Classics
+    cover: /images/music/singles/000bPCwj1EXYnZ.jpg
+    duration: '4:46'
+    url: https://y.qq.com/n/ryqq_v2/songDetail/003p2Vne05UH7H
+    qq_id: 103377474

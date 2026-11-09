@@ -1,0 +1,97 @@
+{
+  "playlists": [
+    {
+      "id": "walking",
+      "title": "在路上",
+      "description": "把耳机戴好，去没有目的地的地方。",
+      "songs": [
+        {
+          "title": "旅行的意義",
+          "duration": "4:16",
+          "url": "https://music.apple.com/tw/album/%E6%97%85%E8%A1%8C%E7%9A%84%E6%84%8F%E7%BE%A9/818157917?i=818157965&uo=4",
+          "artist": "陳綺貞",
+          "album": "華麗的冒險",
+          "cover": "/images/music/a-fabulous-adventure.jpg",
+          "note": "适合出发前，给今天一个轻盈的开场。"
+        },
+        {
+          "title": "腐朽",
+          "duration": "4:06",
+          "url": "https://music.apple.com/tw/album/%E8%85%90%E6%9C%BD/818157917?i=818157966&uo=4",
+          "artist": "陳綺貞",
+          "album": "華麗的冒險",
+          "cover": "/images/music/a-fabulous-adventure.jpg",
+          "note": "让脚步慢下来，沿途看看风景。"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "title": "夜晚独处",
+      "description": "留一点安静，也留一点声音。",
+      "songs": [
+        {
+          "title": "Reckoner",
+          "duration": "4:50",
+          "url": "https://music.apple.com/tw/album/reckoner/1109714933?i=1109715309&uo=4",
+          "artist": "Radiohead",
+          "album": "In Rainbows",
+          "cover": "/images/music/in-rainbows.jpg",
+          "note": "循环的旋律，像深夜里没有说完的话。"
+        },
+        {
+          "title": "Jigsaw Falling Into Place",
+          "duration": "4:08",
+          "url": "https://music.apple.com/tw/album/jigsaw-falling-into-place/1109714933?i=1109715469&uo=4",
+          "artist": "Radiohead",
+          "album": "In Rainbows",
+          "cover": "/images/music/in-rainbows.jpg",
+          "note": "一点柔软的吉他，留给安静的时候。"
+        },
+        {
+          "title": "Videotape",
+          "duration": "4:39",
+          "url": "https://music.apple.com/tw/album/videotape/1109714933?i=1109715479&uo=4",
+          "artist": "Radiohead",
+          "album": "In Rainbows",
+          "cover": "/images/music/in-rainbows.jpg",
+          "note": "听到最后，让所有情绪慢慢落地。"
+        }
+      ]
+    },
+    {
+      "id": "afternoon",
+      "title": "午后放空",
+      "description": "什么也不着急，听完这一首再说。",
+      "songs": [
+        {
+          "title": "Nude",
+          "duration": "4:15",
+          "url": "https://music.apple.com/tw/album/nude/1109714933?i=1109715165&uo=4",
+          "artist": "Radiohead",
+          "album": "In Rainbows",
+          "cover": "/images/music/in-rainbows.jpg",
+          "note": "明亮又有一点游离，适合发一会儿呆。"
+        },
+        {
+          "title": "All I Need",
+          "duration": "3:48",
+          "url": "https://music.apple.com/tw/album/all-i-need/1109714933?i=1109715293&uo=4",
+          "artist": "Radiohead",
+          "album": "In Rainbows",
+          "cover": "/images/music/in-rainbows.jpg",
+          "note": "让低音和鼓点填满窗边的时间。"
+        },
+        {
+          "title": "Self",
+          "duration": "5:06",
+          "url": "https://music.apple.com/tw/album/self/818157917?i=818157971&uo=4",
+          "artist": "陳綺貞",
+          "album": "華麗的冒險",
+          "cover": "/images/music/a-fabulous-adventure.jpg",
+          "note": "把熟悉的声音，放在一个平常的下午。"
+        }
+      ]
+    }
+  ]
+}

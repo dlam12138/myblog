@@ -79,6 +79,11 @@ timeZone = "Asia/Shanghai"
   weight = 57
 
 [[menu.main]]
+  name = "音乐"
+  url = "/music/"
+  weight = 58
+
+[[menu.main]]
   name = "关于"
   url = "/about/"
   weight = 60
