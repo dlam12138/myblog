@@ -3,10 +3,15 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 1641,
+      "total_seconds": 7854,
       "reading_days": 1,
-      "daily_average_seconds": 1641,
+      "daily_average_seconds": 3927,
       "books": [
+        {
+          "title": "三体",
+          "author": "刘慈欣",
+          "seconds": 6458
+        },
         {
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
@@ -17,20 +22,25 @@
         {
           "date": "2026-11-09",
           "label": "11-09",
-          "seconds": 1641
+          "seconds": 7854
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 44041,
+      "total_seconds": 50254,
       "reading_days": 8,
-      "daily_average_seconds": 4893,
+      "daily_average_seconds": 5025,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 31985
+        },
+        {
+          "title": "三体",
+          "author": "刘慈欣",
+          "seconds": 6458
         },
         {
           "title": "没有女人的男人们",
@@ -87,15 +97,15 @@
         {
           "date": "2026-11-09",
           "label": "11-09",
-          "seconds": 1641
+          "seconds": 7854
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 207309,
+      "total_seconds": 213522,
       "reading_days": 50,
-      "daily_average_seconds": 662,
+      "daily_average_seconds": 680,
       "books": [
         {
           "title": "1Q84",
@@ -202,7 +212,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 44041
+          "seconds": 50254
         },
         {
           "date": "2026-12-01",
@@ -213,7 +223,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 207472,
+      "total_seconds": 213685,
       "reading_days": 51,
       "daily_average_seconds": null,
       "books": [
@@ -312,14 +322,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 207309
+          "seconds": 213522
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-09",
+    "through": "2026-11-10",
     "days": [
       {
         "date": "2026-01-01",
@@ -1571,11 +1581,11 @@
       },
       {
         "date": "2026-11-09",
-        "seconds": 1641
+        "seconds": 7854
       },
       {
         "date": "2026-11-10",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-11",
@@ -1790,10 +1800,10 @@
         "title": "三体",
         "author": "刘慈欣",
         "cover": "https://res.weread.qq.com/wrepub/CB_9hC6Qs6Pa3Wb77Z75U7WK0ns_parsecover",
-        "highlights": 1,
+        "highlights": 14,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794207009
+        "sort": 1794238992
       },
       {
         "id": "695233",
@@ -1985,6 +1995,110 @@
       "CB_B264q64os13C76w75U2MpDR4"
     ],
     "entries": [
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在她的心灵中，对社会刚刚出现的一点希望像烈日下的露水般蒸发了，对自己已经做出的超级背叛的那一丝怀疑也消失得无影无踪，将宇宙间更高等的文明引入人类世界，终于成为叶文洁坚定不移的理想。",
+        "original": "",
+        "chapter": "26.无人忏悔",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "一个大人和一个小孩儿站在死于武斗的红卫兵墓前，那孩子问大人：他们是烈士吗？大人说不是；孩子又问：他们是敌人吗？大人说也不是；孩子再问：那他们是什么？大人说：是历史。”",
+        "original": "",
+        "chapter": "26.无人忏悔",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在这个大兴安岭深处的小山村里，叶文洁心中的什么东西渐渐融化了，在她心灵的冰原上，融出了小小的一汪清澈的湖泊。",
+        "original": "",
+        "chapter": "26.无人忏悔",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "医生告诉叶文洁，她出血达两千多毫升，齐家屯的几十位农民来给她献血，他们中很多人的孩子她都辅导过，但更多的是素昧平生，只是听孩子和他们的父母说起过她，要不是他们的话，她死定了。",
+        "original": "",
+        "chapter": "26.无人忏悔",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "她曾是一个理想主义者，需要将自己的才华贡献给一个伟大的目标",
+        "original": "",
+        "chapter": "23.红岸之六",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在疯狂面前，理智是软弱无力的。",
+        "original": "",
+        "chapter": "23.红岸之六",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "但叶文洁是一位科学女性，她拒绝忘却，而且是用理性的目光直视那些伤害了她的疯狂和偏执。",
+        "original": "",
+        "chapter": "23.红岸之六",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "我们的世界，只不过是这场宇宙大捕猎的残余，文明能够经过一百九十二次轮回再生，只不过是一种幸运而已。",
+        "original": "",
+        "chapter": "19.三体、爱因斯坦、单摆、大撕裂",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "有时觉得生命真珍贵，一切都重如泰山；有时又觉得人是那么渺小，什么都不值一提。反正日子就在这种奇怪的感觉中一天天过去，不知不觉人就老了……”",
+        "original": "",
+        "chapter": "14.红岸之四",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "大家都喜欢念念叨叨地回忆往事，但都希望别人听自己的，而对别人说的都厌烦。",
+        "original": "",
+        "chapter": "11.三体、墨子、烈焰",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "小汪啊，其实，你到了我这个年纪，就会发现当年以为天要塌下来的那些大事，其实没有什么的。”",
+        "original": "",
+        "chapter": "11.三体、墨子、烈焰",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "他发现工作是一种有效的麻醉剂，投身于其中，就暂时躲开了那噩梦般的困扰。",
+        "original": "",
+        "chapter": "11.三体、墨子、烈焰",
+        "date": "2026-11-09"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "余生中他没对任何人提起过叶文洁的事，是否感到过自责和忏悔也不得而知。",
+        "original": "",
+        "chapter": "2.寂静的春天",
+        "date": "2026-11-09"
+      },
       {
         "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
         "kind": "highlight",
@@ -5010,9 +5124,9 @@
         "date": "2026-10-15"
       }
     ],
-    "total_highlights": 970,
+    "total_highlights": 983,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-09T15:12:10+08:00"
+  "updated_at": "2026-11-10T06:42:46+08:00"
 }
