@@ -3,34 +3,39 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 7854,
-      "reading_days": 1,
-      "daily_average_seconds": 3927,
+      "total_seconds": 23457,
+      "reading_days": 2,
+      "daily_average_seconds": 11728,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 6458
+          "seconds": 22061
         },
         {
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
-          "seconds": 1352
+          "seconds": 1373
         }
       ],
       "trend": [
         {
           "date": "2026-11-09",
           "label": "11-09",
-          "seconds": 7854
+          "seconds": 7898
+        },
+        {
+          "date": "2026-11-10",
+          "label": "11-10",
+          "seconds": 15559
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 50254,
-      "reading_days": 8,
-      "daily_average_seconds": 5025,
+      "total_seconds": 65857,
+      "reading_days": 9,
+      "daily_average_seconds": 6585,
       "books": [
         {
           "title": "1Q84",
@@ -40,7 +45,7 @@
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 6458
+          "seconds": 22061
         },
         {
           "title": "没有女人的男人们",
@@ -97,20 +102,30 @@
         {
           "date": "2026-11-09",
           "label": "11-09",
-          "seconds": 7854
+          "seconds": 7898
+        },
+        {
+          "date": "2026-11-10",
+          "label": "11-10",
+          "seconds": 15559
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 213522,
-      "reading_days": 50,
-      "daily_average_seconds": 680,
+      "total_seconds": 229125,
+      "reading_days": 51,
+      "daily_average_seconds": 729,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 31985
+        },
+        {
+          "title": "三体",
+          "author": "刘慈欣",
+          "seconds": 22061
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -151,11 +166,6 @@
           "title": "没有色彩的多崎作和他的巡礼之年",
           "author": "村上春树",
           "seconds": 9915
-        },
-        {
-          "title": "美国反对美国",
-          "author": "王沪宁",
-          "seconds": 9878
         }
       ],
       "trend": [
@@ -212,7 +222,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 50254
+          "seconds": 65857
         },
         {
           "date": "2026-12-01",
@@ -223,14 +233,19 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 213685,
-      "reading_days": 51,
+      "total_seconds": 229288,
+      "reading_days": 52,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 31985
+        },
+        {
+          "title": "三体",
+          "author": "刘慈欣",
+          "seconds": 22061
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -271,11 +286,6 @@
           "title": "没有色彩的多崎作和他的巡礼之年",
           "author": "村上春树",
           "seconds": 9915
-        },
-        {
-          "title": "美国反对美国",
-          "author": "王沪宁",
-          "seconds": 9878
         }
       ],
       "trend": [
@@ -322,7 +332,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 213522
+          "seconds": 229125
         }
       ]
     }
@@ -1581,11 +1591,11 @@
       },
       {
         "date": "2026-11-09",
-        "seconds": 7854
+        "seconds": 7898
       },
       {
         "date": "2026-11-10",
-        "seconds": 0
+        "seconds": 15559
       },
       {
         "date": "2026-11-11",
@@ -1800,10 +1810,10 @@
         "title": "三体",
         "author": "刘慈欣",
         "cover": "https://res.weread.qq.com/wrepub/CB_9hC6Qs6Pa3Wb77Z75U7WK0ns_parsecover",
-        "highlights": 14,
+        "highlights": 40,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794238992
+        "sort": 1794295131
       },
       {
         "id": "695233",
@@ -1995,6 +2005,214 @@
       "CB_B264q64os13C76w75U2MpDR4"
     ],
     "entries": [
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "太阳快落下去了，你们的孩子居然不害怕？\n“当然不害怕，她知道明天太阳还会升起来的。”",
+        "original": "",
+        "chapter": "危机纪年第208年，三体舰队距太阳系2.07光年",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“我有一个梦，也许有一天，灿烂的阳光能照进黑暗森林。”",
+        "original": "",
+        "chapter": "危机纪年第208年，三体舰队距太阳系2.07光年",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "我的心已是一堆燃烧过后的灰烬，没有愤怒的能力了",
+        "original": "",
+        "chapter": "下部 黑暗森林",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“毁灭你，与你有何相干？”",
+        "original": "",
+        "chapter": "下部 黑暗森林",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "我不需要思想钢印，我是自己信念的主人。",
+        "original": "",
+        "chapter": "下部 黑暗森林",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "人性的解放必然带来科学和技术的进步。",
+        "original": "",
+        "chapter": "下部 黑暗森林",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "山杉惠子轻轻摇摇头，“思想钢印是极其复杂的设备，任何监督都会有疏漏的，特别是对几亿行代码中的一个小小的正负号而言，这一点，甚至连智子都没有察觉到。”",
+        "original": "",
+        "chapter": "下部 黑暗森林",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "寒冷使他的思想锐利起来。",
+        "original": "",
+        "chapter": "中部 咒语",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "冬天是思考的季节。",
+        "original": "",
+        "chapter": "中部 咒语",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "他注定是一个向高处飞、向远方去的人。",
+        "original": "",
+        "chapter": "中部 咒语",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "虽然社会地位已经很低下，却仍然为保住这种地位而忧心忡忡，一辈子在毫无创造性的繁杂琐事中心力交瘁，成天小心谨慎，做每件事都怕出错，对每个人都怕惹得不高兴",
+        "original": "",
+        "chapter": "中部 咒语",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“斩尽杀绝，这是对一个文明最高的重视。”",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“爸爸说过，对大自然的美很敏感的人，本质上都是善良的，他们不善良，所以感受不到美。”",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "大部分人的爱情对象也只是存在于自己的想象之中",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“晚霞消失后可以看星星，朝霞消失后，就只剩下……”\n“只剩下光天化日下的现实了。”",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "也是在老张等待的这30分钟里，地球上还有约10000个婴儿出生，如果他们的哭声汇在一起，那肯定是一曲宏伟的合唱。在他们后面，黄金时代刚刚结束；在他们前面，人类的艰难岁月正在徐徐展开。",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "六十岁和十六岁一样，是人生最美好的年龄，在这个岁数上，四五十岁时的负担已经卸下，七八十岁时的迟缓和病痛还没有来临，是享受生活的时候。",
+        "original": "",
+        "chapter": "上部 面壁者",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "网被破坏一万次它就重建一万次，对这过程它没有厌烦和绝望，也没有乐趣，一亿年来一直如此。",
+        "original": "",
+        "chapter": "序章",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“活着本身就很妙，如果连这道理都不懂，怎么去探索更深的东西呢？”",
+        "original": "",
+        "chapter": "序章",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "碑是那么小，与其说是为了纪念，更像是为了忘却。",
+        "original": "",
+        "chapter": "35.尾声·遗址",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "他不能失去那个遥远的天堂，即使是在梦中。",
+        "original": "",
+        "chapter": "32.监听员",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在以后的两个三体时中，监听员知道了地球世界的存在，知道了那个只有一个太阳、永远处于恒纪元中的世界，知道了在永远风调雨顺的天堂中诞生的人类文明。",
+        "original": "",
+        "chapter": "32.监听员",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "如果他们能够跨越星际来到我们的世界，说明他们的科学已经发展到相当的高度，一个科学如此昌明的社会，必然拥有更高的文明和道德水准。",
+        "original": "",
+        "chapter": "31.古筝行动",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "我点燃了火，却控制不了它。",
+        "original": "",
+        "chapter": "30.两个质子",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "麦克·伊文斯的一句话已成为降临派的座右铭：我们不知道外星文明是什么样子，但知道人类。",
+        "original": "",
+        "chapter": "29.地球三体运动",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "这就是文明的游戏规则，首先要保证人类的生存和他们舒适的生活，其余都是第二位的。",
+        "original": "",
+        "chapter": "27.伊文斯",
+        "date": "2026-11-10"
+      },
       {
         "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
         "kind": "highlight",
@@ -5124,9 +5342,9 @@
         "date": "2026-10-15"
       }
     ],
-    "total_highlights": 983,
+    "total_highlights": 1009,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-10T06:42:46+08:00"
+  "updated_at": "2026-11-10T15:44:26+08:00"
 }
