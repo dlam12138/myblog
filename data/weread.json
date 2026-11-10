@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 23457,
+      "total_seconds": 32842,
       "reading_days": 2,
-      "daily_average_seconds": 11728,
+      "daily_average_seconds": 10947,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 22061
+          "seconds": 31441
         },
         {
           "title": "三体全集（全三册）",
@@ -27,15 +27,15 @@
         {
           "date": "2026-11-10",
           "label": "11-10",
-          "seconds": 15559
+          "seconds": 24944
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 65857,
+      "total_seconds": 75242,
       "reading_days": 9,
-      "daily_average_seconds": 6585,
+      "daily_average_seconds": 6840,
       "books": [
         {
           "title": "1Q84",
@@ -45,7 +45,7 @@
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 22061
+          "seconds": 31441
         },
         {
           "title": "没有女人的男人们",
@@ -107,15 +107,15 @@
         {
           "date": "2026-11-10",
           "label": "11-10",
-          "seconds": 15559
+          "seconds": 24944
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 229125,
+      "total_seconds": 238510,
       "reading_days": 51,
-      "daily_average_seconds": 729,
+      "daily_average_seconds": 757,
       "books": [
         {
           "title": "1Q84",
@@ -125,7 +125,7 @@
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 22061
+          "seconds": 31441
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -222,7 +222,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 65857
+          "seconds": 75242
         },
         {
           "date": "2026-12-01",
@@ -233,7 +233,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 229288,
+      "total_seconds": 238673,
       "reading_days": 52,
       "daily_average_seconds": null,
       "books": [
@@ -245,7 +245,7 @@
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 22061
+          "seconds": 31441
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -332,14 +332,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 229125
+          "seconds": 238510
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-10",
+    "through": "2026-11-11",
     "days": [
       {
         "date": "2026-01-01",
@@ -1595,11 +1595,11 @@
       },
       {
         "date": "2026-11-10",
-        "seconds": 15559
+        "seconds": 24944
       },
       {
         "date": "2026-11-11",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-12",
@@ -1810,10 +1810,10 @@
         "title": "三体",
         "author": "刘慈欣",
         "cover": "https://res.weread.qq.com/wrepub/CB_9hC6Qs6Pa3Wb77Z75U7WK0ns_parsecover",
-        "highlights": 40,
+        "highlights": 67,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794295131
+        "sort": 1794319070
       },
       {
         "id": "695233",
@@ -2005,6 +2005,222 @@
       "CB_B264q64os13C76w75U2MpDR4"
     ],
     "entries": [
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "我来到这里，总得给这个世界带来些什么",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "令人不解的是，这些“反智慧”组织却无一例外地要求自己保持高智慧，严禁组织成员示范性地使用降低智力的药物或其他技术手段，声称自己有责任做最后一批“智慧人”，以完成低智慧社会的建立并领导其运行。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "还有一个让人百思不得其解的谜：为什么智子不告诉人类如何发布安全声明？",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "两个世纪以来，人们的潜意识中形成这样一个共识：不管情况糟到何等地步，总会有人来照管他们的。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "安逸的美梦彻底破灭，黑暗森林理论得到了最后的证实，三体世界被摧毁了。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在广播纪元开始后，大众越来越倾向于认为黑暗森林理论真的是一个宇宙迫害妄想。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "不过，人类很快找到了一个更大的自我安慰：对黑暗森林理论本身的质疑。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "五年中，不断有大批的前治安军成员被处决，而对此欢呼雀跃的人群中，有相当一部分是当初在治安军报名中的落选者。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "一时间，两艘飞船和抵抗战士成为人类伟大精神的象征，而无数的崇拜者在不知不觉之间感觉自己也一直拥有这种精神。",
+        "original": "",
+        "chapter": "第三部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "把海弄干的鱼在海干前上了陆地，从一片黑暗森林奔向另一片黑暗森林。",
+        "original": "",
+        "chapter": "【威慑纪元最后十分钟，62年11月28日16:17:34至16:27:58，奥尔特星云外，“万有引力”号和“蓝色空间”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "在飞船外面，时空的薄膜在引力波中泛起一片涟漪，像风吹皱了暗夜中的湖面，对两个世界的死亡判决以光速传向整个宇宙。",
+        "original": "",
+        "chapter": "【威慑纪元最后十分钟，62年11月28日16:17:34至16:27:58，奥尔特星云外，“万有引力”号和“蓝色空间”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "程心相信，即使到了三个月后完全断粮之际，大部分人也不会吃人。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "这个正在杀死四十二亿人的女人却在关心她这一个人。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "生存本来就是一种幸运，过去的地球上是如此，现在这个冷酷的宇宙中也到处如此。但不知从什么时候起，人类有了一种幻觉，认为生存成了唾手可得的东西，这就是你们失败的根本原因。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "智子环视大厅中所有的人，“粮食？这不都是粮食？每个人看看你们的周围，都是粮食，活生生的粮食。”",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "这些在深山和城市的下水道中衣衫褴褛饥肠辘辘的战士，是在为人类最后的尊严而战，他们的存在，是人类这段不堪回首的历史中唯一的亮色。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "这些最后的幸运儿并不在意人们的唾沫和鄙夷的目光，因为他们知道，那些吐唾沫的人中相当一部分是提交过申请的。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "对这些，程心都坦然接受了——这些甚至对她是一种安慰，作为失败的执剑人，她觉得自己应该付出比这更大的代价。",
+        "original": "",
+        "chapter": "【威慑后六十天，失落的世界】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“因为宇宙不是童话。”",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "程心真想抱住AA大哭一场，但她克制住了自己，想让这个快乐的女孩子晚一些知道已经发生的事，也想让刚刚结束的美好时代的余音再延长一些。",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "“不——”程心惊叫一声，把手中的开关扔了出去，像看一个魔鬼般看着它滑向远处。",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "但对方没有移动一枚棋子，而是抓起棋盘向她劈头盖脸砸过来。",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "她在潜意识中不相信现在的事情会发生。",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "人类不感谢罗辑。",
+        "original": "",
+        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "随着时间的流逝，罗辑的形象由救世主一天一天地变成了一个不可理喻的怪物和毁灭世界的暴君。",
+        "original": "",
+        "chapter": "第二部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "真那样的话，你仍然很幸运，大多数人，到死都没向尘世之外瞥一眼。",
+        "original": "",
+        "chapter": "第一部",
+        "date": "2026-11-10"
+      },
+      {
+        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
+        "kind": "highlight",
+        "text": "用半条命生活其实也没什么，据她观察，周围的人相当一部分都是生活在半条命之中，只要善于忘却和适应，半条命也可以活得很平静，甚至很幸福。",
+        "original": "",
+        "chapter": "第一部",
+        "date": "2026-11-10"
+      },
       {
         "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
         "kind": "highlight",
@@ -5342,9 +5558,9 @@
         "date": "2026-10-15"
       }
     ],
-    "total_highlights": 1009,
+    "total_highlights": 1036,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-10T15:44:26+08:00"
+  "updated_at": "2026-11-11T04:00:17+08:00"
 }
