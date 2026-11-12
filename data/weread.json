@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 51922,
+      "total_seconds": 51924,
       "reading_days": 4,
-      "daily_average_seconds": 12980,
+      "daily_average_seconds": 10384,
       "books": [
         {
           "title": "三体",
@@ -15,7 +15,7 @@
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
           "author": "弗雷德里克·巴克曼",
-          "seconds": 9066
+          "seconds": 9068
         },
         {
           "title": "三体全集（全三册）",
@@ -42,15 +42,15 @@
         {
           "date": "2026-11-12",
           "label": "11-12",
-          "seconds": 9075
+          "seconds": 9077
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 94322,
+      "total_seconds": 94324,
       "reading_days": 11,
-      "daily_average_seconds": 7860,
+      "daily_average_seconds": 7255,
       "books": [
         {
           "title": "三体",
@@ -65,7 +65,7 @@
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
           "author": "弗雷德里克·巴克曼",
-          "seconds": 9066
+          "seconds": 9068
         },
         {
           "title": "没有女人的男人们",
@@ -137,15 +137,15 @@
         {
           "date": "2026-11-12",
           "label": "11-12",
-          "seconds": 9075
+          "seconds": 9077
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 257590,
+      "total_seconds": 257592,
       "reading_days": 53,
-      "daily_average_seconds": 815,
+      "daily_average_seconds": 812,
       "books": [
         {
           "title": "三体",
@@ -252,7 +252,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 94322
+          "seconds": 94324
         },
         {
           "date": "2026-12-01",
@@ -263,7 +263,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 257753,
+      "total_seconds": 257755,
       "reading_days": 54,
       "daily_average_seconds": null,
       "books": [
@@ -362,14 +362,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 257590
+          "seconds": 257592
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-12",
+    "through": "2026-11-13",
     "days": [
       {
         "date": "2026-01-01",
@@ -1633,11 +1633,11 @@
       },
       {
         "date": "2026-11-12",
-        "seconds": 9075
+        "seconds": 9077
       },
       {
         "date": "2026-11-13",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-14",
@@ -5154,5 +5154,5 @@
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-12T15:43:32+08:00"
+  "updated_at": "2026-11-13T04:27:07+08:00"
 }
