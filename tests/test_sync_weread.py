@@ -2,7 +2,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("sync_weread", Path(__file__).parents[1] / "scripts/sync_weread.py")
@@ -88,6 +88,43 @@ class WeReadExportTests(unittest.TestCase):
         result = sync.calendar_data("fake", {"totalReadTime": 660}, NOW, fetch)
         self.assertEqual(len(calls), 11)
         self.assertEqual(sum(item["seconds"] or 0 for item in result["days"]), 660)
+
+    def test_calendar_ignores_future_zero_padding_in_full_year(self):
+        start = NOW.replace(month=1, day=1, hour=0)
+        buckets = {str(int((start + timedelta(days=i)).timestamp())): 0 for i in range(365)}
+        buckets[str(int(NOW.replace(hour=0).timestamp()))] = 3600
+        result = sync.calendar_data("fake", {"totalReadTime": 3600, "dailyReadTimes": buckets}, NOW)
+        self.assertEqual(len(result["days"]), 365)
+        self.assertEqual(sum(item["seconds"] or 0 for item in result["days"]), 3600)
+        self.assertTrue(all(item["seconds"] is None for item in result["days"] if item["date"] > "2026-11-06"))
+
+    def test_calendar_rejects_future_nonzero_time_and_out_of_year_padding(self):
+        for day, seconds in [(NOW + timedelta(days=1), 60), (NOW.replace(year=2027), 0)]:
+            with self.subTest(day=day):
+                with self.assertRaises(sync.CalendarDataError):
+                    sync.calendar_data("fake", {"totalReadTime": seconds, "dailyReadTimes": {
+                        str(int(day.replace(hour=0).timestamp())): seconds}}, NOW)
+
+    def test_calendar_monthly_fallback_ignores_future_zero_padding(self):
+        def fetch(key, api, **params):
+            buckets = {str(params["baseTime"]): 60}
+            if datetime.fromtimestamp(params["baseTime"], sync.SHANGHAI).month == NOW.month:
+                buckets[str(int((NOW + timedelta(days=1)).replace(hour=0).timestamp()))] = 0
+            return {"totalReadTime": 60, "readTimes": buckets}
+        result = sync.calendar_data("fake", {"totalReadTime": 660}, NOW, fetch)
+        self.assertEqual(sum(item["seconds"] or 0 for item in result["days"]), 660)
+
+    def test_invalid_future_calendar_preserves_snapshot(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "weread.json"
+            before = b'{"old":"keep me"}'
+            path.write_bytes(before)
+            def fetch(key, mode):
+                return {**self.data(), "dailyReadTimes": {
+                    str(int((NOW + timedelta(days=1)).replace(hour=0).timestamp())): 7200}}
+            with self.assertRaises(sync.CalendarDataError):
+                sync.synchronize(path, "fake", fetch=fetch, now=NOW, fetch_api=lambda *args, **kwargs: {})
+            self.assertEqual(path.read_bytes(), before)
 
     def test_notebook_pagination_and_correct_highlight_thought_counts(self):
         calls = []

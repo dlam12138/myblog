@@ -18,6 +18,10 @@ SKILL_VERSION = "1.0.5"
 MODES = ("weekly", "monthly", "annually", "overall")
 
 
+class CalendarDataError(ValueError):
+    """Calendar validation errors with fixed messages safe to include in CI logs."""
+
+
 def api_key() -> str:
     key = os.environ.get("WEREAD_API_KEY", "").strip()
     if not key and (ROOT / ".env").exists():
@@ -120,21 +124,30 @@ def normalize(data: dict, mode: str, now: datetime) -> dict:
 def calendar_data(key: str, annual: dict, now: datetime, fetch_api=request_api) -> dict:
     """Use genuine daily buckets; never spread monthly totals across calendar cells."""
     days = {}
+    seen = set()
 
     def add_buckets(buckets, year, month=None):
         if not isinstance(buckets, dict):
-            raise ValueError("Daily reading buckets are unavailable.")
+            raise CalendarDataError("Daily reading buckets are unavailable.")
         total = 0
         for stamp, value in buckets.items():
             date = datetime.fromtimestamp(int(stamp), SHANGHAI)
-            if date.year != year or (month is not None and date.month != month) or date.date() > now.date():
-                raise ValueError("Daily reading bucket is outside its requested period.")
+            if date.year != year or (month is not None and date.month != month):
+                raise CalendarDataError("Daily reading bucket is outside its requested period.")
             if date.hour or date.minute or date.second:
-                raise ValueError("Expected daily buckets starting at midnight.")
+                raise CalendarDataError("Expected daily buckets starting at midnight.")
             label = date.date().isoformat()
-            if label in days:
-                raise ValueError("Duplicate daily reading bucket.")
-            days[label] = number(value, "daily reading seconds")
+            if label in seen:
+                raise CalendarDataError("Duplicate daily reading bucket.")
+            seen.add(label)
+            seconds = number(value, "daily reading seconds")
+            # The API may pad the whole natural year/month with zero-valued days.
+            # Future padding is not a reading record and must remain unknown in exports.
+            if date.date() > now.date():
+                if seconds != 0:
+                    raise CalendarDataError("Future reading bucket contains nonzero time.")
+                continue
+            days[label] = seconds
             total += days[label]
         return total
 
@@ -149,10 +162,10 @@ def calendar_data(key: str, annual: dict, now: datetime, fetch_api=request_api) 
                              baseTime=int(datetime(now.year, month, 1, tzinfo=SHANGHAI).timestamp()))
             subtotal = add_buckets(data.get("readTimes"), now.year, month)
             if not math.isclose(subtotal, number(data.get("totalReadTime"), "monthly totalReadTime"), abs_tol=1):
-                raise ValueError("Monthly buckets are incomplete; cannot build an accurate heatmap.")
+                raise CalendarDataError("Monthly buckets are incomplete; cannot build an accurate heatmap.")
             total += subtotal
     if not math.isclose(total, expected, abs_tol=1):
-        raise ValueError("Daily buckets are incomplete; cannot build an accurate heatmap.")
+        raise CalendarDataError("Daily buckets are incomplete; cannot build an accurate heatmap.")
     # Zero-fill only after complete coverage was validated. Future cells remain unknown.
     date = datetime(now.year, 1, 1, tzinfo=SHANGHAI).date()
     cells = []
@@ -275,6 +288,10 @@ if __name__ == "__main__":
     try:
         changed = synchronize(ROOT / "data/weread.json", api_key(), fetch_api=request_api)
         print("Reading statistics updated." if changed else "No reading-statistic changes.")
+    except CalendarDataError as exc:
+        # This exception only contains fixed exporter messages, never raw API values.
+        print(f"Reading sync failed: {exc} Existing data retained.", file=sys.stderr)
+        sys.exit(1)
     except (ValueError, OSError, OverflowError):
         # Do not dump credentials, request headers, or private response bodies into CI logs.
         print("Reading sync failed; existing data retained. Check Key, network and official Skill compatibility.", file=sys.stderr)
