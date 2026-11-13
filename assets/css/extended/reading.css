@@ -1,6 +1,5 @@
 .main:has(> .reading-page) { max-width: 1028px; }
-.reading-page { --reading-accent: #2768b8; --heat-0: #e1e9f2; --heat-1: #bcd9fa; --heat-2: #82b6f2; --heat-3: #4088df; --heat-4: #1655b8; --heat-border: #c0cfdf; --heat-future: #f7faff; padding: 30px 0 70px; }
-:root[data-theme="dark"] .reading-page { --reading-accent: #83b8ff; --heat-0: #243043; --heat-1: #b0d0fa; --heat-2: #79b1f6; --heat-3: #3d8ae8; --heat-4: #245fc7; --heat-border: #3e526d; --heat-future: #1d2430; }
+.reading-page { --reading-accent: var(--site-accent); --heat-0: #241c15; --heat-1: #4b3423; --heat-2: #795236; --heat-3: #ab774d; --heat-4: #d2a16e; --heat-border: #3b2d21; --heat-future: #171411; padding: 30px 0 70px; }
 .reading-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 42px; }
 .reading-eyebrow { margin: 0 0 9px; font: 14px/1.6 ui-monospace, Consolas, monospace; letter-spacing: .19em; color: var(--reading-accent); }
 .reading-header h1 { font-size: 48px; line-height: 1.4; font-weight: 650; letter-spacing: .06em; }

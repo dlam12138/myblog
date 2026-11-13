@@ -1,6 +1,5 @@
 .main:has(> .music-page) { max-width: 1028px; }
-.music-page { --music-accent: #9b604c; --music-tint: #f5eee9; padding: 30px 0 70px; }
-:root[data-theme="dark"] .music-page { --music-accent: #d4a48e; --music-tint: #342c29; }
+.music-page { --music-accent: var(--site-accent); --music-tint: var(--site-accent-soft); padding: 30px 0 70px; }
 .music-header { margin-bottom: 58px; }
 .music-eyebrow { margin: 0 0 9px; color: var(--music-accent); font: 13px/1.6 ui-monospace, Consolas, monospace; letter-spacing: .17em; }
 .music-header h1 { font-size: 48px; font-weight: 650; line-height: 1.4; letter-spacing: .06em; }

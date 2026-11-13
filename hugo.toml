@@ -15,7 +15,8 @@ timeZone = "Asia/Shanghai"
   env = "production"
   author = "不好的事也好"
   description = "记录生活、学习、科研与摄影"
-  defaultTheme = "auto"
+  defaultTheme = "dark"
+  disableThemeToggle = true
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
@@ -25,6 +26,8 @@ timeZone = "Asia/Shanghai"
   enabled = true
 
 [params.assets]
+  theme_color = "#141210"
+  msapplication_TileColor = "#141210"
   favicon = "/avatar-icon-32.png"
   favicon16x16 = "/avatar-icon-16.png"
   favicon32x32 = "/avatar-icon-32.png"

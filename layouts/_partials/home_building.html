@@ -1,0 +1,208 @@
+{{- /* Editable vector reconstruction of the first blue selection.
+     Coordinates describe the photographed planes and their occlusion;
+     the scene has no raster image, image texture, or traced pixel grid. */ -}}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 585" width="1000" height="585" role="img" aria-labelledby="night-building-title night-building-description" data-building-scene>
+  <title id="night-building-title">夜色中的一层走廊</title>
+  <desc id="night-building-description">从远处略向上望去，深棕色楼体围住细长的暖光走廊，玻璃门略偏左，前方实体栏板遮住门的下部，栏板上是细栏杆。</desc>
+  <defs>
+    <linearGradient id="night-rear-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#6e3c2c"/>
+      <stop offset=".48" stop-color="#7a4432"/>
+      <stop offset="1" stop-color="#633225"/>
+    </linearGradient>
+    <linearGradient id="night-rear-return" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5d3223"/>
+      <stop offset="1" stop-color="#74442f"/>
+    </linearGradient>
+    <linearGradient id="night-soffit" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#281c14"/>
+      <stop offset=".5" stop-color="#774a31"/>
+      <stop offset="1" stop-color="#b1764f"/>
+    </linearGradient>
+    <linearGradient id="night-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b47d55"/>
+      <stop offset=".36" stop-color="#8d5c3e"/>
+      <stop offset="1" stop-color="#3b291c"/>
+    </linearGradient>
+    <linearGradient id="night-parapet-top" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#694833"/>
+      <stop offset=".45" stop-color="#4c3527"/>
+      <stop offset="1" stop-color="#2c231b"/>
+    </linearGradient>
+    <linearGradient id="night-rail-paint" gradientUnits="userSpaceOnUse" x1="0" y1="427" x2="0" y2="480">
+      <stop stop-color="#5c3b2a"/>
+      <stop offset=".35" stop-color="#422b20"/>
+      <stop offset="1" stop-color="#513022"/>
+    </linearGradient>
+    <radialGradient id="night-wall-light">
+      <stop stop-color="#f3c4ac" stop-opacity=".88"/>
+      <stop offset=".24" stop-color="#e6ae94" stop-opacity=".65"/>
+      <stop offset=".56" stop-color="#cc8c73" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#b7745a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="night-wall-light-amber">
+      <stop stop-color="#f3c4a4" stop-opacity=".88"/>
+      <stop offset=".24" stop-color="#e6ae89" stop-opacity=".65"/>
+      <stop offset=".56" stop-color="#cc8c66" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#b77452" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="night-warm-bloom">
+      <stop stop-color="#fff1d9"/>
+      <stop offset=".2" stop-color="#ffe1bd" stop-opacity=".9"/>
+      <stop offset=".46" stop-color="#edb68a" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#d58958" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="night-small-bloom">
+      <stop stop-color="#e4f7ed"/>
+      <stop offset=".25" stop-color="#a9d9d6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#87b4bd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night-door-left-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#32474a"/>
+      <stop offset=".45" stop-color="#334449"/>
+      <stop offset=".62" stop-color="#334447"/>
+      <stop offset="1" stop-color="#273838"/>
+    </linearGradient>
+    <linearGradient id="night-door-right-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#293634"/>
+      <stop offset=".25" stop-color="#4a453b"/>
+      <stop offset=".42" stop-color="#5c4033"/>
+      <stop offset=".62" stop-color="#433a34"/>
+      <stop offset="1" stop-color="#292e2c"/>
+    </linearGradient>
+    <linearGradient id="night-door-mullion" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1c1d19"/>
+      <stop offset=".4" stop-color="#322d24"/>
+      <stop offset="1" stop-color="#55382b"/>
+    </linearGradient>
+    <filter id="night-light-blur" x="-40%" y="-150%" width="180%" height="400%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <filter id="night-wall-blur" x="-15%" y="-20%" width="130%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <filter id="night-soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+    <filter id="night-optics" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation=".8" result="soft"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".86" numOctaves="3" seed="19" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="mono-noise"/>
+      <feComponentTransfer in="mono-noise" result="grain">
+        <feFuncA type="linear" slope=".28"/>
+      </feComponentTransfer>
+      <feComposite in="grain" in2="soft" operator="in" result="surface-grain"/>
+      <feBlend in="surface-grain" in2="soft" mode="soft-light"/>
+    </filter>
+    <clipPath id="night-opening-clip">
+      <!-- The page itself is the solid facade in front of the corridor. -->
+      <path d="M0 340H1000V463H977L73 444 5 453H0Z"/>
+    </clipPath>
+    <clipPath id="night-rear-wall-clip">
+      <path d="M7 364 68 357 870 381 870 458 68 443 7 453Z"/>
+    </clipPath>
+    <clipPath id="night-soffit-clip">
+      <path d="M7 355 67 347 988 375 908 392 855 383 69 362 7 372Z"/>
+    </clipPath>
+
+    {{- /* Surfaces of the single illuminated story. */ -}}
+    <g id="night-story-surfaces">
+      <!-- Rear wall, and its short return at the left corner. -->
+      <path d="M7 364 68 357 68 443 7 453Z" fill="url(#night-rear-return)"/>
+      <path d="M68 357 870 381 870 458 68 443Z" fill="url(#night-rear-wall)"/>
+      <g clip-path="url(#night-rear-wall-clip)" filter="url(#night-wall-blur)">
+        <ellipse cx="119" cy="369" rx="109" ry="124" fill="url(#night-wall-light)"/>
+        <ellipse cx="321" cy="374" rx="118" ry="115" fill="url(#night-wall-light)" opacity=".65"/>
+        <ellipse cx="559" cy="378" rx="109" ry="121" fill="url(#night-wall-light-amber)" opacity=".86"/>
+        <ellipse cx="775" cy="382" rx="109" ry="125" fill="url(#night-wall-light-amber)" opacity=".84"/>
+        <path d="M187 360 225 361 244 459 201 459Z" fill="#4c2318" opacity=".25"/>
+        <path d="M636 374 674 375 704 460 653 459Z" fill="#502419" opacity=".5"/>
+      </g>
+      <!-- Shadow of the projecting ceiling on the recessed right end. -->
+      <path d="M815 380 871 382 876 421 850 398Z" fill="#170f0c" opacity=".8" filter="url(#night-wall-blur)"/>
+      <path d="M831 381 870 382 870 458 852 458 846 400Z" fill="#24140f" opacity=".3" filter="url(#night-wall-blur)"/>
+      <path d="M867 395 883 403 883 463 867 458Z" fill="#17110d" opacity=".96"/>
+
+      <!-- A dark metal double door: transom, mullions and uneven reflections. -->
+      <path d="M390 371 518 375 518 468 389 464Z" fill="#291b14" opacity=".55" filter="url(#night-soft-shadow)"/>
+      <path d="M394 374 514 378 514 467 394 463Z" fill="#1b1a16"/>
+      <path d="M400 381 444 382 444 402 400 401Z" fill="#2d3a37"/>
+      <path d="M453 383 506 385 506 403 453 402Z" fill="url(#night-door-right-glass)"/>
+      <path d="M400 409 444 410 444 463 400 462Z" fill="url(#night-door-left-glass)"/>
+      <path d="M454 411 506 413 506 465 454 464Z" fill="url(#night-door-right-glass)"/>
+      <path d="M401 410 416 410 414 461 400 461Z" fill="#64818a" opacity=".12"/>
+      <path d="M467 415 501 416 501 431 470 428Z" fill="#754d3a" opacity=".16"/>
+      <path d="M471 435 499 432 500 461 470 461Z" fill="#1c2628" opacity=".3"/>
+      <path d="M444 378 453 378 453 465 444 464Z" fill="url(#night-door-mullion)"/>
+      <path d="M395 401 511 405 511 413 395 409Z" fill="#211e18"/>
+      <path d="M396 376 399 377 399 461 396 461Z" fill="#7b6c50" opacity=".18"/>
+      <path d="M506 381 510 381 510 467 506 466Z" fill="#4d3a28"/>
+      <path d="M450 430 450 442" stroke="#a1977d" stroke-width=".8" opacity=".23"/>
+      <ellipse cx="409" cy="386" rx="11" ry="5" fill="url(#night-small-bloom)"/>
+      <path d="m402 384 12 .2-.3 2.2-11.7-.3Z" fill="#c8e6df" opacity=".88"/>
+
+      <!-- Underside and lip of the overhanging concrete floor. -->
+      <path d="M7 355 67 347 988 375 908 392 855 383 69 362 7 372Z" fill="url(#night-soffit)"/>
+      <g clip-path="url(#night-soffit-clip)">
+        <ellipse cx="131" cy="355" rx="111" ry="10" fill="url(#night-warm-bloom)"/>
+        <ellipse cx="344" cy="362" rx="107" ry="8" fill="url(#night-warm-bloom)" opacity=".84"/>
+        <ellipse cx="579" cy="370" rx="88" ry="8" fill="url(#night-warm-bloom)"/>
+        <ellipse cx="825" cy="377" rx="77" ry="7" fill="url(#night-warm-bloom)" opacity=".8"/>
+      </g>
+      <path d="M9 353 67 347 988 374 974 377 67 350 9 357Z" fill="url(#night-rim)"/>
+      <path d="M855 382 907 389 958 379 927 379 900 384Z" fill="#1b140f"/>
+      <path d="M850 381 901 386 943 379" fill="none" stroke="#9a6543" stroke-opacity=".24" stroke-width="1"/>
+
+      <!-- Four separate small sources, with shallow elliptical ceiling bloom. -->
+      <g data-building-light="1">
+        <ellipse cx="125" cy="355" rx="56" ry="5.8" fill="url(#night-warm-bloom)" filter="url(#night-light-blur)"/>
+        <path d="M87 353.5 Q123 351.5 162 355.9 Q124 357.4 87 355.2Z" fill="#ffe0bf" opacity=".92"/>
+      </g>
+      <g data-building-light="2">
+        <ellipse cx="414" cy="363" rx="43" ry="5.5" fill="url(#night-warm-bloom)" filter="url(#night-light-blur)"/>
+        <ellipse cx="414" cy="362" rx="23" ry="1.9" fill="#fffef1"/>
+      </g>
+      <g data-building-light="3">
+        <ellipse cx="580" cy="370" rx="47" ry="5.5" fill="url(#night-warm-bloom)" filter="url(#night-light-blur)"/>
+        <path d="M548 369.5 Q574 365.7 606 371.1 L608 372.4 Q575 371.7 548 371.2Z" fill="#ffd7b2" opacity=".95"/>
+      </g>
+      <g data-building-light="4">
+        <ellipse cx="846" cy="377" rx="30" ry="4.6" fill="url(#night-warm-bloom)" filter="url(#night-light-blur)"/>
+        <ellipse cx="846" cy="376.4" rx="17" ry="1.45" fill="#eed4b3"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- The page draws the facade; the open right end looks through to the night sky. -->
+  <g clip-path="url(#night-opening-clip)" filter="url(#night-optics)">
+    <use href="#night-story-surfaces"/>
+
+    <!-- Equally spaced supports follow the handrail and parapet perspective. -->
+    <g fill="none" stroke="url(#night-rail-paint)" stroke-linejoin="round" data-building-railing>
+      <path d="M8 439 72 429 953 451" stroke-width="2"/>
+      <path d="M9 441 73 431 952 453" stroke="#976141" stroke-opacity=".34" stroke-width=".8"/>
+      <path d="M8 440V451M42 435V446.10M73 430V442" stroke="#38281d" stroke-width="2.5"/>
+      <path d="M146.33 430.86V443.54" stroke-width="1.65"/>
+      <path d="M219.67 432.69V445.08" stroke-width="1.65"/>
+      <path d="M293.00 434.52V446.62" stroke-width="1.65"/>
+      <path d="M366.33 436.35V448.17" stroke-width="1.65"/>
+      <path d="M439.67 438.18V449.71" stroke-width="1.65"/>
+      <path d="M513.00 440.01V451.25" stroke-width="1.65"/>
+      <path d="M586.33 441.84V452.79" stroke-width="1.65"/>
+      <path d="M659.67 443.67V454.33" stroke-width="1.65"/>
+      <path d="M733.00 445.51V455.87" stroke-width="1.65"/>
+      <path d="M806.33 447.34V457.41" stroke-width="1.65"/>
+      <path d="M879.67 449.17V458.95" stroke-width="1.65"/>
+      <path d="M953.00 451.00V460.50" stroke-width="1.65"/>
+    </g>
+
+    <!-- The parapet cap catches light; its unlit face merges into the page wall. -->
+    <path d="M5 451 73 442 977 461 977 463 73 444 5 453Z" fill="url(#night-parapet-top)"/>
+    <path d="M5 453 73 444 977 463" fill="none" stroke="#32251d" stroke-opacity=".6" stroke-width=".7"/>
+  </g>
+
+  <a href="{{ "posts/" | relLangURL }}" class="night-scene__door" aria-label="进入博客">
+    <path d="M392 374 515 378 515 451 392 449Z" fill="transparent"/>
+    <path class="night-door-focus" d="M392 374 515 378 515 451 392 449Z" fill="none"/>
+  </a>
+</svg>

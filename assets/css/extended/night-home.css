@@ -1,0 +1,238 @@
+/* A vector reconstruction of the photographed building and its warm light. */
+/* Override PaperMod's dark list background so the sky keeps its own color. */
+:root body:has(.night-home) {
+  --night-frame: clamp(24px, 8vw, 240px);
+  --night-wall: var(--site-wall);
+  --night-sky: var(--site-sky);
+  --night-scene-width: calc(100vw - var(--night-frame) * 2);
+  /* Raise the opening gradually as the view gets wider. */
+  --night-scene-anchor: clamp(64svh, calc(96svh - 15vw), 76svh);
+  --night-scene-left: calc((100% - var(--night-scene-width)) / 2);
+  --night-scene-top: calc(var(--night-scene-anchor) - var(--night-scene-width) * .4212);
+  --night-corner: calc(var(--night-scene-left) + var(--night-scene-width) * .068);
+  --theme: var(--night-wall);
+  --night-header: 94px;
+  --primary: var(--site-primary);
+  --secondary: var(--site-muted);
+  --content: #b4a391;
+  --border: var(--site-border);
+  color-scheme: dark;
+  position: relative;
+  isolation: isolate;
+  background: var(--night-sky);
+}
+
+/* Continue both wall planes to the page edges, with sky beyond the right silhouette.
+   The setback follows the same projected ceiling, return and parapet as the SVG. */
+body:has(.night-home)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg,
+    #171512 0,
+    #181512 var(--night-corner),
+    #100e0c var(--night-corner),
+    var(--night-wall) calc(var(--night-corner) + 2px));
+  clip-path: polygon(
+    0 0,
+    calc(var(--night-scene-left) + var(--night-scene-width) * .988) 0,
+    calc(var(--night-scene-left) + var(--night-scene-width) * .988) calc(var(--night-scene-top) + var(--night-scene-width) * .375),
+    calc(var(--night-scene-left) + var(--night-scene-width) * .883) calc(var(--night-scene-top) + var(--night-scene-width) * .403),
+    calc(var(--night-scene-left) + var(--night-scene-width) * .883) calc(var(--night-scene-top) + var(--night-scene-width) * .461),
+    calc(var(--night-scene-left) + var(--night-scene-width) * .977) calc(var(--night-scene-top) + var(--night-scene-width) * .463),
+    calc(var(--night-scene-left) + var(--night-scene-width) * .977) 100%,
+    0 100%);
+}
+
+body:has(.night-home) .main {
+  max-width: none;
+  min-height: 0;
+  padding: 0;
+}
+
+body:has(.night-home) .header-nav {
+  position: relative;
+  z-index: 2;
+  max-width: none;
+  min-height: var(--night-header);
+  padding: 18px clamp(24px, 3.2vw, 64px);
+  align-items: center;
+  line-height: 1.5;
+}
+
+body:has(.night-home) .logo a {
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: .1em;
+}
+
+body:has(.night-home) .logo-switches { display: none; }
+body:has(.night-home) .menu { column-gap: clamp(16px, 1.8vw, 28px); }
+
+body:has(.night-home) .menu a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  color: #ac9b8a;
+  font-size: 13px;
+  letter-spacing: .06em;
+  transition: color .2s;
+}
+
+body:has(.night-home) .menu a:hover,
+body:has(.night-home) .menu .active { color: #e3d2bd; }
+
+body:has(.night-home) .menu .active {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 7px;
+}
+
+.night-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.night-landing {
+  position: relative;
+  min-height: calc(100svh - var(--night-header));
+  isolation: isolate;
+}
+
+/* The scene follows the first selection's proportions and photographed perspective. */
+.night-scene {
+  position: absolute;
+  top: calc(var(--night-scene-anchor) - var(--night-header));
+  left: 50%;
+  width: var(--night-scene-width);
+  aspect-ratio: 1000 / 585;
+  transform: translate(-50%, -72%);
+}
+
+.night-scene > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.night-door-focus {
+  stroke: transparent;
+  stroke-width: 1.4px;
+}
+
+.night-scene__door:focus-visible .night-door-focus {
+  stroke: #d2b18c;
+}
+
+body:has(.night-home) a:focus-visible {
+  outline: 2px solid #d2b18c;
+  outline-offset: 5px;
+}
+
+body:has(.night-home) .night-scene__door:focus-visible {
+  outline: none;
+}
+
+.night-reading {
+  width: min(580px, calc(100% - var(--night-frame) * 2));
+  margin: 0 auto;
+  padding: 48px 0 24px;
+}
+
+.night-reading:not(:has(.home-highlight)) { display: none; }
+
+.night-reading::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 1px;
+  margin: 0 auto 32px;
+  background: #4c3b2b;
+}
+
+.night-reading .home-highlight { margin: 0; text-align: center; }
+
+.night-reading .home-highlight blockquote {
+  color: #ad9983;
+  font-size: 16px;
+  line-height: 2.1;
+}
+
+.night-reading .home-highlight-date,
+.night-reading .home-highlight-author,
+.night-reading .home-highlight-chapter { color: #998571; }
+.night-reading .home-highlight-book { color: #bca68e; }
+
+.night-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 24px 16px;
+}
+
+.night-profile__avatar {
+  display: block;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--site-border);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.night-profile__github {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 7px;
+  color: var(--site-muted);
+  font-size: 13px;
+  line-height: 1.5;
+  transition: color .2s;
+}
+
+.night-profile__github svg {
+  width: 18px;
+  height: 18px;
+}
+
+.night-profile__github:hover,
+.night-profile__github:focus-visible { color: var(--site-accent-hover); }
+
+body:has(.night-home) .footer {
+  max-width: none;
+  color: #9b8876;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  :root body:has(.night-home) { --night-header: 112px; }
+  body:has(.night-home) .header-nav {
+    justify-content: center;
+    gap: 6px;
+    padding-top: 24px;
+    padding-bottom: 8px;
+  }
+  body:has(.night-home) .logo { width: 100%; justify-content: center; }
+  body:has(.night-home) .menu { max-width: 100%; }
+}
+
+@media (max-width: 600px) {
+  body:has(.night-home) .menu { column-gap: 23px; padding-bottom: 4px; }
+  body:has(.night-home) .menu a { font-size: 12px; }
+  .night-reading .home-highlight blockquote { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(.night-home) a { transition: none; }
+}

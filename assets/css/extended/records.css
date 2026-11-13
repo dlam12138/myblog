@@ -1,6 +1,5 @@
 .main:has(> .records-page) { max-width: min(calc(980px + var(--gap) * 2), calc(100% - 140px)); }
-.records-page { --record-accent: #637c72; --record-rail: var(--tertiary); padding: 22px 0 48px; }
-:root[data-theme="dark"] .records-page { --record-accent: #a2b9ad; }
+.records-page { --record-accent: var(--site-accent); --record-rail: var(--border); padding: 22px 0 48px; }
 .records-header { margin-bottom: 36px; }
 .records-eyebrow { margin: 24px 0 10px; color: var(--secondary); font: 13px/1.5 ui-monospace, Consolas, monospace; letter-spacing: .17em; }
 .records-header h1 { font-size: 42px; line-height: 1.4; letter-spacing: .06em; }
