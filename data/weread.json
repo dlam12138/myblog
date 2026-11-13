@@ -5,7 +5,7 @@
       "period": "2026-11-09",
       "total_seconds": 55584,
       "reading_days": 5,
-      "daily_average_seconds": 11116,
+      "daily_average_seconds": 9264,
       "books": [
         {
           "title": "三体",
@@ -55,7 +55,7 @@
       "period": "2026-11",
       "total_seconds": 97984,
       "reading_days": 12,
-      "daily_average_seconds": 7537,
+      "daily_average_seconds": 6998,
       "books": [
         {
           "title": "三体",
@@ -155,7 +155,7 @@
       "period": "2026",
       "total_seconds": 261252,
       "reading_days": 54,
-      "daily_average_seconds": 824,
+      "daily_average_seconds": 821,
       "books": [
         {
           "title": "三体",
@@ -379,7 +379,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-13",
+    "through": "2026-11-14",
     "days": [
       {
         "date": "2026-01-01",
@@ -1651,7 +1651,7 @@
       },
       {
         "date": "2026-11-14",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-15",
@@ -5340,5 +5340,5 @@
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-13T15:18:06+08:00"
+  "updated_at": "2026-11-14T04:02:12+08:00"
 }
