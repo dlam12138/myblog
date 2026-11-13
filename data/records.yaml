@@ -230,7 +230,7 @@ entries:
   url: https://movie.douban.com/subject/37421775/
   date: '2026-10-20'
   rating: 4
-  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933661783.jpg
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937474557.jpg
   cover: /images/records/douban-movie-37421775.jpg
   cover_version: 2
 - id: douban:movie:35118256
@@ -1688,6 +1688,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-13T14:43:30+08:00'
+  updated_at: '2026-11-13T22:38:32+08:00'
   collection_totals:
     movie: 160
