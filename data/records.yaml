@@ -1,6 +1,16 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:book:26672693
+  source: douban
+  type: book
+  title: 一个叫欧维的男人决定去死
+  url: https://book.douban.com/subject/26672693/
+  date: '2026-11-13'
+  cover_url: https://img3.doubanio.com/view/subject/s/public/s29071620.jpg
+  rating: 5
+  cover: /images/records/douban-book-26672693.jpg
+  cover_version: 2
 - id: douban:book:5363767
   source: douban
   type: book
@@ -1678,6 +1688,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-11T14:15:37+08:00'
+  updated_at: '2026-11-13T14:43:30+08:00'
   collection_totals:
     movie: 160
