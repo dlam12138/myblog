@@ -24,15 +24,30 @@ SUBJECT = re.compile(r"^https://(movie|book)\.douban\.com/subject/(\d+)/?(?:\?.*
 RATINGS = {"很差": 1, "较差": 2, "还行": 3, "推荐": 4, "力荐": 5}
 
 
-def fetch(url: str, *, referer: str = "", limit: int = 4_000_000) -> bytes:
+def fetch(url: str, *, referer: str = "", limit: int = 4_000_000, attempts: int = 3) -> bytes:
+    if attempts < 1:
+        raise ValueError("Download attempts must be positive")
     headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
     if referer:
         headers["Referer"] = referer
-    with urlopen(Request(url, headers=headers), timeout=20) as response:
-        data = response.read(limit + 1)
-    if len(data) > limit:
-        raise ValueError("Response exceeded download limit")
-    return data
+    for attempt in range(1, attempts + 1):
+        try:
+            with urlopen(Request(url, headers=headers), timeout=20) as response:
+                data = response.read(limit + 1)
+            if len(data) > limit:
+                raise ValueError("Response exceeded download limit")
+            return data
+        except (HTTPError, URLError, TimeoutError, ConnectionError) as exc:
+            if isinstance(exc, HTTPError):
+                exc.close()
+                if exc.code not in {408, 500, 502, 503, 504}:
+                    raise  # Access restrictions and rate limits wait for the next scheduled run.
+            if attempt == attempts:
+                raise
+            delay = 2 ** attempt
+            print(f"Temporary download failure for {url}: {exc}; retrying in {delay}s "
+                  f"(attempt {attempt + 1}/{attempts})", file=sys.stderr)
+            time.sleep(delay)
 
 
 def identity(url: str) -> tuple[str, str, str] | None:
@@ -146,7 +161,7 @@ def load_collection(user_id: str, kind: str, old_count: int, full: bool) -> tupl
         if next_offset <= offset or next_offset > 10000:
             raise ValueError("Invalid collection pagination; retaining archive")
         offset = next_offset
-        time.sleep(1.5)  # Read public pagination slowly, without cookies or retries.
+        time.sleep(1.5)  # Read public pagination slowly, without cookies.
         data = fetch(f"{base}?start={offset}&sort=time&type=all&filter=all&mode=grid")
         more, current_total = parse_collection(data, kind)
         if current_total != expected or not more:
@@ -214,7 +229,8 @@ def cache_covers(records: list[dict], maximum: int) -> int:
             extension = None
             for candidate in candidates:
                 try:
-                    data = fetch(candidate, referer=f'https://{record["type"]}.douban.com/', limit=2_000_000)
+                    data = fetch(candidate, referer=f'https://{record["type"]}.douban.com/',
+                                 limit=2_000_000, attempts=1)
                 except (HTTPError, URLError, TimeoutError, OSError):
                     continue
                 if data.startswith(b"\xff\xd8\xff"):

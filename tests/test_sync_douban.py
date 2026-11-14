@@ -1,9 +1,10 @@
+from io import BytesIO
 from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
-from urllib.error import URLError
+from unittest.mock import MagicMock, call, patch
+from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 
 import yaml
@@ -28,6 +29,55 @@ def feed(items):
 
 
 class DoubanSyncTests(unittest.TestCase):
+    def test_transient_download_failure_retries_and_recovers(self):
+        failures = [TimeoutError("read timed out"), URLError("connection timed out"),
+                    ConnectionResetError("connection reset"),
+                    HTTPError("https://www.douban.com/", 503, "Service Unavailable", {}, None)]
+        for failure in failures:
+            with self.subTest(failure=failure), \
+                    patch.object(sync, "urlopen", side_effect=[failure, BytesIO(b"response")]) as urlopen, \
+                    patch.object(sync.time, "sleep") as sleep:
+                self.assertEqual(sync.fetch("https://www.douban.com/"), b"response")
+                self.assertEqual(urlopen.call_count, 2)
+                sleep.assert_called_once_with(2)
+
+    def test_read_timeout_retries_the_response_and_closes_the_failed_connection(self):
+        failed_response = MagicMock()
+        failed_response.__enter__.return_value.read.side_effect = TimeoutError("read timed out")
+        with patch.object(sync, "urlopen", side_effect=[failed_response, BytesIO(b"complete response")]), \
+                patch.object(sync.time, "sleep"):
+            self.assertEqual(sync.fetch("https://www.douban.com/"), b"complete response")
+        failed_response.__exit__.assert_called_once()
+
+    def test_download_retries_are_bounded_and_can_be_disabled_for_cover_fallbacks(self):
+        for attempts in (1, 3):
+            with self.subTest(attempts=attempts), \
+                    patch.object(sync, "urlopen", side_effect=URLError("offline")) as urlopen, \
+                    patch.object(sync.time, "sleep") as sleep:
+                with self.assertRaises(URLError):
+                    sync.fetch("https://www.douban.com/", attempts=attempts)
+                self.assertEqual(urlopen.call_count, attempts)
+                self.assertEqual(sleep.call_args_list, [] if attempts == 1 else [call(2), call(4)])
+
+    def test_access_restrictions_and_rate_limits_are_not_retried(self):
+        for status in (403, 404, 429):
+            with self.subTest(status=status), \
+                    patch.object(sync, "urlopen", side_effect=HTTPError(
+                        "https://www.douban.com/", status, "Unavailable", {}, None)) as urlopen, \
+                    patch.object(sync.time, "sleep") as sleep:
+                with self.assertRaises(HTTPError):
+                    sync.fetch("https://www.douban.com/")
+                urlopen.assert_called_once()
+                sleep.assert_not_called()
+
+    def test_oversized_download_is_not_retried(self):
+        with patch.object(sync, "urlopen", return_value=BytesIO(b"oversized")) as urlopen, \
+                patch.object(sync.time, "sleep") as sleep:
+            with self.assertRaisesRegex(ValueError, "download limit"):
+                sync.fetch("https://www.douban.com/", limit=3)
+            urlopen.assert_called_once()
+            sleep.assert_not_called()
+
     def test_rss_statuses_personal_rating_comment_and_local_day(self):
         data = feed([
             {"title": "看过看不见的客人", "link": "https://movie.douban.com/subject/1/",
@@ -104,9 +154,12 @@ class DoubanSyncTests(unittest.TestCase):
             path = Path(directory) / "records.yaml"
             path.write_text(yaml.safe_dump({"douban_user_id": "123", "entries": [movie()]}), encoding="utf-8")
             original = path.read_bytes()
-            with patch.object(sync, "fetch", side_effect=URLError("offline")):
+            with patch.object(sync, "urlopen", side_effect=URLError("offline")) as urlopen, \
+                    patch.object(sync.time, "sleep"), patch.object(sync, "cache_covers") as cache_covers:
                 with self.assertRaises(RuntimeError):
                     sync.synchronize(path, False, 0)
+                self.assertEqual(urlopen.call_count, 9)  # Three attempts for each public source.
+                cache_covers.assert_not_called()
             self.assertEqual(path.read_bytes(), original)
 
     def test_cover_cache_uses_medium_image_and_reuses_it(self):
