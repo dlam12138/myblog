@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 58032,
+      "total_seconds": 61053,
       "reading_days": 6,
-      "daily_average_seconds": 9672,
+      "daily_average_seconds": 8721,
       "books": [
         {
           "title": "三体",
@@ -20,7 +20,7 @@
         {
           "title": "“研”磨记",
           "author": "Philip J. Guo",
-          "seconds": 2448
+          "seconds": 5469
         },
         {
           "title": "三体全集（全三册）",
@@ -57,15 +57,15 @@
         {
           "date": "2026-11-14",
           "label": "11-14",
-          "seconds": 2448
+          "seconds": 5469
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 100432,
+      "total_seconds": 103453,
       "reading_days": 13,
-      "daily_average_seconds": 7173,
+      "daily_average_seconds": 6896,
       "books": [
         {
           "title": "三体",
@@ -83,6 +83,11 @@
           "seconds": 12728
         },
         {
+          "title": "“研”磨记",
+          "author": "Philip J. Guo",
+          "seconds": 5469
+        },
+        {
           "title": "没有女人的男人们",
           "author": "村上春树",
           "seconds": 4145
@@ -96,11 +101,6 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
-        },
-        {
-          "title": "“研”磨记",
-          "author": "Philip J. Guo",
-          "seconds": 2448
         }
       ],
       "trend": [
@@ -167,15 +167,15 @@
         {
           "date": "2026-11-14",
           "label": "11-14",
-          "seconds": 2448
+          "seconds": 5469
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 263700,
+      "total_seconds": 266721,
       "reading_days": 55,
-      "daily_average_seconds": 829,
+      "daily_average_seconds": 836,
       "books": [
         {
           "title": "三体",
@@ -282,7 +282,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 100432
+          "seconds": 103453
         },
         {
           "date": "2026-12-01",
@@ -293,7 +293,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 263863,
+      "total_seconds": 266884,
       "reading_days": 56,
       "daily_average_seconds": null,
       "books": [
@@ -392,14 +392,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 263700
+          "seconds": 266721
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-14",
+    "through": "2026-11-15",
     "days": [
       {
         "date": "2026-01-01",
@@ -1671,11 +1671,11 @@
       },
       {
         "date": "2026-11-14",
-        "seconds": 2448
+        "seconds": 5469
       },
       {
         "date": "2026-11-15",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-16",
@@ -1870,10 +1870,10 @@
         "title": "“研”磨记",
         "author": "Philip J. Guo",
         "cover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_12lhm76u7kpjcjxaujn5nq/t6_cpplatform_12lhm76u7kpjcjxaujn5nq1683338285.jpg",
-        "highlights": 22,
-        "thoughts": 0,
+        "highlights": 53,
+        "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1794630035
+        "sort": 1794654658
       },
       {
         "id": "814146",
@@ -2085,6 +2085,254 @@
       "41611866"
     ],
     "entries": [
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "保守估计，平均每天5个小时，乘以每年335天（除去30天“假期”），再乘以6年，大概就是一万个小时。大部分的顺利毕业的博士，工作的时间比这会更长。",
+        "original": "",
+        "chapter": "编后记",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "最终，这个过程对我来说是有益的，因为它帮助我发掘出更多艰苦奋斗、坚持不懈、更强和自信的精神。正是这些精神才是读博生涯给我留下的最宝贵的遗产，而不是那些发出去的文章",
+        "original": "",
+        "chapter": "编后记",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "但是要知道，博士六年，这些有意思的事总共占去了我几百小时，而这些时间，只占我总共工作时间的不到百分之五。",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "聪明地努力需要远见、直觉，还有，不耻于寻求帮助。",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "经常去办公室，静下心，坐下来，努力工作来取得细小但是扎实的进步，时而休息调整心情，再次投入工作，这样的循环，周而复始，长达两千天。",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "努力创造机遇",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "相反，在写博士论文时，我为撰写综述所做的阅读就非常有效率，这是因为这时读论文，我有非常明确的目标，而我的阅读也紧密围绕了这个目标：找出同领域中的“竞争者”，从他们的文章中吸收好的点子，为己所用。",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "产出胜过投入",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "结果胜过意图",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "这个经历让他们超越身体极限，并使他们最终变得更强。从某些方面来说，读博士和体育训练很像，就像是在智力上得到锻炼。",
+        "original": "",
+        "chapter": "尾声",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "我的大多数朋友和以前同事，包括Scott，Joel，Peter，Robert，Greg和Fernando，都来参加了我的答辩，我对此高兴不已。",
+        "original": "",
+        "chapter": "博六 完美落幕",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "对工科生和理科生来讲，当他们真的坐下来“撰写”博士论文时，他们已经经历了多年汗水的洗礼，所有工作都已经就绪了。",
+        "original": "",
+        "chapter": "博六 完美落幕",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "经历过读研初期，被前途不明或失败的项目研磨后，现在的我倍受鼓舞，因为我觉得，我可以通过高强度的工作达到可以实现的目标。",
+        "original": "",
+        "chapter": "博六 完美落幕",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "没有这一连串的如果，我可能仍在斯坦福，苦苦寻觅，想找到最后一个项目和答辩委员会成员",
+        "original": "",
+        "chapter": "博六 完美落幕",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "上天给了我很多机会，我很幸运。但是如果没能主动去抓住这些机会，我也就不会踏上最后一年的冒险之旅。",
+        "original": "",
+        "chapter": "博六 完美落幕",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "尽管如此，我也不在乎，因为在这一年里，我还是有奖学金资助：不像传统研究者那样必须努力拉项目，我的奖学金给予了我自由支配时间，维护公益软件的权利。",
+        "original": "",
+        "chapter": "博五 马力全开",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "一句话，学术研究的目的是制造靠谱的研究思路，而不是精美的产品。",
+        "original": "",
+        "chapter": "博五 马力全开",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "这些来自真实用户的，尚未过滤的随性赞扬对于我意义重大。这比任何研究者对我之前论文的赞扬还要有意义。",
+        "original": "",
+        "chapter": "博五 马力全开",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "但是，现代科学中有个不能直说的遗憾，也就是真正重现或验证任何一个成果，都不太可能。",
+        "original": "",
+        "chapter": "博五 马力全开",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "我真希望自己可以冠冕堂皇大义凛然地说，那时驱使我自己疯狂头脑风暴的动机是纯粹的科研热情；但是，实话实说，真正的动机是恐惧，我害怕不能在合理时间范围内毕业",
+        "original": "",
+        "chapter": "博五 马力全开",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "我又向伯克利的神经科学家们发了邮件，请求再一次机会，但这次他们没有回复我。我曾经离成功如此之近，却又自毁前程。",
+        "original": "",
+        "chapter": "博四 再整旗鼓",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "对每个在那段艰难时光中帮助我的人，我都心存感激。他们明知道帮助我这个陌生博士生，除了我的祝福其它什么都换不来。尽管这样，他们还是慷慨地施以援手。",
+        "original": "",
+        "chapter": "博四 再整旗鼓",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "通过这个经历我发现，为自己寻找和设置短期的任务完成期限益处很大，这么做，在剩余的博士生涯中，也让我受益匪浅。",
+        "original": "",
+        "chapter": "博四 再整旗鼓",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "尽管我对前几年在本科和研究生阶段所做的研究项目全无好感，但通过这些项目，我才练就了技术能力与辨识能力，我现在才能够有实力做我自己真正在乎的、属于自己的研究。",
+        "original": "",
+        "chapter": "博四 再整旗鼓",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "过去三年失败的研究经历已经给了我足够伤疤，我也大概获得了一些科研的直觉，能感觉到哪种想法能够成功。事实证明，相信我当时的这个直觉，成为了我博士生涯中重要的转折点。",
+        "original": "",
+        "chapter": "博四 再整旗鼓",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "由于这两次经历的结果有天壤之别，而我的智力又没什么变化，因此我实习项目成功的最大功臣，莫过于微软公司与Tom了。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "相比而言，在学校时，理论上，只要我头脑是清醒的，就可以一刻不停地工作，这样一来，我时常担忧自己是否足够努力。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "每天可以立刻得到反馈，使得我能更容易保持动力，集中精力做手头的科研。相比在研究院的前三年，由于有了明确的短期目标和持续高效的反馈，我变得更有效率了。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "由于博二时和Dawson一起对Linux错误报告与版本控制历史数据进行过类似的分析，这种类型的数据挖掘、数据分析的工作，我驾轻就熟",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "这段经历告诉我，背后有大人物支持，非常重要；在竞争激烈的学界中，想要被伯乐相中，光能做出好结果是不够的。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "他单单看中了我，是因为我在麻省理工的第一个本科生科研指导老师几年前曾为我们互相做过介绍，这样，这个MSR研究员多少可以回忆出我是谁。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
       {
         "book_id": "3300057858",
         "kind": "highlight",
@@ -4678,9 +4926,9 @@
         "date": "2026-11-03"
       }
     ],
-    "total_highlights": 1137,
-    "total_thoughts": 8,
+    "total_highlights": 1168,
+    "total_thoughts": 9,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-14T15:01:42+08:00"
+  "updated_at": "2026-11-15T02:29:13+08:00"
 }
