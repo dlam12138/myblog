@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-09",
-      "total_seconds": 55584,
-      "reading_days": 5,
-      "daily_average_seconds": 9264,
+      "total_seconds": 58032,
+      "reading_days": 6,
+      "daily_average_seconds": 9672,
       "books": [
         {
           "title": "三体",
@@ -16,6 +16,11 @@
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
           "author": "弗雷德里克·巴克曼",
           "seconds": 12728
+        },
+        {
+          "title": "“研”磨记",
+          "author": "Philip J. Guo",
+          "seconds": 2448
         },
         {
           "title": "三体全集（全三册）",
@@ -48,14 +53,19 @@
           "date": "2026-11-13",
           "label": "11-13",
           "seconds": 3660
+        },
+        {
+          "date": "2026-11-14",
+          "label": "11-14",
+          "seconds": 2448
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 97984,
-      "reading_days": 12,
-      "daily_average_seconds": 6998,
+      "total_seconds": 100432,
+      "reading_days": 13,
+      "daily_average_seconds": 7173,
       "books": [
         {
           "title": "三体",
@@ -86,6 +96,11 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
+        },
+        {
+          "title": "“研”磨记",
+          "author": "Philip J. Guo",
+          "seconds": 2448
         }
       ],
       "trend": [
@@ -148,14 +163,19 @@
           "date": "2026-11-13",
           "label": "11-13",
           "seconds": 3660
+        },
+        {
+          "date": "2026-11-14",
+          "label": "11-14",
+          "seconds": 2448
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 261252,
-      "reading_days": 54,
-      "daily_average_seconds": 821,
+      "total_seconds": 263700,
+      "reading_days": 55,
+      "daily_average_seconds": 829,
       "books": [
         {
           "title": "三体",
@@ -262,7 +282,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 97984
+          "seconds": 100432
         },
         {
           "date": "2026-12-01",
@@ -273,8 +293,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 261415,
-      "reading_days": 55,
+      "total_seconds": 263863,
+      "reading_days": 56,
       "daily_average_seconds": null,
       "books": [
         {
@@ -372,7 +392,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 261252
+          "seconds": 263700
         }
       ]
     }
@@ -1651,7 +1671,7 @@
       },
       {
         "date": "2026-11-14",
-        "seconds": 0
+        "seconds": 2448
       },
       {
         "date": "2026-11-15",
@@ -1845,6 +1865,16 @@
   },
   "notebooks": {
     "books": [
+      {
+        "id": "3300057858",
+        "title": "“研”磨记",
+        "author": "Philip J. Guo",
+        "cover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_12lhm76u7kpjcjxaujn5nq/t6_cpplatform_12lhm76u7kpjcjxaujn5nq1683338285.jpg",
+        "highlights": 22,
+        "thoughts": 0,
+        "bookmarks": 0,
+        "sort": 1794630035
+      },
       {
         "id": "814146",
         "title": "一个叫欧维的男人决定去死（同名电影原著）",
@@ -2047,14 +2077,190 @@
       }
     ],
     "showcase_book_ids": [
+      "3300057858",
       "814146",
       "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
       "695233",
       "3300035142",
-      "41611866",
-      "CB_7l19Hz9IX2WO77I75U28z9ag"
+      "41611866"
     ],
     "entries": [
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "但是这一路上“伤亡”的学生怎么办呢？一名终身教授可以从多年的失败中幸存，博士生则不同。对于他们，经历了一次次的失望沮丧后，刚刚启程的职业生涯，加上心理健康，都很可能会被摧毁。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "事实上，设立终身教职这一职务目的众多，而其中很重要的一点，就是让教授可以无视风险，尝试新奇的研究设想。然而，这个特权的黑暗面便是教授经常会让学生“研磨”有风险、成功率低的项目。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "2011年，Dawson和这位新的学生发表了一篇绝佳的论文，其中包含了Klee-UC和交叉校验的内容。最后，四个博士生，五年内，三次尝试，才把Dawson的Klee-UC从概念变为可发表的论文。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "如果Dawson能和一个自己年轻时期的克隆人一起工作，进展想必会迅猛得多！",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "作为顶尖大学的教授，Dawson需要面对一个悲惨的现实，自己的所有学生都不如博士生时的自己。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "每天看不到明显的进展时，想要充满干劲地继续科研，真的非常困难。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "这两段全然不同的经历教会我，在共事之前，深入了解未来共事者的动力与动机是非常重要的。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "经过这样的事后反省，我现在能明白，项目失败，是因为参与者之间志不同道不合。可惜当时，我没有足够智慧预见这样的失败结果。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "只不过现在，我能更好地安排进度，尽量保持健康的身体，不至于过度劳累。",
+        "original": "",
+        "chapter": "博三 重蹈覆辙",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "在战火纷飞的学术圈中，空有一番热情，不足以取得成功，你必须熟知某个领域里那些出任文章评审员的大牛们的喜好。",
+        "original": "",
+        "chapter": "博二 造梦空间",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "对比博一时的Klee项目，那个让我挥汗如雨，却文章最终被拒的窘境，和Joel的这个项目的过程和结果，真像天堂。",
+        "original": "",
+        "chapter": "博二 造梦空间",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "一定要积极和教授讨论，以找到你们彼此都感兴趣的研究项目；不论如何，都不要躲在自己的小世界里",
+        "original": "",
+        "chapter": "博二 造梦空间",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "恰恰相反，想要真正搞科研，闭门造车是不可能的。技术革命需要智力、历史、甚至物质上的基础（例如实验室设备）。其实我真应该在闭关的几周里和Dawson多交流交流，积极点，和其他教授、高年级学生合作",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "我读博士，真是如人饮水，冷暖自知。没人了解当时我在经历什么，抱怨没有任何意义。我那些没读博士的朋友们认为我只不过是“呆在学校”，像个普通学生那样上课。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "其实，在幻想的海洋中畅游根本是个祸害，我还没有做好准备，面对需要探索去向海岸航线的现实。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "最后，闭关科研的日子反而是我浪费时间最多的日子：我看电视剧，睡觉，在网上闲晃。和那些朝九晚五工作的同学不一样，我没有老板天天监视，于是我在自由幻想的海洋畅游，却完全看不到海岸。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "相对于一个博士生（就是我！）花长时间设置Klee来找错误，Klee-UC更好用，因为它能在几分钟内自动找到所有的错误，不需任何额外设置。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "研究让人身心俱疲，完全不可能在晚上放空大脑，什么都不想。我后来才发现这是博士生普遍患有的“博士病”。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "但是，像所有其他终身教授，他的角色不是同学生一起在“前线并肩作战”。战斗在前线并取得战争胜利，也就是解决所有细节问题以获得研究成果，是学生的任务。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "然而在读博士研究生时，研究是我唯一的工作，没有优秀的研究成果，就拿不到学位。于是我的心情完全和每天的研究进展紧密相关，而在那些日子里，研究进展真是慢得让我痛苦。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "为了从斯坦福计算机科学系博士毕业，学生们必须以第一作者身份发表2-4篇话题互相关联的文章，再综合起来，写成一本书一样的技术文档，就是所谓的博士论文。",
+        "original": "",
+        "chapter": "博一 坠落谷底",
+        "date": "2026-11-14"
+      },
+      {
+        "book_id": "3300057858",
+        "kind": "highlight",
+        "text": "虽然我已经学过很多专业技术技能，但我发现，日复一日的工作让我思维麻木呆滞。我的同事同样对工作缺乏热情，并且认为公司里没有事业晋升那种吸引人的前景。",
+        "original": "",
+        "chapter": "序曲",
+        "date": "2026-11-14"
+      },
       {
         "book_id": "814146",
         "kind": "highlight",
@@ -4470,875 +4676,11 @@
         "original": "",
         "chapter": "现实与非现实之间",
         "date": "2026-11-03"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "可以断言，村上文学的主题之一就是失落与寻找，并在这一过程中确认记忆和自我身份的同一性，确认“生与死的意义、真实的本质、对时间的感觉与记忆及物质世界的关系”（杰·鲁宾语）。",
-        "original": "",
-        "chapter": "失去的和没有失去的，不同的和相同的（译后记）",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "作为没有女人的男人们中的一个，我衷心地祈祷。除此之外，好像再没有能做的事，此时此刻，大概。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "失去一个女人，就是这样。当你失去一个女人时，就好似失去了所有女人。我们也就这样变成了没有女人的男人们。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我跟M相处了大约两年，时间不算长，却是沉重的两年。也可以说仅仅只有两年。或者也可以说，长达两年。当然，看法是会产生变化的，说是相处，我们每个月也只见两三次面。她有她的事，我有我的事。遗憾的是，那个时候我们谁都不是十四岁了，很多类似的事情最终导致我们没能成。我并不想离开她，在我想使劲抱住她的时候，水手们在浓密的暗影中朝地毯撒下了图钉。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "你就是那淡色调的波斯地毯，所谓孤独，就是永不滴落的波尔多葡萄酒酒渍。如果孤独是这样从法国运来的，伤痛则是从中东带来的。对于没有女人的男人们来说，世界是广阔而痛切的混合，一如月亮的背面。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "即便后来能遇上新的女性，无论她是多么出色的女性（不对，越是出色的女性越会这样），你从那个瞬间起就已开始考虑失去她们。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "于是，一旦变成没有女人的男人们，其孤独的色彩就会深深浸染你的身体，犹如滴落在浅色地毯上的红葡萄酒酒渍。无论你有多么丰富的家政学的专业知识，清除那些污点都是困难的活儿。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "变成没有女人的男人们是非常简单的事情。深爱一个女人，随后，她消失于某处，这就行了。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "一个转角，你知道自己在那里所拥有的东西，但已无法返回。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "变成没有女人的男人们，到底有多悲伤，心有多痛，这只有没有女人的男人们才能理解。失去了温柔的西风。十四岁永远——十亿年是接近永远的时间——被剥夺了。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "当我知道M去世的时候，我觉得自己是世界上第二孤独的男人。世界上最孤独的男人一定是她的丈夫，我把这个席位让给了他。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "当我在得知她死讯的同时，只觉得自己也失去了十四岁时的我，就像棒球队永远缺席的一个球衣背部号码一样。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "在这个世界上，要是有一台机器能把人的悲哀测量出来就好了，这样就能把悲哀化为数字留下来。",
-        "original": "",
-        "chapter": "没有女人的男人们",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "如果一直想见谁，迟早肯定见得到",
-        "original": "",
-        "chapter": "恋爱的萨姆沙",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "即使世界即将分崩离析，也还是应该孜孜矻矻老老实实维护事物的这种细小的存在方式——或许只有这样，人才能勉强保持正常意识。",
-        "original": "",
-        "chapter": "恋爱的萨姆沙",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "若是鱼和向日葵，就不至于上下这样的楼梯，安安稳稳度过一生。而自己却非得从事这不自然的、危机四伏的作业不可，这是为什么呢？解释不通。",
-        "original": "",
-        "chapter": "恋爱的萨姆沙",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "这期间雨一直不间断地下着，冷冷地浸濡着这个世界。",
-        "original": "",
-        "chapter": "木野",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我本来最容易受伤的时候却没有狠狠地令我受伤，当感觉真正痛苦的时候，我已经把我宝贵的知觉杀死了。因为不想承受痛切的感受，竭力回避与真实面对面遭遇，结果便一直揣着这颗空洞的心。",
-        "original": "",
-        "chapter": "木野",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "世界是一片没有航标的宽阔的大海，木野是丢了航海图和锚碇的一叶小舟。",
-        "original": "",
-        "chapter": "木野",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "在空无一客的铺子里，木野听想听的音乐（许久没有这样尽情听了），读想读的书。就像干燥的地面吸吮雨水一样，很自然地，他也吻吮着孤独、沉默和寂寥。",
-        "original": "",
-        "chapter": "木野",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "他觉得女人穿衣服的动作可能比脱衣服时的动作更有意思。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "人生真是奇妙。有时自己觉得璀璨夺目、无与伦比的东西，甚至不惜抛弃自己的一切也要得到的东西，过一段时间或者稍微换个角度再看一下，便觉得它们完全失去了光彩。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那时我不是像生病，而肯定是真的生了病。那场病让我发起高烧，让我的大脑因此错乱了一段时间。无论是谁，在人生中都会经历这样一段荒唐的时期。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "在这个意义上来说，他也不过是一个普普通通的十几岁男孩，既不是正义的英雄，也不是圣人。山鲁佐德知道了这一点，甚至反而感觉松了一口气。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我想，即便在现实生活中他对我视而不见，即便他几乎没有注意到我的存在，那也完全没有关系。因为我在他不知道的时候已经将他的一部分据为己有了。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "仅以满足性欲为目的的性行为虽然在某种程度上是必要的，却并不能让人感到特别愉悦。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“我的前世是条七鳃鳗。”一天，山鲁佐德躺在被窝里这样说道。她说得那么干脆，就像对人说“北极点在遥远的北方”一样若无其事。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "真实也好，谎言也罢，抑或是错综交织的真实与谎言，它们的区别对于现在的自己来说又能有多大意义呢？",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "她的故事，就像用湿毛巾擦黑板一样，将羽原心中那些挥之不去的痛苦回忆或者他想要努力忘掉的忧心事擦得一干二净。",
-        "original": "",
-        "chapter": "山鲁佐德",
-        "date": "2026-11-01"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "但是，我们的人生有如大潮会大起大落，心灵会受到迷惑，看到美丽的幻象，时而还会被逼迫至死，如果没有那样的器官介入，我们的人生会变得相当平淡无奇吧。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "对他来说，怎样的人生才是最终意义上的幸福？或者说怎样的人生才是真正的人生？对此我无从判断。从那年九月到十一月间渡会医生所经历的命运，对后藤青年来说是这样，对我来说同样也是，未知的事情毕竟还有很多。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "这眼睛就像是被设定成朝着动态物对准焦距的自动相机的镜头一样，只能追拍什么的物体。至于是不是我，我在那里正在干什么，这对先生来说已经变得无关紧要。那是一双非常悲哀的眼睛",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那是世间每每都能看到的人之常情。既不奇怪也不异常，极为常见的人生镜头。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "只要一想到这样下去再也见不到她，对不起，用句陈腐的表述，身体好像被撕裂成了两半——撕心裂肺。”",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我总觉得自己至今为止所打发掉的人生，完全是无意味的、徒劳的。年轻的话，还有变革的可能，还能图抱希望。但到了这把岁数，过去的重荷就会沉甸甸地压将下来，简单的重塑变得无效。”",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "冒昧地问一句，这些问题谷村你有思考过吗？如果自己的写作能力被夺去的话，自己究竟为何物呢？",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "如果去掉作为美容整形外科医生的能力和经历，如果失去目前舒适的生活环境，而且如果不附加任何说明，就将一个赤裸的我放逐到这个世界上的话，这里的我，究竟为何物？",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“所谓我，究竟为何物。这是目前常常思考的一个问题。”他重复道。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "为了取得所谓的精神平衡，才与我保持了肉体关系。要说是报复雪耻，表现也太过残忍了，但对女人来说，这种内心的调整作业是必须的。这样的事屡见不鲜。”",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“不过这种心情趁年轻的时候体验的话，或许就好了。”渡会说道，“这样的话也许能生成类似免疫抗体的东西。”",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "回想起来，人的这种心情，纵有千年，丝毫未变。我竟然没有察知自己体验过的正是这种心情。令人痛心的是，我作为一个成熟之人还不够格。虽然意识到的时候已经有点太迟了。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "但到了这般年岁，终于感受到这首和歌的作者是抱有怎样的心情了",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "而且也不惧怕在他人面前暴露自己的弱点。而这恰恰是世上很多人所不具有的资质。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "渡会略微歪了歪脑袋，斟酌字句。“她是怎样看待与我的关系的，这只能推测了。而推测只能使我的内心更加混乱不堪。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "一旦连续想着她，不由得连内脏功能都好像怪怪的。主要是消化器官和呼吸器官。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "因为过分迷恋，心情就会变调，痛苦得难以忍受。这种负担不是内心所能承受的，所以努力尽可能地不喜欢她。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "然而在某一天，他出乎意料地坠入深深的爱恋之中。就像一只聪明伶俐的狐狸，一不小心掉进坑洞一样。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "做到尽可能的不说谎，但是没有必要公开的信息就不予公开。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "所谓绅士，就是不多谈论付过的税金和睡过的女人的人。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "什么争强好胜啦，劣等感啦，妒嫉心啦，过度的偏见和自尊啦，食古不化啦，过于敏感的感受性啦，顽固的政治见解啦，这些有损人格平衡和安定的要素，至少在表面上完全看不出来。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "他们或许只是想让渡会也背负一下自己背负过的重荷。他们自以为是地确信，世上之人都有遭遇他人遭遇过的倒霉事的义务。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "为了学习成绩，老是焦虑不安，互相推诿责任，夫妻间的争执不绝于耳。孩子们在家也不怎么开口，将自己关在屋里，要么与同学没完没了地聊天，要么沉迷于来路不明的色情游戏。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "与女人们共同进餐，觥筹交错，快乐交谈，这对渡会来说成了一种纯粹的欢愉。而做爱本身只不过是那条延长线上的“另一种欢愉”而已，其本身并不是最终目的。对他来说更为重要的是寻求与魅力女性亲密且知性的接触。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "女人们不仅被自己拥抱，也被其他男人搂抱这个事实，并不特别让他心烦意乱。所谓肉体什么的，最终也只不过是肉体而已。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "既不会因家中没女人而感到不便，也没有一个人在家难以打发的无聊，也几乎没有独眠的寂寞感。至少在某个时点为止是没有的。大体就这么回事。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那样的人为了让（要如此说的话）率直的自己，能与周遭扭曲的世界相互妥协生存下去，或多或少会被要求做出各自的调整。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "有一种人缺乏内在性的曲折和烦忧，却因而得以走过令人惊叹的富有技巧性的人生。",
-        "original": "",
-        "chapter": "独立器官",
-        "date": "2026-10-31"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "音乐具备这种清晰地唤醒人的记忆的功能，有时这种唤醒甚至让人痛彻肺腑。回想我二十岁的时候，浮现在我脑海里的都是孤独和寂寞。我既没有可以温暖自己身体和内心的恋人，也没有可以推心置腹的好友。每天都在无所事事中度过，对于未来也没有任何憧憬。几乎是把自己深深地封闭起来。有时候一个星期也不和任何人说一句话。这样的日子过了长达一年。很漫长的一年。至于那段可称之为严冬的时期，是否给我这个人的成长留下了宝贵的年轮，连我自己也说不好。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那时的我，迎着扑面而来的狂风，勉强睁开眼睛，气喘吁吁地继续向前迈步，已经是极限了。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "二十岁前后的那些日子，尽管我多次想要把它们记录下来，却怎么也做不到。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“我已经不再做那样的梦了。”她最后对我说道，“不过，梦里的情景至今依然历历在目。梦中的景色，当时的心情，这些都不是那么容易忘记的。恐怕永远也忘不了。”",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "也说不定只是想要走走弯路而已吧。”",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我们大家都在没完没了地走弯路啊。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我必须在自己所属的这个狭小的世界里努力生存下去。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "尽可以随心所欲地做自己喜欢做的事。没有必要去顾忌别人吧。”",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "因为头脑正常的人，是很难达到那么完美的境界的。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“我的脑子哪里和别人不一样，说实话，到现在我也搞不清楚。从我的角度来看，我是完全以普通人的做法做着普通的事。可是，大家都说我做的事基本上和正常人不一样。”",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "他采用与一般人不一样的自己独有的方式，在他自己的时间之中，非常纯粹而执着地追求着。只不过自己在追求着什么，他自己也不是很清楚。所以做不到八面玲珑地去处理生活中遇到的各种事情。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "倘若连自己都不清楚在追求什么东西的话，追求便是一件极其困难的作业。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "这就和树木要想茁壮成长必须抗过严冬是一样的。如果气候老是那么温暖，一成不变的话，连年轮都不会有吧。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“不过，年轻的时候经历这样一些寂寞孤单的时期，在某种意义上也是必要的吧？对于一个人的成长来说。”\n“你这么看吗？”",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "即便跟她发生了关系，结果可能也是一样的。来到东京后，我们之间有了距离，渐渐地分歧就突显出来了。虽然分手很遗憾，但也是没有办法的事。”我说道。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "现在无论我说什么都不会有好果子吃，所以一直缄口不言。我手里拿着咖啡小勺，仔细欣赏着小勺柄上的图案，就像鉴定埃及古墓出土文物的博物馆馆员一样。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "我也知道这样的人生没有什么不好，但是人生真的可以这样一帆风顺、一马平川地舒舒服服度过吗？在我内心深处也有这样的担忧。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "与其那样，还不如趁现在早点分手，各走各的路呢。要是走着走着发觉还是需要对方的话，再复合也未尝不可呀",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "就是说，一个我焦虑万分，忧心忡忡。当我还在拼命地上补习学校，复习考试的时候，惠理佳正享受着美好的大学生活，正在噼里啪啦打网球什么的呢。说不定她现在已经有了新欢，正和其他男人约会呢。一想到这些，我就觉得自己在渐渐被她抛弃，脑子里一片混乱。你明白我的心情吧？",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "如果我们俩照这样顺利地进入大学的话，人生就毫无遗憾，皆大欢喜了。可是，我大学考砸了，这个你也知道。打那以后，搞不清哪里出了问题，反正好多事一点点变得不那么顺当了。当然这怪不得别人，都得怪我自己不给力。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "其实大学是个挺无聊的地方。进去之后就会感到失望，这不假。不过呢，如果连这地方都进不去，不是更没意思吗？",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "回想自己过去的生活方式和思考方式，可以说平庸至极、悲惨至极到无法形容，大多不过是些缺乏想象力的、中产阶级的破烂玩意。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "回顾十八年一路走来的人生，发生在我身上的事情，大部分都是令我羞耻的。我并没有夸大其词。说实话，差不多都是让我不堪回首的过往。我越是回想过去，就越是对自己这个人感到厌恶。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "还有一个重要原因就是，我想要脱胎换骨，变身为全然不同的一个人，这个欲望使我放弃了关西话。",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "一旦迷上了某件事，便一头扎进去不出来",
-        "original": "",
-        "chapter": "昨天",
-        "date": "2026-10-29"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "暂且离开自己，又返回自己。但返回的位置同原来的不尽相同。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那就像是一种病，家福先生，那不是能想出答案的东西。我的父亲抛弃我们也好，母亲一个劲儿伤害我也好，都是病造成的。再用脑袋想也无济于事。只能由自己想方设法吞下去、坚持活下去",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“您太太大概并没有为那个人动什么心吧？”渡利极为简洁地说，“所以才睡。”",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那么说来，活着本身就是要命。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "如果真要窥看他人，那么只能深深地、直直地逼视自己。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "问题是，哪怕再是理应相互理解的对象、哪怕再是爱的对象，而要完完全全窥看别人的心，那也是做不到的。那样追求下去，只能落得自己痛苦。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "女人在想什么，我们一清二楚基本上怕是不大可能的。无论对方是怎样的女性。因此，我觉得好像不是你有什么盲点，不是那样的。假如说那是盲点，那么我们的人生全都有大同小异的盲点。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "完全理解一个人那样的事，我们果真能够做到吗？哪怕再深爱那个人！”",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "“是我没能真正理解她——至少没能真正理解恐怕是关键的那一部分。而在她死了的现在，想必要在永远不被理解中结束了，就像沉入深海的坚固的小保险箱。每当想到这点，胸口就勒得紧紧的。”",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "一如大多数习惯性饮酒者，酒一落肚，嘴巴就轻快起来。甚至不该说的事也在人家问都没问的情况下主动一吐为快。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "若让家福说，世间饮酒者可大体分为两类：一类是为了给自己追加什么而不得不饮酒的人；一类是为了从自己身上消除什么而不得不饮酒的人。高槻的饮酒方式明显属于后者。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "可是，死去的人恐怕不会再想什么、再感觉什么了。以家福的观点看来——只是家福的观点——这是死的一个好处。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "不过这家伙感情相当外露，家福为之惊叹，直直盯视他的双眼，仿佛可以看到另一侧去。没有扭曲的地方，坏心眼也好像没有。不是半夜挖一个深洞等谁通过那一类型。作为演员倒是难成大器。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "家福脸上浮现出任何同朝夕相处的妻子刚刚死别的男人都可能浮现出的沉静的表情，一如波纹扩展完后的池塘水面。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "家福就此思索。“兼而有之。那条界线我本身也渐渐模糊起来。所谓认真表演，就是那么一种情形。”",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "不愿意也得返回。但返回时同原来站的位置多少有所不同。那是规则。不可能完全和原来一样。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "相邻车道的拖车如巨大的宿命阴影一样或前或后伴着萨博。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "表演起来，能够成为自己以外的什么。而表演完后，又能返回自己本身。这很让我高兴。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "在雪白的纸上黑乎乎挥笔写出各种各样的汉字，他觉得仿佛隐约看见自己心的结构。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "那么突如其来地失去孩子，两人当然深受伤害。其中出现的空白又重，又暗。振作起来需很长时间。两人闷在家里，几乎在无声中送走了大部分时间。因为一开口就可能说出烦心话来。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "但他没能从中发现同妻交欢时感到的那种浑融无间的快慰。发现的只是仿佛将以前经历过的东西重新描摩一遍的温吞吞的既视感。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "离开活生生的自己完成表演是他的生意。他演得极卖力气。一种面对空场的表演。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "一边撕肝裂肺任凭里面流淌看不见的血，一边总是面带平和的微笑；",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "无论在任何情况下，知都胜于无知。不管带来多么剧烈的痛苦，都必须知道那个。人只有通过知道才能坚强起来。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "她上床的对象必定是一起演电影的演员，而且往往比她年纪小。电影拍摄几个月，关系就持续几个月。拍摄一完，关系大体随之自然终止。同一情况以同一模式反复四次。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
-      },
-      {
-        "book_id": "CB_7l19Hz9IX2WO77I75U28z9ag",
-        "kind": "highlight",
-        "text": "为了彻底进入角色，他好几次实际换上衣服上街，作为真正的算命先生为过路行人算命，甚至有了算得准的好评。",
-        "original": "",
-        "chapter": "驾驶我的车",
-        "date": "2026-10-27"
       }
     ],
-    "total_highlights": 1115,
+    "total_highlights": 1137,
     "total_thoughts": 8,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-14T04:02:12+08:00"
+  "updated_at": "2026-11-14T15:01:42+08:00"
 }
