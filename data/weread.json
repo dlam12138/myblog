@@ -2,80 +2,18 @@
   "schema_version": 2,
   "periods": {
     "weekly": {
-      "period": "2026-11-09",
-      "total_seconds": 61640,
-      "reading_days": 7,
-      "daily_average_seconds": 8805,
-      "books": [
-        {
-          "title": "三体",
-          "author": "刘慈欣",
-          "seconds": 41267
-        },
-        {
-          "title": "一个叫欧维的男人决定去死（同名电影原著）",
-          "author": "弗雷德里克·巴克曼",
-          "seconds": 12728
-        },
-        {
-          "title": "“研”磨记",
-          "author": "Philip J. Guo",
-          "seconds": 5469
-        },
-        {
-          "title": "三体全集（全三册）",
-          "author": "刘慈欣",
-          "seconds": 1373
-        },
-        {
-          "title": "局外人",
-          "author": "[法]加缪",
-          "seconds": 583
-        }
-      ],
-      "trend": [
-        {
-          "date": "2026-11-09",
-          "label": "11-09",
-          "seconds": 7898
-        },
-        {
-          "date": "2026-11-10",
-          "label": "11-10",
-          "seconds": 24944
-        },
-        {
-          "date": "2026-11-11",
-          "label": "11-11",
-          "seconds": 10005
-        },
-        {
-          "date": "2026-11-12",
-          "label": "11-12",
-          "seconds": 9077
-        },
-        {
-          "date": "2026-11-13",
-          "label": "11-13",
-          "seconds": 3660
-        },
-        {
-          "date": "2026-11-14",
-          "label": "11-14",
-          "seconds": 5469
-        },
-        {
-          "date": "2026-11-15",
-          "label": "11-15",
-          "seconds": 587
-        }
-      ]
+      "period": "2026-11-16",
+      "total_seconds": 0,
+      "reading_days": 0,
+      "daily_average_seconds": 0,
+      "books": [],
+      "trend": []
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 104040,
+      "total_seconds": 104789,
       "reading_days": 14,
-      "daily_average_seconds": 6936,
+      "daily_average_seconds": 6549,
       "books": [
         {
           "title": "三体",
@@ -115,7 +53,7 @@
         {
           "title": "局外人",
           "author": "[法]加缪",
-          "seconds": 583
+          "seconds": 1332
         }
       ],
       "trend": [
@@ -187,13 +125,13 @@
         {
           "date": "2026-11-15",
           "label": "11-15",
-          "seconds": 587
+          "seconds": 1336
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 267308,
+      "total_seconds": 268057,
       "reading_days": 56,
       "daily_average_seconds": 837,
       "books": [
@@ -302,7 +240,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 104040
+          "seconds": 104789
         },
         {
           "date": "2026-12-01",
@@ -313,7 +251,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 267471,
+      "total_seconds": 268220,
       "reading_days": 57,
       "daily_average_seconds": null,
       "books": [
@@ -412,14 +350,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 267308
+          "seconds": 268057
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-15",
+    "through": "2026-11-16",
     "days": [
       {
         "date": "2026-01-01",
@@ -1695,11 +1633,11 @@
       },
       {
         "date": "2026-11-15",
-        "seconds": 587
+        "seconds": 1336
       },
       {
         "date": "2026-11-16",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-17",
@@ -1890,10 +1828,10 @@
         "title": "局外人",
         "author": "[法]加缪",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_912325/t6_YueWen_912325.jpg",
-        "highlights": 7,
+        "highlights": 13,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794714379
+        "sort": 1794735005
       },
       {
         "id": "3300057858",
@@ -2115,6 +2053,54 @@
       "3300035142"
     ],
     "entries": [
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "我想，这又是一个忙忙乱乱的星期天，妈妈已经下葬入土，而我明天又该上班了，生活仍是老样子，没有任何变化。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-15"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "他们使劲地高呼，歌唱，嚷嚷他们的团队将永远战无不胜。好几个运动员朝我打招呼，其中一个对我喊道：“我们赢了他们。”我也回喊了一声“没错”，同时使劲点点脑袋。电车过去，街上的小汽车就开始一拥而至了。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-15"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "妈妈在的时候，这套房子大小合适；现在，我一个人住就显得太空荡了。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-15"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "还有贝雷兹的晕倒，那真像一个散了架的木偶，还有撒在妈妈棺材上的血红色的泥土与混杂在泥土中的白色树根，",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-11-15"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "他又激动又难过，大颗大颗的眼泪流在脸颊上。但由于脸上皱纹密布，眼泪竟流不动，时而扩散，时而汇聚，在那张哀伤变形的脸上铺陈为一片水光。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-11-15"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "要是没有妈妈这档子事，能去散散步该有多么愉快。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-11-15"
+      },
       {
         "book_id": "912325",
         "kind": "highlight",
@@ -4756,9 +4742,9 @@
         "date": "2026-11-06"
       }
     ],
-    "total_highlights": 1175,
+    "total_highlights": 1181,
     "total_thoughts": 9,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-15T15:12:19+08:00"
+  "updated_at": "2026-11-16T03:07:00+08:00"
 }
