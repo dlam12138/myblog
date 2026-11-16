@@ -3,22 +3,28 @@
   "periods": {
     "weekly": {
       "period": "2026-11-16",
-      "total_seconds": 0,
-      "reading_days": 0,
-      "daily_average_seconds": 0,
+      "total_seconds": 71,
+      "reading_days": 1,
+      "daily_average_seconds": 71,
       "books": [],
-      "trend": []
+      "trend": [
+        {
+          "date": "2026-11-16",
+          "label": "11-16",
+          "seconds": 71
+        }
+      ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 104789,
-      "reading_days": 14,
-      "daily_average_seconds": 6549,
+      "total_seconds": 104860,
+      "reading_days": 15,
+      "daily_average_seconds": 6553,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41267
+          "seconds": 41338
         },
         {
           "title": "1Q84",
@@ -126,19 +132,24 @@
           "date": "2026-11-15",
           "label": "11-15",
           "seconds": 1336
+        },
+        {
+          "date": "2026-11-16",
+          "label": "11-16",
+          "seconds": 71
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 268057,
-      "reading_days": 56,
+      "total_seconds": 268128,
+      "reading_days": 57,
       "daily_average_seconds": 837,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41267
+          "seconds": 41338
         },
         {
           "title": "1Q84",
@@ -240,7 +251,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 104789
+          "seconds": 104860
         },
         {
           "date": "2026-12-01",
@@ -251,14 +262,14 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 268220,
-      "reading_days": 57,
+      "total_seconds": 268291,
+      "reading_days": 58,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41267
+          "seconds": 41338
         },
         {
           "title": "1Q84",
@@ -350,7 +361,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 268057
+          "seconds": 268128
         }
       ]
     }
@@ -1637,7 +1648,7 @@
       },
       {
         "date": "2026-11-16",
-        "seconds": 0
+        "seconds": 71
       },
       {
         "date": "2026-11-17",
@@ -4746,5 +4757,5 @@
     "total_thoughts": 9,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-16T03:07:00+08:00"
+  "updated_at": "2026-11-16T15:17:31+08:00"
 }
