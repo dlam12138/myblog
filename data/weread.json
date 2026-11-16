@@ -3,28 +3,34 @@
   "periods": {
     "weekly": {
       "period": "2026-11-16",
-      "total_seconds": 71,
+      "total_seconds": 393,
       "reading_days": 1,
-      "daily_average_seconds": 71,
-      "books": [],
+      "daily_average_seconds": 196,
+      "books": [
+        {
+          "title": "局外人",
+          "author": "[法]加缪",
+          "seconds": 320
+        }
+      ],
       "trend": [
         {
           "date": "2026-11-16",
           "label": "11-16",
-          "seconds": 71
+          "seconds": 393
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 104860,
+      "total_seconds": 105182,
       "reading_days": 15,
-      "daily_average_seconds": 6553,
+      "daily_average_seconds": 6187,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41338
+          "seconds": 41340
         },
         {
           "title": "1Q84",
@@ -59,7 +65,7 @@
         {
           "title": "局外人",
           "author": "[法]加缪",
-          "seconds": 1332
+          "seconds": 1652
         }
       ],
       "trend": [
@@ -136,20 +142,20 @@
         {
           "date": "2026-11-16",
           "label": "11-16",
-          "seconds": 71
+          "seconds": 393
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 268128,
+      "total_seconds": 268450,
       "reading_days": 57,
-      "daily_average_seconds": 837,
+      "daily_average_seconds": 836,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41338
+          "seconds": 41340
         },
         {
           "title": "1Q84",
@@ -251,7 +257,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 104860
+          "seconds": 105182
         },
         {
           "date": "2026-12-01",
@@ -262,14 +268,14 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 268291,
+      "total_seconds": 268613,
       "reading_days": 58,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "三体",
           "author": "刘慈欣",
-          "seconds": 41338
+          "seconds": 41340
         },
         {
           "title": "1Q84",
@@ -361,14 +367,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 268128
+          "seconds": 268450
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-16",
+    "through": "2026-11-17",
     "days": [
       {
         "date": "2026-01-01",
@@ -1648,11 +1654,11 @@
       },
       {
         "date": "2026-11-16",
-        "seconds": 71
+        "seconds": 393
       },
       {
         "date": "2026-11-17",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-18",
@@ -1839,10 +1845,10 @@
         "title": "局外人",
         "author": "[法]加缪",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_912325/t6_YueWen_912325.jpg",
-        "highlights": 13,
+        "highlights": 15,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1794735005
+        "sort": 1794820104
       },
       {
         "id": "3300057858",
@@ -2064,6 +2070,22 @@
       "3300035142"
     ],
     "entries": [
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "傍晚，我下班出来，沿着码头慢步回家，这时，颇有幸福自在之感。天空是绿色的，我心情轻快，尽管如此，我还是径直回家，因为我想自己煮土豆。",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-16"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "我被淹没在一片噪声与灰尘之中，什么也看不见，只感到自己是在拼命地奔跑，进行比赛，周围是绞车、机器、在半空中晃动的桅杆以及停在近旁的轮船。",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-16"
+      },
       {
         "book_id": "912325",
         "kind": "highlight",
@@ -4753,9 +4775,9 @@
         "date": "2026-11-06"
       }
     ],
-    "total_highlights": 1181,
+    "total_highlights": 1183,
     "total_thoughts": 9,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-16T15:17:31+08:00"
+  "updated_at": "2026-11-17T06:30:36+08:00"
 }
