@@ -1,6 +1,16 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:book:24257486
+  source: douban
+  type: book
+  title: 局外人
+  url: https://book.douban.com/subject/24257486/
+  date: '2026-11-19'
+  cover_url: https://img3.doubanio.com/view/subject/s/public/s27003183.jpg
+  rating: 4
+  cover: /images/records/douban-book-24257486.jpg
+  cover_version: 2
 - id: douban:book:26672693
   source: douban
   type: book
@@ -1688,6 +1698,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-13T22:38:32+08:00'
+  updated_at: '2026-11-19T15:23:13+08:00'
   collection_totals:
     movie: 160
