@@ -5,7 +5,7 @@
       "period": "2026-11-16",
       "total_seconds": 3827,
       "reading_days": 4,
-      "daily_average_seconds": 956,
+      "daily_average_seconds": 765,
       "books": [
         {
           "title": "局外人",
@@ -40,7 +40,7 @@
       "period": "2026-11",
       "total_seconds": 108616,
       "reading_days": 18,
-      "daily_average_seconds": 5716,
+      "daily_average_seconds": 5430,
       "books": [
         {
           "title": "三体",
@@ -180,7 +180,7 @@
       "period": "2026",
       "total_seconds": 271884,
       "reading_days": 60,
-      "daily_average_seconds": 841,
+      "daily_average_seconds": 839,
       "books": [
         {
           "title": "三体",
@@ -404,7 +404,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-19",
+    "through": "2026-11-20",
     "days": [
       {
         "date": "2026-01-01",
@@ -1700,7 +1700,7 @@
       },
       {
         "date": "2026-11-20",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-21",
@@ -4961,5 +4961,5 @@
     "total_thoughts": 10,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-19T13:30:31+08:00"
+  "updated_at": "2026-11-20T04:58:32+08:00"
 }
