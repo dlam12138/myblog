@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-16",
-      "total_seconds": 393,
-      "reading_days": 1,
-      "daily_average_seconds": 196,
+      "total_seconds": 3827,
+      "reading_days": 4,
+      "daily_average_seconds": 956,
       "books": [
         {
           "title": "局外人",
           "author": "[法]加缪",
-          "seconds": 320
+          "seconds": 3754
         }
       ],
       "trend": [
@@ -18,14 +18,29 @@
           "date": "2026-11-16",
           "label": "11-16",
           "seconds": 393
+        },
+        {
+          "date": "2026-11-17",
+          "label": "11-17",
+          "seconds": 434
+        },
+        {
+          "date": "2026-11-18",
+          "label": "11-18",
+          "seconds": 674
+        },
+        {
+          "date": "2026-11-19",
+          "label": "11-19",
+          "seconds": 2326
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 105182,
-      "reading_days": 15,
-      "daily_average_seconds": 6187,
+      "total_seconds": 108616,
+      "reading_days": 18,
+      "daily_average_seconds": 5716,
       "books": [
         {
           "title": "三体",
@@ -48,6 +63,11 @@
           "seconds": 5469
         },
         {
+          "title": "局外人",
+          "author": "[法]加缪",
+          "seconds": 5086
+        },
+        {
           "title": "没有女人的男人们",
           "author": "村上春树",
           "seconds": 4145
@@ -61,11 +81,6 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
-        },
-        {
-          "title": "局外人",
-          "author": "[法]加缪",
-          "seconds": 1652
         }
       ],
       "trend": [
@@ -143,14 +158,29 @@
           "date": "2026-11-16",
           "label": "11-16",
           "seconds": 393
+        },
+        {
+          "date": "2026-11-17",
+          "label": "11-17",
+          "seconds": 434
+        },
+        {
+          "date": "2026-11-18",
+          "label": "11-18",
+          "seconds": 674
+        },
+        {
+          "date": "2026-11-19",
+          "label": "11-19",
+          "seconds": 2326
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 268450,
-      "reading_days": 57,
-      "daily_average_seconds": 836,
+      "total_seconds": 271884,
+      "reading_days": 60,
+      "daily_average_seconds": 841,
       "books": [
         {
           "title": "三体",
@@ -257,7 +287,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 105182
+          "seconds": 108616
         },
         {
           "date": "2026-12-01",
@@ -268,8 +298,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 268613,
-      "reading_days": 58,
+      "total_seconds": 272047,
+      "reading_days": 61,
       "daily_average_seconds": null,
       "books": [
         {
@@ -367,14 +397,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 268450
+          "seconds": 271884
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-17",
+    "through": "2026-11-19",
     "days": [
       {
         "date": "2026-01-01",
@@ -1658,15 +1688,15 @@
       },
       {
         "date": "2026-11-17",
-        "seconds": 0
+        "seconds": 434
       },
       {
         "date": "2026-11-18",
-        "seconds": null
+        "seconds": 674
       },
       {
         "date": "2026-11-19",
-        "seconds": null
+        "seconds": 2326
       },
       {
         "date": "2026-11-20",
@@ -1845,10 +1875,10 @@
         "title": "局外人",
         "author": "[法]加缪",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_912325/t6_YueWen_912325.jpg",
-        "highlights": 15,
-        "thoughts": 0,
+        "highlights": 34,
+        "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1794820104
+        "sort": 1795058339
       },
       {
         "id": "3300057858",
@@ -2070,6 +2100,158 @@
       "3300035142"
     ],
     "entries": [
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "任何人，任何人都没有权利哭她。",
+        "original": "",
+        "chapter": "五",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "我从来没有对某件事真正悔恨过。我总是为将要来到的事，为今天或明天的事忙忙碌碌，操心劳神。",
+        "original": "",
+        "chapter": "四",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "可以说，人们好像是在把我完全撇开的情况下处理这桩案子。所有这一切都是在没有我参与的情况下进行的。我的命运由他们决定，而根本不征求我的意见。",
+        "original": "",
+        "chapter": "四",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "这就是这场审讯的形象，所有一切都是真的，但又没有任何东西是真的！",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "他的声音如此响亮，他的目光如此扬扬得意，朝我一扫，使得我多年以来第一次产生了愚蠢的想哭的念头，因为我感到所有这些人是多么厌恶我。",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "不论是我妈妈还是我自己，并不期望从对方那里得到什么，而且也不期望从任何人那里得到什么，我们两人都已经习惯我们这种新式的生活。",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "日子，过起来当然就长，但是拖拖拉拉，日复一日，年复一年，最后就混淆成了一片。每个日子都丧失了自己的名字。对我来说，只有“昨天”与“明天”这样的字，才具有一定的意义。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "人生在世，永远也不该演戏作假。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "于是我悟出了，一个人即使只生活过一天，他也可以在监狱里待上一百年而不至于难以度日，他有足够的东西可供回忆，决不会感到烦闷无聊。从某种意义上来说，这也是一种愉快。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "比我更不幸的人还多着呢，不过，这是妈妈的思维方式，她常这么自宽自解，说到头来人什么都能习惯。",
+        "original": "",
+        "chapter": "二",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "像往常那样，当我听某个人说话听烦了，想要摆脱他时，就装出欣然同意的样子。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "我有一个天性，就是我生理上的需要常常干扰我的感情。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-11-19"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "确实不错，他妻子跟玛丽已经在说说笑笑了。这时，我萌生出要结婚的念头，这也许是我生平的第一次。",
+        "original": "",
+        "chapter": "六",
+        "date": "2026-11-18"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "“我希望今天夜里外面那些狗不要叫，否则我会以为是我的狗在叫。”",
+        "original": "",
+        "chapter": "五",
+        "date": "2026-11-18"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "她又沉默了一会儿之后，低声咕哝说我真是个怪人，她正是因为这点才爱我的，但将来有一天也许会由于同样的原因而讨厌我。",
+        "original": "",
+        "chapter": "五",
+        "date": "2026-11-18"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "当我念大学的时候，有过不少这类雄心大志。但当我辍学之后，很快就懂得了，这一切实际上并不重要。",
+        "original": "",
+        "chapter": "五",
+        "date": "2026-11-18"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "人们永远也无法改变生活，什么样的生活都差不多，而我在这里的生活并不使我厌烦。",
+        "original": "",
+        "chapter": "五",
+        "date": "2026-11-18"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "她问我爱不爱她。我对她说，这种话毫无意义，但我似乎觉得并不爱。",
+        "original": "",
+        "chapter": "四",
+        "date": "2026-11-17"
+      },
+      {
+        "book_id": "912325",
+        "kind": "highlight",
+        "text": "我对他说，我永远也不可能知道该怎么做，但我很理解他要惩罚那个女人的心理。",
+        "original": "",
+        "chapter": "三",
+        "date": "2026-11-17"
+      },
       {
         "book_id": "912325",
         "kind": "highlight",
@@ -4775,9 +4957,9 @@
         "date": "2026-11-06"
       }
     ],
-    "total_highlights": 1183,
-    "total_thoughts": 9,
+    "total_highlights": 1202,
+    "total_thoughts": 10,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-17T06:30:36+08:00"
+  "updated_at": "2026-11-19T13:30:31+08:00"
 }
