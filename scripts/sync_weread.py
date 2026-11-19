@@ -14,7 +14,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 SHANGHAI = timezone(timedelta(hours=8))
 GATEWAY = "https://i.weread.qq.com/api/agent/gateway"
-SKILL_VERSION = "1.0.5"
+SKILL_VERSION = "1.0.6"
 MODES = ("weekly", "monthly", "annually", "overall")
 
 
@@ -63,18 +63,15 @@ def request_api(key: str, api_name: str, **parameters) -> dict:
         raise ValueError("WeRead returned an invalid response.") from None
     if not isinstance(payload, dict):
         raise ValueError("Unexpected WeRead response shape.")
-    # An upgrade instruction is a hard stop: inspect official skill docs before retrying.
-    if payload.get("upgrade_info"):
-        raise ValueError("WeRead requires a Skill upgrade. Update official Skill docs and this exporter before retrying.")
     if payload.get("errcode", 0) != 0:
         raise ValueError("WeRead rejected the request. Check the API Key and official Skill version.")
     data = payload.get("data", payload)
     if not isinstance(data, dict):
         raise ValueError("Unexpected WeRead data shape.")
-    if data.get("upgrade_info"):
-        raise ValueError("WeRead requires a Skill upgrade before continuing.")
     if data.get("errcode", 0) != 0:
         raise ValueError("WeRead rejected the request.")
+    if payload.get("upgrade_info") or data.get("upgrade_info"):
+        print("WeRead Skill update available. Check the official Skill documentation.", file=sys.stderr)
     return data
 
 

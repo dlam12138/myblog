@@ -2,8 +2,11 @@ import importlib.util
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stderr
 from datetime import datetime, timedelta
+from io import BytesIO, StringIO
 from pathlib import Path
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location("sync_weread", Path(__file__).parents[1] / "scripts/sync_weread.py")
 sync = importlib.util.module_from_spec(spec)
@@ -12,6 +15,31 @@ NOW = datetime(2026, 11, 6, 12, tzinfo=sync.SHANGHAI)
 
 
 class WeReadExportTests(unittest.TestCase):
+    def test_upgrade_notice_does_not_interrupt_a_successful_response(self):
+        notice = {"message": "private upgrade metadata"}
+        for payload in (
+            {"upgrade_info": notice, "data": {"totalReadTime": 3600}},
+            {"data": {"upgrade_info": notice, "totalReadTime": 3600}},
+            {"upgrade_info": notice, "totalReadTime": 3600},
+        ):
+            with self.subTest(payload=payload), redirect_stderr(StringIO()) as stderr, patch.object(
+                    sync, "urlopen", return_value=BytesIO(json.dumps(payload).encode())) as urlopen:
+                result = sync.request_stats("fake-key", "weekly")
+                self.assertEqual(result["totalReadTime"], 3600)
+                urlopen.assert_called_once()
+                self.assertIn("WeRead Skill update available", stderr.getvalue())
+                self.assertNotIn("private upgrade metadata", stderr.getvalue())
+
+    def test_upgrade_notice_does_not_override_a_real_api_error(self):
+        for payload in (
+            {"upgrade_info": {"available": True}, "errcode": 123, "data": {"totalReadTime": 3600}},
+            {"data": {"upgrade_info": {"available": True}, "errcode": 123, "totalReadTime": 3600}},
+        ):
+            with self.subTest(payload=payload), patch.object(
+                    sync, "urlopen", return_value=BytesIO(json.dumps(payload).encode())):
+                with self.assertRaisesRegex(ValueError, "WeRead rejected the request"):
+                    sync.request_stats("fake-key", "weekly")
+
     def data(self):
         return {"totalReadTime": 7200, "readDays": 2, "dayAverageReadTime": 1200,
                 "readTimes": {str(int(NOW.timestamp())): 60}, "vid": "private-user",
