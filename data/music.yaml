@@ -1,4 +1,10 @@
 # 专辑与歌单按添加顺序展示；推荐理由可直接修改 reason。
+# 可选呈现字段：
+#   spine_title: 盒脊上的短标题（省略时使用完整 title）
+#   spine_tone: noir | cyan | indigo | sunset | violet | gold | silver | patina
+#   disc_image: 本地相对路径，实体 CD / 盒产品图，代替默认 CSS 碟面
+#   disc_image_alt: 实体图说明文字
+#   physical_url: 「查看实体图」外链，可与 disc_image 独立配置
 albums:
 - id: yes-ak
   title: 'yes'
@@ -6,6 +12,8 @@ albums:
   year: '1998'
   genre: Dance 舞曲
   cover: /images/music/yes-ak.jpg
+  spine_title: 'yes'
+  spine_tone: noir
   url: https://y.qq.com/n/ryqq_v2/albumDetail/7191042
   reason: 推荐理由待补充。
   tracks:
@@ -61,6 +69,8 @@ albums:
   year: '2001'
   genre: Soundtrack 原声
   cover: /images/music/arabesque.jpg
+  spine_title: 莉莉周
+  spine_tone: cyan
   url: https://y.qq.com/n/ryqq_v2/albumDetail/210310
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/210310
   apple_url: https://music.apple.com/us/album/1298514637
@@ -138,13 +148,15 @@ albums:
     duration: '4:16'
     url: https://y.qq.com/n/ryqq_v2/songDetail/000vV7Ih3Y0C1u
     qq_id: 2689779
-  platform_note: Apple Music 上架版本为 11 首；右侧按 QQ 音乐原专辑展示 18 首。
+  platform_note: Apple Music 上架版本为 11 首；内页曲目册按 QQ 音乐原专辑展示 18 首。
 - id: spiral
   title: SPIRAL
   artist: She Her Her Hers
   year: '2018'
   genre: Rock 摇滚
   cover: /images/music/spiral.jpg
+  spine_title: SPIRAL
+  spine_tone: indigo
   url: https://y.qq.com/n/ryqq_v2/albumDetail/4682301
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/4682301
   apple_url: https://music.apple.com/jp/album/spiral-ep/1435990093
@@ -180,6 +192,11 @@ albums:
   year: '2017'
   genre: Alternative 另类
   cover: /images/music/one-more-light.jpg
+  spine_title: One More Light
+  spine_tone: sunset
+  disc_image: /images/music/discs/one-more-light.png
+  disc_image_alt: Linkin Park《One More Light》实体 CD 与透明盒
+  physical_url: https://store.linkinpark.com/products/one-more-light-cd
   url: https://y.qq.com/n/ryqq_v2/albumDetail/1894126
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/1894126
   apple_url: https://music.apple.com/us/album/one-more-light/1204427627
@@ -231,6 +248,8 @@ albums:
   year: '2019'
   genre: Rap/Hip Hop
   cover: /images/music/speaker.jpg
+  spine_title: 演.说.家
+  spine_tone: violet
   url: https://y.qq.com/n/ryqq_v2/albumDetail/8375943
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/8375943
   apple_url: https://music.apple.com/us/album/1751787546
@@ -298,6 +317,11 @@ albums:
   year: '2000'
   genre: Rock 摇滚
   cover: /images/music/parachutes.jpg
+  spine_title: Parachutes
+  spine_tone: gold
+  disc_image: /images/music/discs/parachutes.png
+  disc_image_alt: Coldplay《Parachutes》实体 CD 与透明盒
+  physical_url: https://eustore.coldplay.com/products/parachutes-cd
   url: https://y.qq.com/n/ryqq_v2/albumDetail/153868
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/153868
   apple_url: https://music.apple.com/us/album/parachutes/1122782080
@@ -349,6 +373,8 @@ albums:
   year: '2015'
   genre: Alternative 另类
   cover: /images/music/oh-wonder.jpg
+  spine_title: Oh Wonder
+  spine_tone: silver
   url: https://y.qq.com/n/ryqq_v2/albumDetail/1032932
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/1032932
   apple_url: https://music.apple.com/us/album/1440871652
@@ -420,6 +446,8 @@ albums:
   year: '2025'
   genre: Rap/Hip Hop
   cover: /images/music/money.jpg
+  spine_title: 钱专
+  spine_tone: patina
   url: https://y.qq.com/n/ryqq_v2/albumDetail/73226089
   qq_url: https://y.qq.com/n/ryqq_v2/albumDetail/73226089
   apple_url: https://music.apple.com/cn/album/1835895791

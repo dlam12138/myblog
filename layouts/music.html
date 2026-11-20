@@ -4,43 +4,113 @@
 {{ if $playlistDemo }}{{ $example := resources.Get "data/music-demo.json" | transform.Unmarshal }}{{ $music = merge $music (dict "playlists" $example.playlists) }}{{ end }}
 <article class="music-page" data-music>
   <header class="music-header">
-    <p class="music-eyebrow">LISTENING ROOM</p>
     <h1>{{ .Title }}</h1>
-    <p class="music-intro">{{ .Description }}</p>
-    <div class="music-header-foot"><span>专辑、单曲，以及想分享的理由。</span><a href="#music-singles">去听单曲 <span aria-hidden="true">↓</span></a></div>
+    <div class="music-header-foot"><p class="music-intro">{{ .Description }}</p><a href="#music-singles">去听单曲</a></div>
   </header>
   <section class="music-albums" aria-labelledby="music-albums-title">
-    <div class="music-section-heading"><div><p class="music-eyebrow">01 / ALBUMS</p><h2 id="music-albums-title">值得完整听的专辑</h2></div><div class="music-album-controls"><span>{{ printf "%02d" (len ($music.albums | default slice)) }} 张推荐</span><button type="button" data-albums-all hidden>全部展开</button></div></div>
-    {{ range $i, $album := $music.albums }}
-    <article class="music-album" data-music-reveal data-album>
-      <h3 class="music-album-fold-heading"><button type="button" class="music-album-toggle" data-album-toggle aria-expanded="true" aria-controls="album-panel-{{ .id }}" disabled><span class="music-album-index">{{ printf "%02d" (add $i 1) }}</span><span class="music-album-summary"><strong>{{ .title }}</strong><small>{{ .artist }} · {{ .year }}</small></span><span class="music-album-count">{{ len .tracks }} 首</span><span class="music-album-chevron" aria-hidden="true"></span></button></h3>
-      <div class="music-album-panel" id="album-panel-{{ .id }}"><div class="music-album-panel-inner"><div class="music-album-panel-body">
-      <div class="music-album-main">
-        <div class="music-artwork">
-          <div class="music-record" data-music-record>
-            <a class="music-cover-link" href="{{ (.qq_url | default .apple_url | default .url) }}" target="_blank" rel="noopener noreferrer" data-music-cover aria-label="抽出《{{ .title }}》唱片并选择收听平台" aria-expanded="false" aria-controls="record-options-{{ .id }}">
-              <span class="music-vinyl-shell" aria-hidden="true"><span class="music-vinyl"><span class="music-vinyl-label"><img src="{{ .cover | relURL }}" alt="" width="180" height="180" loading="lazy"></span></span></span>
-              <img class="music-sleeve" src="{{ .cover | relURL }}" alt="{{ .artist }}《{{ .title }}》专辑封面" width="800" height="800" loading="lazy">
-              <span class="music-cover-hint"><span data-record-hint>抽出唱片</span><span aria-hidden="true">↗</span></span>
-            </a>
-            <div class="music-record-panel" id="record-options-{{ .id }}" aria-hidden="true" inert><div><div class="music-record-options"><span>去听这张</span><nav aria-label="《{{ .title }}》封面收听入口">{{ with .qq_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐 ↗</a>{{ end }}{{ with .apple_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>{{ end }}</nav>{{ with .platform_note }}<p class="music-platform-note">{{ . }}</p>{{ end }}</div></div></div>
-            <noscript><nav class="music-record-fallback" aria-label="《{{ .title }}》收听平台">{{ with .qq_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐 ↗</a>{{ end }}{{ with .apple_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>{{ end }}</nav></noscript>
+    <div class="music-section-heading"><h2 id="music-albums-title">专辑架</h2>{{ with $music.albums }}<span class="music-album-count-label">{{ len . }} 张 · 点击盒脊</span>{{ end }}</div>
+    {{ with $music.albums }}
+    {{ $fallbackGrow := 0.11 }}
+    {{ $spineRatio := 0.0 }}
+    {{ $minRatio := 1.0 }}
+    {{ range . }}
+      {{ $spineFile := printf "static/images/music/spines/%s.png" .id }}
+      {{ $spineAspect := $fallbackGrow }}
+      {{ if fileExists $spineFile }}
+        {{ $spineConfig := images.Config $spineFile }}
+        {{ $spineAspect = div (float $spineConfig.Width) (float $spineConfig.Height) }}
+      {{ end }}
+      {{ $spineRatio = add $spineRatio $spineAspect }}
+      {{ if lt $spineAspect $minRatio }}{{ $minRatio = $spineAspect }}{{ end }}
+    {{ end }}
+    {{ $spineMinWidth := math.Ceil (div (mul 24.0 $spineRatio) $minRatio) }}
+    <div class="music-shelf-scroller">
+    <div class="music-shelf" style="--spine-ratio: {{ $spineRatio }}; --spine-min: {{ printf "%.0f" $spineMinWidth }}px">
+      {{ range . }}
+      {{ $spineFile := printf "static/images/music/spines/%s.png" .id }}
+      {{ $hasSpineArt := fileExists $spineFile }}
+      {{ $spineAspect := $fallbackGrow }}
+      {{ $spineWeight := 11.0 }}
+      {{ $spineWidth := 0 }}
+      {{ $spineHeight := 0 }}
+      {{ if $hasSpineArt }}
+        {{ $spineConfig := images.Config $spineFile }}
+        {{ $spineWidth = $spineConfig.Width }}
+        {{ $spineHeight = $spineConfig.Height }}
+        {{ $spineAspect = div (float $spineConfig.Width) (float $spineConfig.Height) }}
+        {{ $spineWeight = mul $spineAspect 100 }}
+      {{ end }}
+      {{ $spineLabel := .spine_title | default .title }}
+      {{ $thumbnail := printf "images/music/spines/%s.webp" .id }}
+      {{ $spineCover := .cover }}
+      {{ if fileExists (printf "static/%s" $thumbnail) }}{{ $spineCover = $thumbnail }}{{ end }}
+      <a class="music-spine{{ if not $hasSpineArt }} music-spine--fallback{{ end }}" href="#album-panel-{{ .id }}" data-album-open="{{ .id }}" data-tone="{{ .spine_tone | default "noir" }}" aria-controls="album-panel-{{ .id }}" aria-label="查看《{{ .title }}》，{{ .artist }}，{{ .year }}，共 {{ len .tracks }} 首" style="--spine-grow: {{ $spineWeight }}; --spine-aspect: {{ $spineAspect }}">
+        {{ if $hasSpineArt }}
+        <img src="{{ printf "/images/music/spines/%s.png" .id | relURL }}" alt="{{ $spineLabel }}" width="{{ $spineWidth }}" height="{{ $spineHeight }}" loading="eager" decoding="async">
+        {{ else }}
+        <span class="music-spine-fallback" aria-hidden="true">
+          <img class="music-spine-fallback-cover" src="{{ $spineCover | relURL }}" alt="" width="160" height="160" loading="eager" decoding="async">
+          <span class="music-spine-fallback-title">{{ $spineLabel }}</span>
+          <span class="music-spine-fallback-artist">{{ .artist }}<span class="music-spine-fallback-year">{{ .year }}</span></span>
+        </span>
+        {{ end }}
+      </a>
+      {{ end }}
+    </div>
+    </div>
+    <div class="music-album-panels">
+      {{ range $album := . }}
+      <section class="music-album-panel" id="album-panel-{{ .id }}" data-album-panel data-album-id="{{ .id }}" aria-labelledby="album-panel-title-{{ .id }}">
+        <div class="music-album-panel-inner">
+          <header class="music-panel-head">
+            <div class="music-panel-title">
+              {{ with .genre }}<p class="music-eyebrow">{{ . }}</p>{{ end }}
+              <h3 id="album-panel-title-{{ .id }}" data-album-heading tabindex="-1">{{ .title }}</h3>
+              <p class="music-panel-meta">{{ .artist }} <span aria-hidden="true">/</span> {{ .year }} <span aria-hidden="true">/</span> {{ len .tracks }} 首曲目</p>
+            </div>
+            <div class="music-panel-tools">
+              <div class="music-view-toggle" role="group" aria-label="《{{ .title }}》曲目册视图">
+                <button type="button" data-album-view="full" aria-pressed="true">组合视图</button>
+                <button type="button" data-album-view="tracks" aria-pressed="false">只看曲目</button>
+              </div>
+              <a class="music-panel-close" href="#music-albums-title" data-album-close>回到架上 <span aria-hidden="true">×</span></a>
+            </div>
+          </header>
+          <div class="music-panel-links">
+            <span class="music-panel-listen-label">去听这张</span>
+            <nav aria-label="《{{ .title }}》收听入口">
+              {{ with .qq_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">QQ 音乐 ↗</a>{{ end }}
+              {{ with .apple_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>{{ end }}
+              {{ if and (not .qq_url) (not .apple_url) .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">开始收听 ↗</a>{{ end }}
+            </nav>
+            {{ with .physical_url }}<a class="music-physical-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">查看实体图 ↗</a>{{ end }}
+            {{ with .platform_note }}<p class="music-platform-note">{{ . }}</p>{{ end }}
           </div>
-          <p class="music-artwork-caption"><span>SIDE {{ printf "%02d" (add $i 1) }}</span><span>{{ .genre }}</span></p>
+          <div class="music-panel-body">
+            <div class="music-panel-art">
+              <div class="music-disc-stage">
+                {{ with .disc_image }}
+                <figure class="music-disc music-disc--photo"><img src="{{ . | relURL }}" alt="{{ $album.disc_image_alt | default (printf "《%s》实体 CD 与盒产品图" $album.title) }}" width="800" height="800" loading="lazy" decoding="async"></figure>
+                {{ else }}
+                <span class="music-disc music-disc--css" aria-hidden="true"><span class="music-disc-label"><img src="{{ .cover | relURL }}" alt="" width="180" height="180" loading="lazy" decoding="async"></span></span>
+                <img class="music-panel-cover" src="{{ .cover | relURL }}" alt="{{ .artist }}《{{ .title }}》专辑封面" width="800" height="800" loading="lazy" decoding="async">
+                {{ end }}
+              </div>
+            </div>
+            <div class="music-panel-book">
+              <div class="music-booklet">
+                <div class="music-booklet-head"><span>曲目册</span><span>{{ len .tracks }} 首</span></div>
+                <ol class="music-tracklist" role="list">
+                  {{ range $n, $track := .tracks }}<li>{{ partial "music/track-number.html" (dict "track" $track "index" $n "class" "music-track-number") }}<span class="music-track-title">{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="在音乐平台打开 {{ .title }}（新窗口）">{{ .title }}</a>{{ else }}<span class="music-track-name">{{ .title }}</span>{{ end }}</span><span class="music-duration">{{ .duration }}</span></li>{{ end }}
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="music-reason"><p class="music-reason-label"><span aria-hidden="true">“</span>推荐理由</p><p>{{ .reason }}</p></div>
         </div>
-        <div class="music-album-content">
-          <p class="music-album-meta">{{ .artist }} <span aria-hidden="true">/</span> {{ .year }}</p>
-          <h4>{{ .title }}</h4>
-          <div class="music-track-heading"><span>TRACKLIST</span><span>{{ len .tracks }} 首</span></div>
-          <ol class="music-tracklist">
-            {{ range $n, $track := .tracks }}<li>{{ partial "music/track-number.html" (dict "track" $track "index" $n "class" "music-track-number") }}<span class="music-track-title">{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="在音乐平台打开 {{ .title }}（新窗口）">{{ .title }}</a>{{ else }}<span class="music-track-name">{{ .title }}</span>{{ end }}</span><span class="music-duration">{{ .duration }}</span></li>{{ end }}
-          </ol>
-
-        </div>
-      </div>
-      <div class="music-reason"><p class="music-reason-label"><span aria-hidden="true">“</span>推荐理由</p><p>{{ .reason }}</p></div>
-      </div></div></div>
-    </article>
+      </section>
+      {{ end }}
+    </div>
     {{ else }}<p class="music-empty">把喜欢的专辑，慢慢放在这里。</p>{{ end }}
   </section>
   <section class="music-singles" id="music-singles" aria-labelledby="music-singles-title" data-music-reveal>

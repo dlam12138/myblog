@@ -121,11 +121,13 @@ entries:
 
 ## 音乐
 
-导航「音乐」对应 `/music/`。上方按顺序展示推荐专辑，桌面端左侧为高清封面、右侧为完整曲目，下方为推荐理由；手机端改为纵向排列。封面悬停会抽出缓慢旋转的黑胶唱片，点击可展开该专辑的 QQ 音乐与 Apple Music 入口；手机点按同样可用。再次点击、点击外部或按 Escape 收起，键盘 Enter / 空格也可操作。唱片旋转仅为装饰效果，不代表歌曲正在播放。下方单曲按歌单分类展示，可切换分类；点击曲名跳转到配置的音乐平台，不在站内自动播放。
+导航「音乐」对应 `/music/`。专辑按添加顺序摆在 CD 架上。鼠标悬停时盒脊轻抬，点击后内页淡入，可以翻看碟面和曲目册，或切换到「只看曲目」。手机可以直接点按，键盘可用 Enter 或空格打开，用 Escape 合上。曲目册保留曲名、时长和跳转链接，展开页也提供整张专辑的收听入口。
 
 曲目可以额外配置数字 `qq_id`（QQ 音乐 songid，不是 songmid），显示页内播放器入口；点击后才加载 QQ 音乐官方外链 iframe，不预先请求第三方播放器。切换歌曲会卸载上一首，关闭浮窗会移除播放器并恢复按钮焦点。曲名和浮窗始终保留平台收听链接，无 JavaScript 时也可外跳。iframe 的加载完成不代表音频已播放，页面不会伪造播放中状态；是否能播放、试听长度及账号要求由 QQ 音乐决定。当前《yes》两首实测显示歌曲信息，但匿名浏览器点击后仍停在 00:00，尚未验证成功出声。
 
-推荐内容维护在 `data/music.yaml`，封面放在 `static/images/music/`。例如：
+推荐内容维护在 `data/music.yaml`，封面放在 `static/images/music/`。盒脊插画参考各自的专辑封面，按 Spines 的流程逐张制作。成品裁到透明塑料外缘，竖置后文字从上往下读，统一为 1200 像素高，存入 `static/images/music/spines/<id>.png`。Hugo 读取图像尺寸，按各盒脊的宽度比例排成一排。[Spines 制图流程](https://github.com/stvlynn/spines/blob/main/skills/cd-spine-art/SKILL.md)
+
+新增专辑还没有 PNG 盒脊时，页面会显示 `<id>.webp` 缩略图或原封面，并用 `spine_title` 显示盒脊简称。有实体碟图时可配置 `disc_image` 和 `physical_url`，其余专辑用封面和样式绘制碟面。
 
 ```yaml
 albums:
@@ -135,6 +137,9 @@ albums:
     year: "2026"
     genre: "INDIE"
     cover: "/images/music/my-album.jpg"
+    # spine_title: "盒脊简称"
+    # disc_image: "/images/music/discs/my-album.png"
+    # physical_url: "https://实体图的来源页面"
     url: "https://你的音乐平台专辑链接"
     qq_url: "https://y.qq.com/n/ryqq_v2/albumDetail/专辑ID"
     apple_url: "https://music.apple.com/地区/album/专辑名/专辑ID"
@@ -158,7 +163,21 @@ playlists:
         url: "https://你的音乐平台单曲链接"
 ```
 
-当前专辑保存在 `data/music.yaml`，共有八张用户指定专辑，已移除最初的示例专辑；单曲区展示 QQ 音乐公开歌单 `share`（9805630979）的十三首歌曲，按原歌单顺序排列，封面缓存在 `static/images/music/singles/`。推荐理由保留为「待补充」，可直接编辑各专辑的 `reason`。每张专辑支持独立配置 `qq_url`、`apple_url`，平台入口放在点击封面后展开的区域；曲目列表底部不再重复展示。专辑可单独平滑折叠，默认展开第一张，另有全部展开 / 收起；无 JavaScript 时完整展示所有专辑。不同平台的上架曲目可能不同，以各平台页面为准。尚未填写真实单曲歌单时，`hugo server -D` 或 `local-preview` 环境会从 `assets/data/music-demo.json` 加载明确标注的单曲布局示例，正式构建不会包含这些歌单。填写 `playlists` 后，单曲示例自动退出。动画尊重系统的「减少动态效果」设置；不启用 JavaScript 时直接展示所有歌单，封面链接仍可跳转到音乐平台。
+当前有八张专辑，推荐理由可直接编辑 `reason`。单曲区按 QQ 音乐公开歌单 `share`（9805630979）的原顺序展示十三首歌曲，支持按歌单筛选。尚未配置 `playlists` 时，`hugo server -D` 或 `local-preview` 环境会展示带标注的单曲布局示例。动画遵循系统的「减少动态效果」设置。关闭 JavaScript 时，盒脊链接跳到对应专辑，曲目和歌单都可以直接访问。
+
+### 专辑架更新流程
+
+1. 先核对发行版本、曲序和平台链接。用稳定的 `id` 关联数据、图片和 `#album-panel-<id>` 直链。平台曲目有差异时，用 `platform_note` 说明曲目册采用的版本。
+2. 按 Spines 制图流程逐张横向制作盒脊，保留透明塑料的两端和边缘，再裁切、转为竖向 PNG。放进架子检查文字方向、裁切与并排效果。找到对应版本的实体图时，配置 `disc_image`、`disc_image_alt` 和 `physical_url`。
+3. 修改交互时让盒脊的点击区域留在原位，让盘面的入场动画和悬停旋转各自控制不同属性。运行 `hugo server -D`，在 `/music/` 检查悬停与移出、快速开合和切换、专辑直链、只看曲目、Escape 和焦点恢复。在 320 与 390 像素宽的触屏视口确认展开后能看到标题、控件和盘面，并复核减少动态效果与关闭 JavaScript 两种模式。
+4. 点曲序验证 QQ 浮窗创建一个 iframe，换歌时替换它，关闭时移除它并恢复焦点。专辑已收起时，焦点应返回原盒脊，横向滚动的架子应把它带回视野。实际音频播放以听到声音为准。
+5. 用生产配置构建，然后核对产物中的盒脊与盘面图片、曲目链接和平台入口。
+
+   ```powershell
+   hugo --environment production --minify --destination output/music-check
+   ```
+
+跨模块改动由 planner 先定范围与验收项，涉及发行信息或素材来源时由 researcher 核实。coder 修改后，由 tester 实测、reviewer 独立检查。问题交回 coder 修复并复测。同一文件每次交给一个角色修改，提交前核对工作区与实际验证结果。
 
 ## 访问统计
 
