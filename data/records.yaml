@@ -1,6 +1,26 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:2010972
+  source: douban
+  type: movie
+  title: 亡命驾驶
+  url: https://movie.douban.com/subject/2010972/
+  date: '2026-11-21'
+  rating: 3
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1221329447.jpg
+  cover: /images/records/douban-movie-2010972.jpg
+  cover_version: 2
+- id: douban:book:3369600
+  source: douban
+  type: book
+  title: 当我谈跑步时我谈些什么
+  url: https://book.douban.com/subject/3369600/
+  date: '2026-11-21'
+  cover_url: https://img3.doubanio.com/view/subject/s/public/s3507580.jpg
+  rating: 4
+  cover: /images/records/douban-book-3369600.jpg
+  cover_version: 2
 - id: douban:book:24257486
   source: douban
   type: book
@@ -1698,6 +1718,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-11-19T15:23:13+08:00'
+  updated_at: '2026-11-21T22:42:26+08:00'
   collection_totals:
-    movie: 160
+    movie: 161
