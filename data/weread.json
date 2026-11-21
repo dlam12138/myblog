@@ -3,19 +3,19 @@
   "periods": {
     "weekly": {
       "period": "2026-11-16",
-      "total_seconds": 7092,
+      "total_seconds": 9606,
       "reading_days": 6,
-      "daily_average_seconds": 1182,
+      "daily_average_seconds": 1372,
       "books": [
+        {
+          "title": "当我谈跑步时，我谈些什么",
+          "author": "[日]村上春树",
+          "seconds": 5779
+        },
         {
           "title": "局外人",
           "author": "[法]加缪",
           "seconds": 3754
-        },
-        {
-          "title": "当我谈跑步时，我谈些什么",
-          "author": "[日]村上春树",
-          "seconds": 3265
         }
       ],
       "trend": [
@@ -47,15 +47,15 @@
         {
           "date": "2026-11-21",
           "label": "11-21",
-          "seconds": 2373
+          "seconds": 4887
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 111881,
+      "total_seconds": 114395,
       "reading_days": 20,
-      "daily_average_seconds": 5327,
+      "daily_average_seconds": 5199,
       "books": [
         {
           "title": "三体",
@@ -71,6 +71,11 @@
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
           "author": "弗雷德里克·巴克曼",
           "seconds": 12728
+        },
+        {
+          "title": "当我谈跑步时，我谈些什么",
+          "author": "[日]村上春树",
+          "seconds": 5779
         },
         {
           "title": "“研”磨记",
@@ -96,11 +101,6 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
-        },
-        {
-          "title": "当我谈跑步时，我谈些什么",
-          "author": "[日]村上春树",
-          "seconds": 3265
         }
       ],
       "trend": [
@@ -202,15 +202,15 @@
         {
           "date": "2026-11-21",
           "label": "11-21",
-          "seconds": 2373
+          "seconds": 4887
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 275149,
+      "total_seconds": 277663,
       "reading_days": 62,
-      "daily_average_seconds": 846,
+      "daily_average_seconds": 851,
       "books": [
         {
           "title": "三体",
@@ -317,7 +317,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 111881
+          "seconds": 114395
         },
         {
           "date": "2026-12-01",
@@ -328,7 +328,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 275312,
+      "total_seconds": 277826,
       "reading_days": 63,
       "daily_average_seconds": null,
       "books": [
@@ -427,14 +427,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 275149
+          "seconds": 277663
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-21",
+    "through": "2026-11-22",
     "days": [
       {
         "date": "2026-01-01",
@@ -1734,11 +1734,11 @@
       },
       {
         "date": "2026-11-21",
-        "seconds": 2373
+        "seconds": 4887
       },
       {
         "date": "2026-11-22",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-23",
@@ -1905,10 +1905,10 @@
         "title": "当我谈跑步时，我谈些什么",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/10/yuewen_25184495/t6_yuewen_251844951740049944.jpg",
-        "highlights": 20,
-        "thoughts": 0,
+        "highlights": 33,
+        "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1795238280
+        "sort": 1795270916
       },
       {
         "id": "912325",
@@ -2140,6 +2140,110 @@
       "695233"
     ],
     "entries": [
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "勇敢地面对眼前的难题，全力以赴逐一解决。将意识集中于迈出去的每一步，同时还要以尽可能长的眼光去看待问题，尽可能远地去眺望风景。我毕竟是一个长跑者。",
+        "original": "",
+        "chapter": "第九章 2006年10月1日 新潟县村上 至少是跑到了最后",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "正因为痛苦，正因为刻意经历这痛苦，我们才能从这个过程中发现自己活着的感觉",
+        "original": "",
+        "chapter": "第九章 2006年10月1日 新潟县村上 至少是跑到了最后",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "不论到了多大年龄，只要人还活着，对自己就会有新的发现。不论赤身裸体地在镜子前站立多长时间，都不可能映出人的内面来。",
+        "original": "",
+        "chapter": "第九章 2006年10月1日 新潟县村上 至少是跑到了最后",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "十六岁是一个让人极不省心的年龄：会一一在意琐细的小事，又无力客观地把握自己的位置；为了微不足道的理由便莫名地扬扬自得，也容易产生自卑感。",
+        "original": "",
+        "chapter": "第九章 2006年10月1日 新潟县村上 至少是跑到了最后",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "突然有一天，我出于喜欢开始写小说。又有一天，我出于喜欢开始在马路上跑步。不拘什么，按照喜欢的方式做喜欢的事，我就是这样生活的。",
+        "original": "",
+        "chapter": "第八章 2006年8月26日 神奈川县海岸的某座城市 至死都是十八岁",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "然而人生中，事情的发展不会那么尽遂人意。在我们人生的某个时间点，正希求一个一目了然的结论时，家门口响起的咚咚敲门声，往往来自手拿坏消息的送信人。",
+        "original": "",
+        "chapter": "第八章 2006年8月26日 神奈川县海岸的某座城市 至死都是十八岁",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "该做的都做了，怎么胡思乱想也于事无补，只有坐待那一天的到来。",
+        "original": "",
+        "chapter": "第七章 2005年10月30日 马萨诸塞州剑桥 纽约的秋日",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "练习也罢比赛也罢，虽然多少有些差距，也都变成同一件事形式上的重复，不再像从前那样震撼我的心灵了",
+        "original": "",
+        "chapter": "第六章 1996年6月23日 北海道佐吕间湖 已经无人敲桌子，无人扔杯子了",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "我觉得所谓结束，不过是暂时告一段落，并无太大的意义，就同活着一样。并非因为有了结束，过程才具有意义，而是为了便宜地凸显这过程的意义，抑或转弯抹角地比喻其局限性，才在某个地点姑且设置一个结束。",
+        "original": "",
+        "chapter": "第六章 1996年6月23日 北海道佐吕间湖 已经无人敲桌子，无人扔杯子了",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "明天将运载着什么东西而来，不到明天，谁也不知道。",
+        "original": "",
+        "chapter": "第六章 1996年6月23日 北海道佐吕间湖 已经无人敲桌子，无人扔杯子了",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "如果想处理不健康的东西，人们就必须尽量健康。",
+        "original": "",
+        "chapter": "第五章 2005年10月3日 马萨诸塞州剑桥 即便那时的我有一条长长的马尾辫子",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "她们自有其步调，自有其时间性。我则有我的步调，我的时间性。这两者本是迥然相异的东西，我与她们相异也是理所当然的事情。",
+        "original": "",
+        "chapter": "第五章 2005年10月3日 马萨诸塞州剑桥 即便那时的我有一条长长的马尾辫子",
+        "date": "2026-11-21"
+      },
+      {
+        "book_id": "25184495",
+        "kind": "highlight",
+        "text": "人世间令我徒叹无奈的事情多如牛毛，使尽吃奶的力气都无法战胜的对手也不计其数。",
+        "original": "",
+        "chapter": "第五章 2005年10月3日 马萨诸塞州剑桥 即便那时的我有一条长长的马尾辫子",
+        "date": "2026-11-21"
+      },
       {
         "book_id": "25184495",
         "kind": "highlight",
@@ -4269,9 +4373,9 @@
         "date": "2026-11-08"
       }
     ],
-    "total_highlights": 1222,
-    "total_thoughts": 10,
+    "total_highlights": 1235,
+    "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-21T15:41:55+08:00"
+  "updated_at": "2026-11-22T03:47:47+08:00"
 }
