@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-16",
-      "total_seconds": 9606,
-      "reading_days": 6,
-      "daily_average_seconds": 1372,
+      "total_seconds": 11158,
+      "reading_days": 7,
+      "daily_average_seconds": 1594,
       "books": [
         {
           "title": "当我谈跑步时，我谈些什么",
@@ -16,6 +16,11 @@
           "title": "局外人",
           "author": "[法]加缪",
           "seconds": 3754
+        },
+        {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 1552
         }
       ],
       "trend": [
@@ -48,14 +53,19 @@
           "date": "2026-11-21",
           "label": "11-21",
           "seconds": 4887
+        },
+        {
+          "date": "2026-11-22",
+          "label": "11-22",
+          "seconds": 1552
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 114395,
-      "reading_days": 20,
-      "daily_average_seconds": 5199,
+      "total_seconds": 115947,
+      "reading_days": 21,
+      "daily_average_seconds": 5270,
       "books": [
         {
           "title": "三体",
@@ -101,6 +111,11 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
+        },
+        {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 1552
         }
       ],
       "trend": [
@@ -203,14 +218,19 @@
           "date": "2026-11-21",
           "label": "11-21",
           "seconds": 4887
+        },
+        {
+          "date": "2026-11-22",
+          "label": "11-22",
+          "seconds": 1552
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 277663,
-      "reading_days": 62,
-      "daily_average_seconds": 851,
+      "total_seconds": 279215,
+      "reading_days": 63,
+      "daily_average_seconds": 856,
       "books": [
         {
           "title": "三体",
@@ -317,7 +337,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 114395
+          "seconds": 115947
         },
         {
           "date": "2026-12-01",
@@ -328,8 +348,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 277826,
-      "reading_days": 63,
+      "total_seconds": 279378,
+      "reading_days": 64,
       "daily_average_seconds": null,
       "books": [
         {
@@ -427,7 +447,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 277663
+          "seconds": 279215
         }
       ]
     }
@@ -1738,7 +1758,7 @@
       },
       {
         "date": "2026-11-22",
-        "seconds": 0
+        "seconds": 1552
       },
       {
         "date": "2026-11-23",
@@ -4377,5 +4397,5 @@
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-22T03:47:47+08:00"
+  "updated_at": "2026-11-22T15:27:17+08:00"
 }
