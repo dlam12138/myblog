@@ -2,70 +2,18 @@
   "schema_version": 2,
   "periods": {
     "weekly": {
-      "period": "2026-11-16",
-      "total_seconds": 11158,
-      "reading_days": 7,
-      "daily_average_seconds": 1594,
-      "books": [
-        {
-          "title": "当我谈跑步时，我谈些什么",
-          "author": "[日]村上春树",
-          "seconds": 5779
-        },
-        {
-          "title": "局外人",
-          "author": "[法]加缪",
-          "seconds": 3754
-        },
-        {
-          "title": "世界尽头与冷酷仙境（2023修订版）",
-          "author": "[日]村上春树",
-          "seconds": 1552
-        }
-      ],
-      "trend": [
-        {
-          "date": "2026-11-16",
-          "label": "11-16",
-          "seconds": 393
-        },
-        {
-          "date": "2026-11-17",
-          "label": "11-17",
-          "seconds": 434
-        },
-        {
-          "date": "2026-11-18",
-          "label": "11-18",
-          "seconds": 674
-        },
-        {
-          "date": "2026-11-19",
-          "label": "11-19",
-          "seconds": 2326
-        },
-        {
-          "date": "2026-11-20",
-          "label": "11-20",
-          "seconds": 892
-        },
-        {
-          "date": "2026-11-21",
-          "label": "11-21",
-          "seconds": 4887
-        },
-        {
-          "date": "2026-11-22",
-          "label": "11-22",
-          "seconds": 1552
-        }
-      ]
+      "period": "2026-11-23",
+      "total_seconds": 0,
+      "reading_days": 0,
+      "daily_average_seconds": 0,
+      "books": [],
+      "trend": []
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 115947,
+      "total_seconds": 116189,
       "reading_days": 21,
-      "daily_average_seconds": 5270,
+      "daily_average_seconds": 5051,
       "books": [
         {
           "title": "三体",
@@ -115,7 +63,7 @@
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 1552
+          "seconds": 1791
         }
       ],
       "trend": [
@@ -222,15 +170,15 @@
         {
           "date": "2026-11-22",
           "label": "11-22",
-          "seconds": 1552
+          "seconds": 1794
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 279215,
+      "total_seconds": 279457,
       "reading_days": 63,
-      "daily_average_seconds": 856,
+      "daily_average_seconds": 854,
       "books": [
         {
           "title": "三体",
@@ -337,7 +285,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 115947
+          "seconds": 116189
         },
         {
           "date": "2026-12-01",
@@ -348,7 +296,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 279378,
+      "total_seconds": 279620,
       "reading_days": 64,
       "daily_average_seconds": null,
       "books": [
@@ -447,14 +395,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 279215
+          "seconds": 279457
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-22",
+    "through": "2026-11-23",
     "days": [
       {
         "date": "2026-01-01",
@@ -1758,11 +1706,11 @@
       },
       {
         "date": "2026-11-22",
-        "seconds": 1552
+        "seconds": 1794
       },
       {
         "date": "2026-11-23",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-24",
@@ -4397,5 +4345,5 @@
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-22T15:27:17+08:00"
+  "updated_at": "2026-11-23T03:58:16+08:00"
 }
