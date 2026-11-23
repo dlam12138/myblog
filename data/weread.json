@@ -3,17 +3,29 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 0,
-      "reading_days": 0,
-      "daily_average_seconds": 0,
-      "books": [],
-      "trend": []
+      "total_seconds": 663,
+      "reading_days": 1,
+      "daily_average_seconds": 663,
+      "books": [
+        {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 663
+        }
+      ],
+      "trend": [
+        {
+          "date": "2026-11-23",
+          "label": "11-23",
+          "seconds": 663
+        }
+      ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 116189,
-      "reading_days": 21,
-      "daily_average_seconds": 5051,
+      "total_seconds": 116900,
+      "reading_days": 22,
+      "daily_average_seconds": 5082,
       "books": [
         {
           "title": "三体",
@@ -63,7 +75,7 @@
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 1791
+          "seconds": 2502
         }
       ],
       "trend": [
@@ -170,15 +182,20 @@
         {
           "date": "2026-11-22",
           "label": "11-22",
-          "seconds": 1794
+          "seconds": 1842
+        },
+        {
+          "date": "2026-11-23",
+          "label": "11-23",
+          "seconds": 663
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 279457,
-      "reading_days": 63,
-      "daily_average_seconds": 854,
+      "total_seconds": 280168,
+      "reading_days": 64,
+      "daily_average_seconds": 856,
       "books": [
         {
           "title": "三体",
@@ -285,7 +302,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 116189
+          "seconds": 116900
         },
         {
           "date": "2026-12-01",
@@ -296,8 +313,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 279620,
-      "reading_days": 64,
+      "total_seconds": 280331,
+      "reading_days": 65,
       "daily_average_seconds": null,
       "books": [
         {
@@ -395,7 +412,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 279457
+          "seconds": 280168
         }
       ]
     }
@@ -1706,11 +1723,11 @@
       },
       {
         "date": "2026-11-22",
-        "seconds": 1794
+        "seconds": 1842
       },
       {
         "date": "2026-11-23",
-        "seconds": 0
+        "seconds": 663
       },
       {
         "date": "2026-11-24",
@@ -1868,6 +1885,16 @@
   },
   "notebooks": {
     "books": [
+      {
+        "id": "3300061198",
+        "title": "世界尽头与冷酷仙境（2023修订版）",
+        "author": "[日]村上春树",
+        "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_b9m7ngdc5bxl9141zcgx9x/t6_cpplatform_b9m7ngdc5bxl9141zcgx9x1686221012.jpg",
+        "highlights": 1,
+        "thoughts": 0,
+        "bookmarks": 0,
+        "sort": 1795404215
+      },
       {
         "id": "25184495",
         "title": "当我谈跑步时，我谈些什么",
@@ -2100,14 +2127,22 @@
       }
     ],
     "showcase_book_ids": [
+      "3300061198",
       "25184495",
       "912325",
       "3300057858",
       "814146",
-      "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-      "695233"
+      "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns"
     ],
     "entries": [
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "我认为纠纷大部分起因于含糊其辞，并相信世上很多人之所以说话含糊，不外乎他们内心在无意识地寻求纠纷，此外我找不出其他解释。",
+        "original": "",
+        "chapter": "5 冷酷仙境——计算、进化、性欲",
+        "date": "2026-11-23"
+      },
       {
         "book_id": "25184495",
         "kind": "highlight",
@@ -4235,115 +4270,11 @@
         "original": "",
         "chapter": "2.寂静的春天",
         "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "那么，还有多少在自己看来是正常甚至正义的人类行为是邪恶的呢？",
-        "original": "",
-        "chapter": "8 寂静的春天",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "不就一棵树嘛，这里最不缺的就是树，比它岁数长的老松多的是。",
-        "original": "",
-        "chapter": "8 寂静的春天",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "但燃烧是他们的命运，他们是燃烧的一代。",
-        "original": "",
-        "chapter": "8 寂静的春天",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "在中国，任何超脱飞扬的思想都会砰然坠地的，现实的引力太沉重了。",
-        "original": "",
-        "chapter": "7 疯狂年代",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "琳琳太聪明了，可是搞基础理论，不笨不行啊。",
-        "original": "",
-        "chapter": "7 疯狂年代",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "“不，是失败啊！她的世界太单纯，只有那些空灵的理论。那些东西一崩溃，就没有什么能支撑她活下去了。”",
-        "original": "",
-        "chapter": "5 叶文洁",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "女性的思维方式不同于男性，这没有高下之分，对世界来说都是必不可少的。",
-        "original": "",
-        "chapter": "5 叶文洁",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "岁月的风霜已消去了他们性情中所有的刚硬和火热，只剩下如水的柔和。",
-        "original": "",
-        "chapter": "5 叶文洁",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "现在他知道，“C:＞”提示符后面其实是一个无底深渊。",
-        "original": "",
-        "chapter": "4 三体、周文王、长夜",
-        "date": "2026-11-08"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "“三天后，也就是十四日，在凌晨一点钟至五点钟，整个宇宙将为你闪烁。”",
-        "original": "",
-        "chapter": "3 射手和农场主",
-        "date": "2026-11-08"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "她像一颗星星，总是那么遥远，照到我身上的光也总是冷的。",
-        "original": "",
-        "chapter": "2 台球",
-        "date": "2026-11-08"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "“是的，整个人类历史也是偶然，从石器时代到今天都没什么重大变故，真幸运。但既然是幸运，总有结束的一天；现在我告诉你，结束了，做好思想准备吧。”",
-        "original": "",
-        "chapter": "1 科学边界",
-        "date": "2026-11-08"
-      },
-      {
-        "book_id": "695233",
-        "kind": "highlight",
-        "text": "他们曾邀请我加入‘科学边界’，但那样的话，参加这样的研讨会就变成了一项义务，我因为精力有限就谢绝了。”",
-        "original": "",
-        "chapter": "1 科学边界",
-        "date": "2026-11-08"
       }
     ],
-    "total_highlights": 1235,
+    "total_highlights": 1236,
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-23T03:58:16+08:00"
+  "updated_at": "2026-11-23T16:14:15+08:00"
 }
