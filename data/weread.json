@@ -3,29 +3,29 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 663,
+      "total_seconds": 1569,
       "reading_days": 1,
-      "daily_average_seconds": 663,
+      "daily_average_seconds": 784,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 663
+          "seconds": 1617
         }
       ],
       "trend": [
         {
           "date": "2026-11-23",
           "label": "11-23",
-          "seconds": 663
+          "seconds": 1569
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 116900,
+      "total_seconds": 117806,
       "reading_days": 22,
-      "daily_average_seconds": 5082,
+      "daily_average_seconds": 4908,
       "books": [
         {
           "title": "三体",
@@ -75,7 +75,7 @@
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 2502
+          "seconds": 3408
         }
       ],
       "trend": [
@@ -187,13 +187,13 @@
         {
           "date": "2026-11-23",
           "label": "11-23",
-          "seconds": 663
+          "seconds": 1569
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 280168,
+      "total_seconds": 281074,
       "reading_days": 64,
       "daily_average_seconds": 856,
       "books": [
@@ -302,7 +302,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 116900
+          "seconds": 117806
         },
         {
           "date": "2026-12-01",
@@ -313,7 +313,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 280331,
+      "total_seconds": 281237,
       "reading_days": 65,
       "daily_average_seconds": null,
       "books": [
@@ -412,14 +412,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 280168
+          "seconds": 281074
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-23",
+    "through": "2026-11-24",
     "days": [
       {
         "date": "2026-01-01",
@@ -1727,11 +1727,11 @@
       },
       {
         "date": "2026-11-23",
-        "seconds": 663
+        "seconds": 1569
       },
       {
         "date": "2026-11-24",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-25",
@@ -4276,5 +4276,5 @@
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-23T16:14:15+08:00"
+  "updated_at": "2026-11-24T08:21:41+08:00"
 }
