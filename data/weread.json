@@ -5,7 +5,7 @@
       "period": "2026-11-23",
       "total_seconds": 3044,
       "reading_days": 2,
-      "daily_average_seconds": 1522,
+      "daily_average_seconds": 1014,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -30,7 +30,7 @@
       "period": "2026-11",
       "total_seconds": 119281,
       "reading_days": 23,
-      "daily_average_seconds": 4970,
+      "daily_average_seconds": 4771,
       "books": [
         {
           "title": "三体",
@@ -205,7 +205,7 @@
       "period": "2026",
       "total_seconds": 282549,
       "reading_days": 65,
-      "daily_average_seconds": 861,
+      "daily_average_seconds": 858,
       "books": [
         {
           "title": "三体",
@@ -429,7 +429,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-24",
+    "through": "2026-11-25",
     "days": [
       {
         "date": "2026-01-01",
@@ -1745,7 +1745,7 @@
       },
       {
         "date": "2026-11-25",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-26",
@@ -4310,5 +4310,5 @@
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-24T18:25:49+08:00"
+  "updated_at": "2026-11-25T06:45:28+08:00"
 }
