@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 1569,
-      "reading_days": 1,
-      "daily_average_seconds": 784,
+      "total_seconds": 3044,
+      "reading_days": 2,
+      "daily_average_seconds": 1522,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 1617
+          "seconds": 3092
         }
       ],
       "trend": [
@@ -18,14 +18,19 @@
           "date": "2026-11-23",
           "label": "11-23",
           "seconds": 1569
+        },
+        {
+          "date": "2026-11-24",
+          "label": "11-24",
+          "seconds": 1475
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 117806,
-      "reading_days": 22,
-      "daily_average_seconds": 4908,
+      "total_seconds": 119281,
+      "reading_days": 23,
+      "daily_average_seconds": 4970,
       "books": [
         {
           "title": "三体",
@@ -58,6 +63,11 @@
           "seconds": 5086
         },
         {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 4883
+        },
+        {
           "title": "没有女人的男人们",
           "author": "村上春树",
           "seconds": 4145
@@ -71,11 +81,6 @@
           "title": "三体全集（全三册）",
           "author": "刘慈欣",
           "seconds": 3700
-        },
-        {
-          "title": "世界尽头与冷酷仙境（2023修订版）",
-          "author": "[日]村上春树",
-          "seconds": 3408
         }
       ],
       "trend": [
@@ -188,14 +193,19 @@
           "date": "2026-11-23",
           "label": "11-23",
           "seconds": 1569
+        },
+        {
+          "date": "2026-11-24",
+          "label": "11-24",
+          "seconds": 1475
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 281074,
-      "reading_days": 64,
-      "daily_average_seconds": 856,
+      "total_seconds": 282549,
+      "reading_days": 65,
+      "daily_average_seconds": 861,
       "books": [
         {
           "title": "三体",
@@ -302,7 +312,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 117806
+          "seconds": 119281
         },
         {
           "date": "2026-12-01",
@@ -313,8 +323,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 281237,
-      "reading_days": 65,
+      "total_seconds": 282712,
+      "reading_days": 66,
       "daily_average_seconds": null,
       "books": [
         {
@@ -412,7 +422,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 281074
+          "seconds": 282549
         }
       ]
     }
@@ -1731,7 +1741,7 @@
       },
       {
         "date": "2026-11-24",
-        "seconds": 0
+        "seconds": 1475
       },
       {
         "date": "2026-11-25",
@@ -1890,10 +1900,10 @@
         "title": "世界尽头与冷酷仙境（2023修订版）",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_b9m7ngdc5bxl9141zcgx9x/t6_cpplatform_b9m7ngdc5bxl9141zcgx9x1686221012.jpg",
-        "highlights": 1,
+        "highlights": 4,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1795404215
+        "sort": 1795514246
       },
       {
         "id": "25184495",
@@ -2135,6 +2145,30 @@
       "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns"
     ],
     "entries": [
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“没有将来的。”她说，“你还不明白？这里是真真正正的世界尽头，我们只能一辈子待在这里。”",
+        "original": "",
+        "chapter": "12 世界尽头——世界尽头的地图",
+        "date": "2026-11-24"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "别人传授的东西即传即灭，而以自身努力学得的东西，则终生相随，并给你以帮助。你要睁大眼睛侧起耳朵开动脑筋来揣度镇子提示之物的含义。你要是有心，那么就趁有心之时让它发挥作用。我能教给你的只有这些。”",
+        "original": "",
+        "chapter": "8 世界尽头——大校",
+        "date": "2026-11-24"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“还有五步呢，”大校说，“拼一下还是值的吧？五步之间很可能找出对方的闪失。胜负这东西，只有到最后关头才能见分晓。”",
+        "original": "",
+        "chapter": "8 世界尽头——大校",
+        "date": "2026-11-24"
+      },
       {
         "book_id": "3300061198",
         "kind": "highlight",
@@ -4272,9 +4306,9 @@
         "date": "2026-11-09"
       }
     ],
-    "total_highlights": 1236,
+    "total_highlights": 1239,
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-24T08:21:41+08:00"
+  "updated_at": "2026-11-24T18:25:49+08:00"
 }
