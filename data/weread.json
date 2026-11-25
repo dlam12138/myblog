@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 3044,
-      "reading_days": 2,
-      "daily_average_seconds": 1014,
+      "total_seconds": 4255,
+      "reading_days": 3,
+      "daily_average_seconds": 1063,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 3092
+          "seconds": 4303
         }
       ],
       "trend": [
@@ -23,14 +23,19 @@
           "date": "2026-11-24",
           "label": "11-24",
           "seconds": 1475
+        },
+        {
+          "date": "2026-11-25",
+          "label": "11-25",
+          "seconds": 1211
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 119281,
-      "reading_days": 23,
-      "daily_average_seconds": 4771,
+      "total_seconds": 120492,
+      "reading_days": 24,
+      "daily_average_seconds": 4634,
       "books": [
         {
           "title": "三体",
@@ -48,6 +53,11 @@
           "seconds": 12728
         },
         {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 6094
+        },
+        {
           "title": "当我谈跑步时，我谈些什么",
           "author": "[日]村上春树",
           "seconds": 5779
@@ -61,11 +71,6 @@
           "title": "局外人",
           "author": "[法]加缪",
           "seconds": 5086
-        },
-        {
-          "title": "世界尽头与冷酷仙境（2023修订版）",
-          "author": "[日]村上春树",
-          "seconds": 4883
         },
         {
           "title": "没有女人的男人们",
@@ -198,14 +203,19 @@
           "date": "2026-11-24",
           "label": "11-24",
           "seconds": 1475
+        },
+        {
+          "date": "2026-11-25",
+          "label": "11-25",
+          "seconds": 1211
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 282549,
-      "reading_days": 65,
-      "daily_average_seconds": 858,
+      "total_seconds": 283760,
+      "reading_days": 66,
+      "daily_average_seconds": 859,
       "books": [
         {
           "title": "三体",
@@ -312,7 +322,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 119281
+          "seconds": 120492
         },
         {
           "date": "2026-12-01",
@@ -323,8 +333,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 282712,
-      "reading_days": 66,
+      "total_seconds": 283923,
+      "reading_days": 67,
       "daily_average_seconds": null,
       "books": [
         {
@@ -422,14 +432,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 282549
+          "seconds": 283760
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-25",
+    "through": "2026-11-26",
     "days": [
       {
         "date": "2026-01-01",
@@ -1745,11 +1755,11 @@
       },
       {
         "date": "2026-11-25",
-        "seconds": 0
+        "seconds": 1211
       },
       {
         "date": "2026-11-26",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-27",
@@ -4310,5 +4320,5 @@
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-25T06:45:28+08:00"
+  "updated_at": "2026-11-26T05:58:36+08:00"
 }
