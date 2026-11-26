@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 4255,
-      "reading_days": 3,
-      "daily_average_seconds": 1063,
+      "total_seconds": 12025,
+      "reading_days": 4,
+      "daily_average_seconds": 3006,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
-          "seconds": 4303
+          "seconds": 12073
         }
       ],
       "trend": [
@@ -28,14 +28,19 @@
           "date": "2026-11-25",
           "label": "11-25",
           "seconds": 1211
+        },
+        {
+          "date": "2026-11-26",
+          "label": "11-26",
+          "seconds": 7770
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 120492,
-      "reading_days": 24,
-      "daily_average_seconds": 4634,
+      "total_seconds": 128262,
+      "reading_days": 25,
+      "daily_average_seconds": 4933,
       "books": [
         {
           "title": "三体",
@@ -48,14 +53,14 @@
           "seconds": 31985
         },
         {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 13864
+        },
+        {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
           "author": "弗雷德里克·巴克曼",
           "seconds": 12728
-        },
-        {
-          "title": "世界尽头与冷酷仙境（2023修订版）",
-          "author": "[日]村上春树",
-          "seconds": 6094
         },
         {
           "title": "当我谈跑步时，我谈些什么",
@@ -208,14 +213,19 @@
           "date": "2026-11-25",
           "label": "11-25",
           "seconds": 1211
+        },
+        {
+          "date": "2026-11-26",
+          "label": "11-26",
+          "seconds": 7770
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 283760,
-      "reading_days": 66,
-      "daily_average_seconds": 859,
+      "total_seconds": 291530,
+      "reading_days": 67,
+      "daily_average_seconds": 883,
       "books": [
         {
           "title": "三体",
@@ -236,6 +246,11 @@
           "title": "舞！舞！舞！",
           "author": "村上春树",
           "seconds": 14297
+        },
+        {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 13864
         },
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
@@ -261,11 +276,6 @@
           "title": "没有女人的男人们",
           "author": "村上春树",
           "seconds": 10448
-        },
-        {
-          "title": "象首迷宫",
-          "author": "白井智之",
-          "seconds": 10274
         }
       ],
       "trend": [
@@ -322,7 +332,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 120492
+          "seconds": 128262
         },
         {
           "date": "2026-12-01",
@@ -333,8 +343,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 283923,
-      "reading_days": 67,
+      "total_seconds": 291693,
+      "reading_days": 68,
       "daily_average_seconds": null,
       "books": [
         {
@@ -356,6 +366,11 @@
           "title": "舞！舞！舞！",
           "author": "村上春树",
           "seconds": 14297
+        },
+        {
+          "title": "世界尽头与冷酷仙境（2023修订版）",
+          "author": "[日]村上春树",
+          "seconds": 13864
         },
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
@@ -381,11 +396,6 @@
           "title": "没有女人的男人们",
           "author": "村上春树",
           "seconds": 10448
-        },
-        {
-          "title": "象首迷宫",
-          "author": "白井智之",
-          "seconds": 10274
         }
       ],
       "trend": [
@@ -432,7 +442,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 283760
+          "seconds": 291530
         }
       ]
     }
@@ -1759,7 +1769,7 @@
       },
       {
         "date": "2026-11-26",
-        "seconds": 0
+        "seconds": 7770
       },
       {
         "date": "2026-11-27",
@@ -1910,10 +1920,10 @@
         "title": "世界尽头与冷酷仙境（2023修订版）",
         "author": "[日]村上春树",
         "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_b9m7ngdc5bxl9141zcgx9x/t6_cpplatform_b9m7ngdc5bxl9141zcgx9x1686221012.jpg",
-        "highlights": 4,
+        "highlights": 23,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1795514246
+        "sort": 1795678445
       },
       {
         "id": "25184495",
@@ -2155,6 +2165,158 @@
       "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns"
     ],
     "entries": [
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“将感觉诉诸语言是非常困难的事。”我说，“每个人都有各种各样的感觉，但很少有人能准确地表达出来。”",
+        "original": "",
+        "chapter": "33 冷酷仙境——雨日洗涤、出租车、鲍勃·迪伦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "我不得而知。或许是绝望。屠格涅夫可能称之为幻灭，陀思妥耶夫斯基大概称为地狱，毛姆恐怕称之为现实。但无论何人如何称呼，那都是我自身。",
+        "original": "",
+        "chapter": "33 冷酷仙境——雨日洗涤、出租车、鲍勃·迪伦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "可我又好像觉得，即使能够重新开始自己的人生，恐怕也还是要走老路。因为那——继续失去的人生——便是我自身。",
+        "original": "",
+        "chapter": "33 冷酷仙境——雨日洗涤、出租车、鲍勃·迪伦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“但一旦丢掉心，安详即刻来临。那是一种你从来不曾体味过的深切的安详感——这点你可不要忘记。”",
+        "original": "",
+        "chapter": "30 世界尽头——坑",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "人并非通过扩延时间达到不死，而是通过分解时间获得永生",
+        "original": "",
+        "chapter": "27 冷酷仙境——百科事典棒、不死、回形针",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "墙外必定别有天地，惟其如此才用墙把镇子围起来不让人们出去。外边要是一无所有，也就无需特意修筑围墙。而且肯定有出口。",
+        "original": "",
+        "chapter": "24 世界尽头——影子广场",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "我已下定决心，无论如何要活下去，并使记忆失而复得。任何人都再也别想随心所欲地操纵我。我恨不得对全世界高喊：任何人都再也别想随心所欲地操纵我！",
+        "original": "",
+        "chapter": "23 冷酷仙境——洞穴、蚂蟥、塔",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“相信我，”她说，“一切都会过去的。或许真的是祸不单行，但终归要过去的，不会长此以往。”",
+        "original": "",
+        "chapter": "23 冷酷仙境——洞穴、蚂蟥、塔",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "也许，我想。任何人都不会紧紧搂抱我，我也不会紧紧搂抱别人。我就这样一年老似一年，像贴在海底岩石的海参一样孤单单地一年年衰老下去。",
+        "original": "",
+        "chapter": "21 冷酷仙境——手镯、本·约翰逊、恶魔",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "当然我不能责怪他们，他们仅仅不知道罢了。我如果也一无所知，也可以免遭这份苦难。",
+        "original": "",
+        "chapter": "21 冷酷仙境——手镯、本·约翰逊、恶魔",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "维持生存的活动莫不如此：构筑起来劳心费时，而毁坏则在顷刻之间。",
+        "original": "",
+        "chapter": "19 冷酷仙境——汉堡包、天际线、截止期限",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "有的东西不过很久是不可能理解的，有的东西等到理解了又为时已晚。大多时候，我们不得不在尚未清楚认识自己的心的情况下选择行动，因而感到迷惘和困惑。",
+        "original": "",
+        "chapter": "18 世界尽头——读梦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "为了进步，人可以持续付出相应的努力，问题是无处可供我进步。",
+        "original": "",
+        "chapter": "18 世界尽头——读梦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "我可以读它，却不能理解其含义，如同日复一日地阅读不知所云的文章，又如每天观看流逝的河水",
+        "original": "",
+        "chapter": "18 世界尽头——读梦",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“感情有很多侧面都不明确。对自己的怜悯，对他人的愠怒；对他人的怜悯，对自己的愠怒——凡此种种，都是疲劳。”",
+        "original": "",
+        "chapter": "17 冷酷仙境——世界尽头、查理·帕克、定时炸弹",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“你看上去很疲劳，而疲劳却又像是一种精力。",
+        "original": "",
+        "chapter": "17 冷酷仙境——世界尽头、查理·帕克、定时炸弹",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "我在这世界尽头孑然一身，纵然手伸得再长，也什么都触摸不到。",
+        "original": "",
+        "chapter": "16 世界尽头——冬季的到来",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "“不，不对。关怀和心还不是一回事。关怀属于独立的功能，说得再准确一点，属于表层功能。那仅仅是习惯，与心不同，心则是更深更强的东西，且更加矛盾。”",
+        "original": "",
+        "chapter": "16 世界尽头——冬季的到来",
+        "date": "2026-11-26"
+      },
+      {
+        "book_id": "3300061198",
+        "kind": "highlight",
+        "text": "那墙壁所暗示的，我想肯定是自己被框定的人生。",
+        "original": "",
+        "chapter": "15 冷酷仙境——威士忌、拷问、屠格涅夫",
+        "date": "2026-11-26"
+      },
       {
         "book_id": "3300061198",
         "kind": "highlight",
@@ -4316,9 +4478,9 @@
         "date": "2026-11-09"
       }
     ],
-    "total_highlights": 1239,
+    "total_highlights": 1258,
     "total_thoughts": 11,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-26T05:58:36+08:00"
+  "updated_at": "2026-11-26T16:53:42+08:00"
 }
