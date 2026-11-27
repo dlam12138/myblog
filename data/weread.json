@@ -3,14 +3,19 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 15240,
+      "total_seconds": 15696,
       "reading_days": 5,
-      "daily_average_seconds": 3048,
+      "daily_average_seconds": 2616,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
           "seconds": 14632
+        },
+        {
+          "title": "摆脱贫困",
+          "author": "习近平",
+          "seconds": 744
         }
       ],
       "trend": [
@@ -37,15 +42,15 @@
         {
           "date": "2026-11-27",
           "label": "11-27",
-          "seconds": 617
+          "seconds": 1073
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 131477,
+      "total_seconds": 131933,
       "reading_days": 26,
-      "daily_average_seconds": 4869,
+      "daily_average_seconds": 4711,
       "books": [
         {
           "title": "三体",
@@ -227,15 +232,15 @@
         {
           "date": "2026-11-27",
           "label": "11-27",
-          "seconds": 617
+          "seconds": 1073
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 294745,
+      "total_seconds": 295201,
       "reading_days": 68,
-      "daily_average_seconds": 890,
+      "daily_average_seconds": 889,
       "books": [
         {
           "title": "三体",
@@ -342,7 +347,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 131477
+          "seconds": 131933
         },
         {
           "date": "2026-12-01",
@@ -353,7 +358,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 294908,
+      "total_seconds": 295364,
       "reading_days": 69,
       "daily_average_seconds": null,
       "books": [
@@ -452,14 +457,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 294745
+          "seconds": 295201
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-11-27",
+    "through": "2026-11-28",
     "days": [
       {
         "date": "2026-01-01",
@@ -1783,11 +1788,11 @@
       },
       {
         "date": "2026-11-27",
-        "seconds": 617
+        "seconds": 1073
       },
       {
         "date": "2026-11-28",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-11-29",
@@ -1930,10 +1935,10 @@
         "title": "摆脱贫困",
         "author": "习近平",
         "cover": "",
-        "highlights": 1,
+        "highlights": 2,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1795752073
+        "sort": 1795770945
       },
       {
         "id": "3300061198",
@@ -2185,6 +2190,14 @@
       "814146"
     ],
     "entries": [
+      {
+        "book_id": "24989207",
+        "kind": "highlight",
+        "text": "扶贫先要扶志，要从思想上淡化“贫困意识”。",
+        "original": "",
+        "chapter": "弱鸟如何先飞——闽东九县调查随感",
+        "date": "2026-11-27"
+      },
       {
         "book_id": "24989207",
         "kind": "highlight",
@@ -3978,9 +3991,9 @@
         "date": "2026-11-12"
       }
     ],
-    "total_highlights": 1266,
+    "total_highlights": 1267,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-27T17:05:28+08:00"
+  "updated_at": "2026-11-28T05:38:15+08:00"
 }
