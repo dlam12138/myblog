@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 14623,
-      "reading_days": 4,
-      "daily_average_seconds": 2924,
+      "total_seconds": 15240,
+      "reading_days": 5,
+      "daily_average_seconds": 3048,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -33,14 +33,19 @@
           "date": "2026-11-26",
           "label": "11-26",
           "seconds": 10368
+        },
+        {
+          "date": "2026-11-27",
+          "label": "11-27",
+          "seconds": 617
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 130860,
-      "reading_days": 25,
-      "daily_average_seconds": 4846,
+      "total_seconds": 131477,
+      "reading_days": 26,
+      "daily_average_seconds": 4869,
       "books": [
         {
           "title": "三体",
@@ -50,7 +55,7 @@
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 31985
+          "seconds": 32267
         },
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -85,7 +90,7 @@
         {
           "title": "萤",
           "author": "[日]村上春树",
-          "seconds": 3907
+          "seconds": 3934
         },
         {
           "title": "三体全集（全三册）",
@@ -218,14 +223,19 @@
           "date": "2026-11-26",
           "label": "11-26",
           "seconds": 10368
+        },
+        {
+          "date": "2026-11-27",
+          "label": "11-27",
+          "seconds": 617
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 294128,
-      "reading_days": 67,
-      "daily_average_seconds": 888,
+      "total_seconds": 294745,
+      "reading_days": 68,
+      "daily_average_seconds": 890,
       "books": [
         {
           "title": "三体",
@@ -235,7 +245,7 @@
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 31985
+          "seconds": 32267
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -250,7 +260,7 @@
         {
           "title": "舞！舞！舞！",
           "author": "村上春树",
-          "seconds": 14297
+          "seconds": 14318
         },
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
@@ -275,7 +285,7 @@
         {
           "title": "没有女人的男人们",
           "author": "村上春树",
-          "seconds": 10448
+          "seconds": 10486
         }
       ],
       "trend": [
@@ -332,7 +342,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 130860
+          "seconds": 131477
         },
         {
           "date": "2026-12-01",
@@ -343,8 +353,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 294291,
-      "reading_days": 68,
+      "total_seconds": 294908,
+      "reading_days": 69,
       "daily_average_seconds": null,
       "books": [
         {
@@ -355,7 +365,7 @@
         {
           "title": "1Q84",
           "author": "[日]村上春树",
-          "seconds": 31985
+          "seconds": 32267
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -370,7 +380,7 @@
         {
           "title": "舞！舞！舞！",
           "author": "村上春树",
-          "seconds": 14297
+          "seconds": 14318
         },
         {
           "title": "一个叫欧维的男人决定去死（同名电影原著）",
@@ -395,7 +405,7 @@
         {
           "title": "没有女人的男人们",
           "author": "村上春树",
-          "seconds": 10448
+          "seconds": 10486
         }
       ],
       "trend": [
@@ -442,7 +452,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 294128
+          "seconds": 294745
         }
       ]
     }
@@ -1773,7 +1783,7 @@
       },
       {
         "date": "2026-11-27",
-        "seconds": 0
+        "seconds": 617
       },
       {
         "date": "2026-11-28",
@@ -1915,6 +1925,16 @@
   },
   "notebooks": {
     "books": [
+      {
+        "id": "24989207",
+        "title": "摆脱贫困",
+        "author": "习近平",
+        "cover": "",
+        "highlights": 1,
+        "thoughts": 0,
+        "bookmarks": 0,
+        "sort": 1795752073
+      },
       {
         "id": "3300061198",
         "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -2157,14 +2177,22 @@
       }
     ],
     "showcase_book_ids": [
+      "24989207",
       "3300061198",
       "25184495",
       "912325",
       "3300057858",
-      "814146",
-      "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns"
+      "814146"
     ],
     "entries": [
+      {
+        "book_id": "24989207",
+        "kind": "highlight",
+        "text": "我们要把事事求诸人转为事事先求诸己。",
+        "original": "",
+        "chapter": "弱鸟如何先飞——闽东九县调查随感",
+        "date": "2026-11-27"
+      },
       {
         "book_id": "3300061198",
         "kind": "highlight",
@@ -3948,595 +3976,11 @@
         "original": "",
         "chapter": "2 （三周之前）一个叫欧维的男人在小区巡逻",
         "date": "2026-11-12"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "爱是没错的，一个人不可能毁灭一个世界，如果这个世界毁灭了，那是所有人，包括活着的和逝去的，共同努力的结果。",
-        "original": "",
-        "chapter": "第六部",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "她两次处于仅次于上帝的位置上，却两次以爱的名义把世界推向深渊，而这一次已没人能为她挽回。",
-        "original": "",
-        "chapter": "【掩体纪元67年，冥王星】",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在每一个历史断面上，你都能找到一大堆丢失的机遇。",
-        "original": "",
-        "chapter": "【掩体纪元67年，冥王星】",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "失去人性，失去很多；失去兽性，失去一切。",
-        "original": "",
-        "chapter": "第四部",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "死亡是唯一一座永远亮着的灯塔，不管你向哪里航行，最终都得转向它指引的方向。一切都会逝去，只有死神永生。”",
-        "original": "",
-        "chapter": "【广播纪元7年，云天明的童话】",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "三个世纪前他送给了程心一颗星星，三个世纪后他又带给人类一个希望。",
-        "original": "",
-        "chapter": "【广播纪元7年，云天明的童话】",
-        "date": "2026-11-11"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "我来到这里，总得给这个世界带来些什么",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "令人不解的是，这些“反智慧”组织却无一例外地要求自己保持高智慧，严禁组织成员示范性地使用降低智力的药物或其他技术手段，声称自己有责任做最后一批“智慧人”，以完成低智慧社会的建立并领导其运行。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "还有一个让人百思不得其解的谜：为什么智子不告诉人类如何发布安全声明？",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "两个世纪以来，人们的潜意识中形成这样一个共识：不管情况糟到何等地步，总会有人来照管他们的。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "安逸的美梦彻底破灭，黑暗森林理论得到了最后的证实，三体世界被摧毁了。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在广播纪元开始后，大众越来越倾向于认为黑暗森林理论真的是一个宇宙迫害妄想。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "不过，人类很快找到了一个更大的自我安慰：对黑暗森林理论本身的质疑。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "五年中，不断有大批的前治安军成员被处决，而对此欢呼雀跃的人群中，有相当一部分是当初在治安军报名中的落选者。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "一时间，两艘飞船和抵抗战士成为人类伟大精神的象征，而无数的崇拜者在不知不觉之间感觉自己也一直拥有这种精神。",
-        "original": "",
-        "chapter": "第三部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "把海弄干的鱼在海干前上了陆地，从一片黑暗森林奔向另一片黑暗森林。",
-        "original": "",
-        "chapter": "【威慑纪元最后十分钟，62年11月28日16:17:34至16:27:58，奥尔特星云外，“万有引力”号和“蓝色空间”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在飞船外面，时空的薄膜在引力波中泛起一片涟漪，像风吹皱了暗夜中的湖面，对两个世界的死亡判决以光速传向整个宇宙。",
-        "original": "",
-        "chapter": "【威慑纪元最后十分钟，62年11月28日16:17:34至16:27:58，奥尔特星云外，“万有引力”号和“蓝色空间”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "程心相信，即使到了三个月后完全断粮之际，大部分人也不会吃人。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "这个正在杀死四十二亿人的女人却在关心她这一个人。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "生存本来就是一种幸运，过去的地球上是如此，现在这个冷酷的宇宙中也到处如此。但不知从什么时候起，人类有了一种幻觉，认为生存成了唾手可得的东西，这就是你们失败的根本原因。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "智子环视大厅中所有的人，“粮食？这不都是粮食？每个人看看你们的周围，都是粮食，活生生的粮食。”",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "这些在深山和城市的下水道中衣衫褴褛饥肠辘辘的战士，是在为人类最后的尊严而战，他们的存在，是人类这段不堪回首的历史中唯一的亮色。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "这些最后的幸运儿并不在意人们的唾沫和鄙夷的目光，因为他们知道，那些吐唾沫的人中相当一部分是提交过申请的。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "对这些，程心都坦然接受了——这些甚至对她是一种安慰，作为失败的执剑人，她觉得自己应该付出比这更大的代价。",
-        "original": "",
-        "chapter": "【威慑后六十天，失落的世界】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“因为宇宙不是童话。”",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "程心真想抱住AA大哭一场，但她克制住了自己，想让这个快乐的女孩子晚一些知道已经发生的事，也想让刚刚结束的美好时代的余音再延长一些。",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“不——”程心惊叫一声，把手中的开关扔了出去，像看一个魔鬼般看着它滑向远处。",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "但对方没有移动一枚棋子，而是抓起棋盘向她劈头盖脸砸过来。",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "她在潜意识中不相信现在的事情会发生。",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "人类不感谢罗辑。",
-        "original": "",
-        "chapter": "【威慑纪元62年，奥尔特星云外，“万有引力”号】",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "随着时间的流逝，罗辑的形象由救世主一天一天地变成了一个不可理喻的怪物和毁灭世界的暴君。",
-        "original": "",
-        "chapter": "第二部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "真那样的话，你仍然很幸运，大多数人，到死都没向尘世之外瞥一眼。",
-        "original": "",
-        "chapter": "第一部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "用半条命生活其实也没什么，据她观察，周围的人相当一部分都是生活在半条命之中，只要善于忘却和适应，半条命也可以活得很平静，甚至很幸福。",
-        "original": "",
-        "chapter": "第一部",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "太阳快落下去了，你们的孩子居然不害怕？\n“当然不害怕，她知道明天太阳还会升起来的。”",
-        "original": "",
-        "chapter": "危机纪年第208年，三体舰队距太阳系2.07光年",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“我有一个梦，也许有一天，灿烂的阳光能照进黑暗森林。”",
-        "original": "",
-        "chapter": "危机纪年第208年，三体舰队距太阳系2.07光年",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "我的心已是一堆燃烧过后的灰烬，没有愤怒的能力了",
-        "original": "",
-        "chapter": "下部 黑暗森林",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“毁灭你，与你有何相干？”",
-        "original": "",
-        "chapter": "下部 黑暗森林",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "我不需要思想钢印，我是自己信念的主人。",
-        "original": "",
-        "chapter": "下部 黑暗森林",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "人性的解放必然带来科学和技术的进步。",
-        "original": "",
-        "chapter": "下部 黑暗森林",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "山杉惠子轻轻摇摇头，“思想钢印是极其复杂的设备，任何监督都会有疏漏的，特别是对几亿行代码中的一个小小的正负号而言，这一点，甚至连智子都没有察觉到。”",
-        "original": "",
-        "chapter": "下部 黑暗森林",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "寒冷使他的思想锐利起来。",
-        "original": "",
-        "chapter": "中部 咒语",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "冬天是思考的季节。",
-        "original": "",
-        "chapter": "中部 咒语",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "他注定是一个向高处飞、向远方去的人。",
-        "original": "",
-        "chapter": "中部 咒语",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "虽然社会地位已经很低下，却仍然为保住这种地位而忧心忡忡，一辈子在毫无创造性的繁杂琐事中心力交瘁，成天小心谨慎，做每件事都怕出错，对每个人都怕惹得不高兴",
-        "original": "",
-        "chapter": "中部 咒语",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“斩尽杀绝，这是对一个文明最高的重视。”",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“爸爸说过，对大自然的美很敏感的人，本质上都是善良的，他们不善良，所以感受不到美。”",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "大部分人的爱情对象也只是存在于自己的想象之中",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“晚霞消失后可以看星星，朝霞消失后，就只剩下……”\n“只剩下光天化日下的现实了。”",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "也是在老张等待的这30分钟里，地球上还有约10000个婴儿出生，如果他们的哭声汇在一起，那肯定是一曲宏伟的合唱。在他们后面，黄金时代刚刚结束；在他们前面，人类的艰难岁月正在徐徐展开。",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "六十岁和十六岁一样，是人生最美好的年龄，在这个岁数上，四五十岁时的负担已经卸下，七八十岁时的迟缓和病痛还没有来临，是享受生活的时候。",
-        "original": "",
-        "chapter": "上部 面壁者",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "网被破坏一万次它就重建一万次，对这过程它没有厌烦和绝望，也没有乐趣，一亿年来一直如此。",
-        "original": "",
-        "chapter": "序章",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "“活着本身就很妙，如果连这道理都不懂，怎么去探索更深的东西呢？”",
-        "original": "",
-        "chapter": "序章",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "碑是那么小，与其说是为了纪念，更像是为了忘却。",
-        "original": "",
-        "chapter": "35.尾声·遗址",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "他不能失去那个遥远的天堂，即使是在梦中。",
-        "original": "",
-        "chapter": "32.监听员",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在以后的两个三体时中，监听员知道了地球世界的存在，知道了那个只有一个太阳、永远处于恒纪元中的世界，知道了在永远风调雨顺的天堂中诞生的人类文明。",
-        "original": "",
-        "chapter": "32.监听员",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "如果他们能够跨越星际来到我们的世界，说明他们的科学已经发展到相当的高度，一个科学如此昌明的社会，必然拥有更高的文明和道德水准。",
-        "original": "",
-        "chapter": "31.古筝行动",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "我点燃了火，却控制不了它。",
-        "original": "",
-        "chapter": "30.两个质子",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "麦克·伊文斯的一句话已成为降临派的座右铭：我们不知道外星文明是什么样子，但知道人类。",
-        "original": "",
-        "chapter": "29.地球三体运动",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "这就是文明的游戏规则，首先要保证人类的生存和他们舒适的生活，其余都是第二位的。",
-        "original": "",
-        "chapter": "27.伊文斯",
-        "date": "2026-11-10"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在她的心灵中，对社会刚刚出现的一点希望像烈日下的露水般蒸发了，对自己已经做出的超级背叛的那一丝怀疑也消失得无影无踪，将宇宙间更高等的文明引入人类世界，终于成为叶文洁坚定不移的理想。",
-        "original": "",
-        "chapter": "26.无人忏悔",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "一个大人和一个小孩儿站在死于武斗的红卫兵墓前，那孩子问大人：他们是烈士吗？大人说不是；孩子又问：他们是敌人吗？大人说也不是；孩子再问：那他们是什么？大人说：是历史。”",
-        "original": "",
-        "chapter": "26.无人忏悔",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在这个大兴安岭深处的小山村里，叶文洁心中的什么东西渐渐融化了，在她心灵的冰原上，融出了小小的一汪清澈的湖泊。",
-        "original": "",
-        "chapter": "26.无人忏悔",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "医生告诉叶文洁，她出血达两千多毫升，齐家屯的几十位农民来给她献血，他们中很多人的孩子她都辅导过，但更多的是素昧平生，只是听孩子和他们的父母说起过她，要不是他们的话，她死定了。",
-        "original": "",
-        "chapter": "26.无人忏悔",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "她曾是一个理想主义者，需要将自己的才华贡献给一个伟大的目标",
-        "original": "",
-        "chapter": "23.红岸之六",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "在疯狂面前，理智是软弱无力的。",
-        "original": "",
-        "chapter": "23.红岸之六",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "但叶文洁是一位科学女性，她拒绝忘却，而且是用理性的目光直视那些伤害了她的疯狂和偏执。",
-        "original": "",
-        "chapter": "23.红岸之六",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "我们的世界，只不过是这场宇宙大捕猎的残余，文明能够经过一百九十二次轮回再生，只不过是一种幸运而已。",
-        "original": "",
-        "chapter": "19.三体、爱因斯坦、单摆、大撕裂",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "有时觉得生命真珍贵，一切都重如泰山；有时又觉得人是那么渺小，什么都不值一提。反正日子就在这种奇怪的感觉中一天天过去，不知不觉人就老了……”",
-        "original": "",
-        "chapter": "14.红岸之四",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "大家都喜欢念念叨叨地回忆往事，但都希望别人听自己的，而对别人说的都厌烦。",
-        "original": "",
-        "chapter": "11.三体、墨子、烈焰",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "小汪啊，其实，你到了我这个年纪，就会发现当年以为天要塌下来的那些大事，其实没有什么的。”",
-        "original": "",
-        "chapter": "11.三体、墨子、烈焰",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "他发现工作是一种有效的麻醉剂，投身于其中，就暂时躲开了那噩梦般的困扰。",
-        "original": "",
-        "chapter": "11.三体、墨子、烈焰",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "余生中他没对任何人提起过叶文洁的事，是否感到过自责和忏悔也不得而知。",
-        "original": "",
-        "chapter": "2.寂静的春天",
-        "date": "2026-11-09"
-      },
-      {
-        "book_id": "CB_9hC6Qs6Pa3Wb77Z75U7WK0ns",
-        "kind": "highlight",
-        "text": "得知消息后，恐惧压倒了一切，他决定牺牲叶文洁，保护自己。",
-        "original": "",
-        "chapter": "2.寂静的春天",
-        "date": "2026-11-09"
       }
     ],
-    "total_highlights": 1265,
+    "total_highlights": 1266,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-27T05:55:37+08:00"
+  "updated_at": "2026-11-27T17:05:28+08:00"
 }
