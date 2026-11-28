@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 15696,
-      "reading_days": 5,
-      "daily_average_seconds": 2616,
+      "total_seconds": 16019,
+      "reading_days": 6,
+      "daily_average_seconds": 2669,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -15,7 +15,7 @@
         {
           "title": "摆脱贫困",
           "author": "习近平",
-          "seconds": 744
+          "seconds": 1067
         }
       ],
       "trend": [
@@ -42,15 +42,20 @@
         {
           "date": "2026-11-27",
           "label": "11-27",
-          "seconds": 1073
+          "seconds": 1105
+        },
+        {
+          "date": "2026-11-28",
+          "label": "11-28",
+          "seconds": 291
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 131933,
-      "reading_days": 26,
-      "daily_average_seconds": 4711,
+      "total_seconds": 132256,
+      "reading_days": 27,
+      "daily_average_seconds": 4723,
       "books": [
         {
           "title": "三体",
@@ -232,15 +237,20 @@
         {
           "date": "2026-11-27",
           "label": "11-27",
-          "seconds": 1073
+          "seconds": 1105
+        },
+        {
+          "date": "2026-11-28",
+          "label": "11-28",
+          "seconds": 291
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 295201,
-      "reading_days": 68,
-      "daily_average_seconds": 889,
+      "total_seconds": 295524,
+      "reading_days": 69,
+      "daily_average_seconds": 890,
       "books": [
         {
           "title": "三体",
@@ -347,7 +357,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 131933
+          "seconds": 132256
         },
         {
           "date": "2026-12-01",
@@ -358,8 +368,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 295364,
-      "reading_days": 69,
+      "total_seconds": 295687,
+      "reading_days": 70,
       "daily_average_seconds": null,
       "books": [
         {
@@ -457,7 +467,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 295201
+          "seconds": 295524
         }
       ]
     }
@@ -1788,11 +1798,11 @@
       },
       {
         "date": "2026-11-27",
-        "seconds": 1073
+        "seconds": 1105
       },
       {
         "date": "2026-11-28",
-        "seconds": 0
+        "seconds": 291
       },
       {
         "date": "2026-11-29",
@@ -3995,5 +4005,5 @@
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-28T05:38:15+08:00"
+  "updated_at": "2026-11-28T16:27:13+08:00"
 }
