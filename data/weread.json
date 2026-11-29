@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-11-23",
-      "total_seconds": 16312,
-      "reading_days": 6,
-      "daily_average_seconds": 2330,
+      "total_seconds": 16748,
+      "reading_days": 7,
+      "daily_average_seconds": 2392,
       "books": [
         {
           "title": "世界尽头与冷酷仙境（2023修订版）",
@@ -15,7 +15,7 @@
         {
           "title": "摆脱贫困",
           "author": "习近平",
-          "seconds": 1360
+          "seconds": 1796
         }
       ],
       "trend": [
@@ -48,14 +48,19 @@
           "date": "2026-11-28",
           "label": "11-28",
           "seconds": 584
+        },
+        {
+          "date": "2026-11-29",
+          "label": "11-29",
+          "seconds": 436
         }
       ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 132549,
-      "reading_days": 27,
-      "daily_average_seconds": 4570,
+      "total_seconds": 132985,
+      "reading_days": 28,
+      "daily_average_seconds": 4585,
       "books": [
         {
           "title": "三体",
@@ -243,14 +248,19 @@
           "date": "2026-11-28",
           "label": "11-28",
           "seconds": 584
+        },
+        {
+          "date": "2026-11-29",
+          "label": "11-29",
+          "seconds": 436
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 295817,
-      "reading_days": 69,
-      "daily_average_seconds": 888,
+      "total_seconds": 296253,
+      "reading_days": 70,
+      "daily_average_seconds": 889,
       "books": [
         {
           "title": "三体",
@@ -357,7 +367,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 132549
+          "seconds": 132985
         },
         {
           "date": "2026-12-01",
@@ -368,8 +378,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 295980,
-      "reading_days": 70,
+      "total_seconds": 296416,
+      "reading_days": 71,
       "daily_average_seconds": null,
       "books": [
         {
@@ -467,7 +477,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 295817
+          "seconds": 296253
         }
       ]
     }
@@ -1806,7 +1816,7 @@
       },
       {
         "date": "2026-11-29",
-        "seconds": 0
+        "seconds": 436
       },
       {
         "date": "2026-11-30",
@@ -1945,10 +1955,10 @@
         "title": "摆脱贫困",
         "author": "习近平",
         "cover": "",
-        "highlights": 2,
+        "highlights": 3,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1795770945
+        "sort": 1795924931
       },
       {
         "id": "3300061198",
@@ -2200,6 +2210,14 @@
       "814146"
     ],
     "entries": [
+      {
+        "book_id": "24989207",
+        "kind": "highlight",
+        "text": "从发展的观点看，人的知识也有一个不断充实的过程。任何一个人，即使智商很高的人，都不可能一次性就求到事物的“是”。",
+        "original": "",
+        "chapter": "从政杂谈",
+        "date": "2026-11-29"
+      },
       {
         "book_id": "24989207",
         "kind": "highlight",
@@ -4001,9 +4019,9 @@
         "date": "2026-11-12"
       }
     ],
-    "total_highlights": 1267,
+    "total_highlights": 1268,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-29T04:34:43+08:00"
+  "updated_at": "2026-11-29T15:57:40+08:00"
 }
