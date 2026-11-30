@@ -3,17 +3,23 @@
   "periods": {
     "weekly": {
       "period": "2026-11-30",
-      "total_seconds": 0,
+      "total_seconds": 59,
       "reading_days": 0,
-      "daily_average_seconds": 0,
+      "daily_average_seconds": 59,
       "books": [],
-      "trend": []
+      "trend": [
+        {
+          "date": "2026-11-30",
+          "label": "11-30",
+          "seconds": 59
+        }
+      ]
     },
     "monthly": {
       "period": "2026-11",
-      "total_seconds": 133771,
+      "total_seconds": 133830,
       "reading_days": 28,
-      "daily_average_seconds": 4459,
+      "daily_average_seconds": 4461,
       "books": [
         {
           "title": "三体",
@@ -206,12 +212,17 @@
           "date": "2026-11-29",
           "label": "11-29",
           "seconds": 1222
+        },
+        {
+          "date": "2026-11-30",
+          "label": "11-30",
+          "seconds": 59
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 297039,
+      "total_seconds": 297098,
       "reading_days": 70,
       "daily_average_seconds": 889,
       "books": [
@@ -320,7 +331,7 @@
         {
           "date": "2026-11-01",
           "label": "11月",
-          "seconds": 133771
+          "seconds": 133830
         },
         {
           "date": "2026-12-01",
@@ -331,7 +342,7 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 297202,
+      "total_seconds": 297261,
       "reading_days": 71,
       "daily_average_seconds": null,
       "books": [
@@ -430,7 +441,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 297039
+          "seconds": 297098
         }
       ]
     }
@@ -1773,7 +1784,7 @@
       },
       {
         "date": "2026-11-30",
-        "seconds": 0
+        "seconds": 59
       },
       {
         "date": "2026-12-01",
@@ -3976,5 +3987,5 @@
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-11-30T04:54:19+08:00"
+  "updated_at": "2026-11-30T17:00:14+08:00"
 }
