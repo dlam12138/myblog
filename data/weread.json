@@ -3,19 +3,19 @@
   "periods": {
     "weekly": {
       "period": "2026-11-30",
-      "total_seconds": 1177,
-      "reading_days": 2,
-      "daily_average_seconds": 392,
+      "total_seconds": 2725,
+      "reading_days": 4,
+      "daily_average_seconds": 681,
       "books": [
+        {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 2091
+        },
         {
           "title": "摆脱贫困",
           "author": "习近平",
           "seconds": 582
-        },
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 546
         }
       ],
       "trend": [
@@ -28,19 +28,29 @@
           "date": "2026-12-01",
           "label": "12-01",
           "seconds": 595
+        },
+        {
+          "date": "2026-12-02",
+          "label": "12-02",
+          "seconds": 586
+        },
+        {
+          "date": "2026-12-03",
+          "label": "12-03",
+          "seconds": 962
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 595,
-      "reading_days": 1,
-      "daily_average_seconds": 297,
+      "total_seconds": 2143,
+      "reading_days": 3,
+      "daily_average_seconds": 714,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 546
+          "seconds": 2091
         }
       ],
       "trend": [
@@ -48,14 +58,24 @@
           "date": "2026-12-01",
           "label": "12-01",
           "seconds": 595
+        },
+        {
+          "date": "2026-12-02",
+          "label": "12-02",
+          "seconds": 586
+        },
+        {
+          "date": "2026-12-03",
+          "label": "12-03",
+          "seconds": 962
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 298216,
-      "reading_days": 72,
-      "daily_average_seconds": 887,
+      "total_seconds": 299764,
+      "reading_days": 74,
+      "daily_average_seconds": 889,
       "books": [
         {
           "title": "三体",
@@ -167,14 +187,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 595
+          "seconds": 2143
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 298379,
-      "reading_days": 73,
+      "total_seconds": 299927,
+      "reading_days": 75,
       "daily_average_seconds": null,
       "books": [
         {
@@ -272,14 +292,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 298216
+          "seconds": 299764
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "days": [
       {
         "date": "2026-01-01",
@@ -1623,11 +1643,11 @@
       },
       {
         "date": "2026-12-02",
-        "seconds": 0
+        "seconds": 586
       },
       {
         "date": "2026-12-03",
-        "seconds": null
+        "seconds": 962
       },
       {
         "date": "2026-12-04",
@@ -1750,10 +1770,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 1,
+        "highlights": 5,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796097098
+        "sort": 1796270025
       },
       {
         "id": "24989207",
@@ -2015,6 +2035,38 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "去向一个女人所爱的男人挑衅，是不会赢得这个女人好感的。",
+        "original": "",
+        "chapter": "第3章 加泰罗尼亚村",
+        "date": "2026-12-03"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "别胡思乱想了，那会使你觉得现实更难以忍受。",
+        "original": "",
+        "chapter": "第3章 加泰罗尼亚村",
+        "date": "2026-12-03"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“我希望不讨好也能当船长。”唐戴斯回答。",
+        "original": "",
+        "chapter": "第2章 父与子",
+        "date": "2026-12-03"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我把幸福建筑在另一家人的丧事上了！天主知道我并没祈求过这样的幸福，但是幸福既然来了，我也做不出悲哀的样子。",
+        "original": "",
+        "chapter": "第2章 父与子",
+        "date": "2026-12-03"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3248,9 +3300,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1269,
+    "total_highlights": 1273,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-02T11:34:49+08:00"
+  "updated_at": "2026-12-03T16:16:29+08:00"
 }
