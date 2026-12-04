@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-30",
-      "total_seconds": 2943,
+      "total_seconds": 3462,
       "reading_days": 5,
-      "daily_average_seconds": 588,
+      "daily_average_seconds": 577,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 2309
+          "seconds": 2828
         },
         {
           "title": "摆脱贫困",
@@ -42,20 +42,20 @@
         {
           "date": "2026-12-04",
           "label": "12-04",
-          "seconds": 218
+          "seconds": 737
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 2361,
+      "total_seconds": 2880,
       "reading_days": 4,
-      "daily_average_seconds": 590,
+      "daily_average_seconds": 576,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 2309
+          "seconds": 2828
         }
       ],
       "trend": [
@@ -77,15 +77,15 @@
         {
           "date": "2026-12-04",
           "label": "12-04",
-          "seconds": 218
+          "seconds": 737
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 299982,
+      "total_seconds": 300501,
       "reading_days": 75,
-      "daily_average_seconds": 887,
+      "daily_average_seconds": 886,
       "books": [
         {
           "title": "三体",
@@ -197,13 +197,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 2361
+          "seconds": 2880
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 300145,
+      "total_seconds": 300664,
       "reading_days": 76,
       "daily_average_seconds": null,
       "books": [
@@ -302,14 +302,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 299982
+          "seconds": 300501
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "days": [
       {
         "date": "2026-01-01",
@@ -1661,11 +1661,11 @@
       },
       {
         "date": "2026-12-04",
-        "seconds": 218
+        "seconds": 737
       },
       {
         "date": "2026-12-05",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-06",
@@ -1780,10 +1780,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 6,
+        "highlights": 9,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796356140
+        "sort": 1796396006
       },
       {
         "id": "24989207",
@@ -2045,6 +2045,30 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "随口说说的话一旦当了真，说的人就脱不了干系。",
+        "original": "",
+        "chapter": "第5章 订婚宴",
+        "date": "2026-12-04"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我觉得一个人是不会这么容易就得到幸福的！幸福如同神奇小岛上有巨龙看守的宫殿。要获取幸福，非得经过一场恶斗不可",
+        "original": "",
+        "chapter": "第5章 订婚宴",
+        "date": "2026-12-04"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "有时候，快乐会产生一种奇特的效果，和痛苦一样让人喘不过气来。”",
+        "original": "",
+        "chapter": "第5章 订婚宴",
+        "date": "2026-12-04"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3318,9 +3342,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1274,
+    "total_highlights": 1277,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-04T16:09:36+08:00"
+  "updated_at": "2026-12-05T05:12:12+08:00"
 }
