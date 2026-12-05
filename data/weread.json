@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-30",
-      "total_seconds": 4141,
+      "total_seconds": 7558,
       "reading_days": 6,
-      "daily_average_seconds": 690,
+      "daily_average_seconds": 1079,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 3504
+          "seconds": 6921
         },
         {
           "title": "摆脱贫困",
@@ -47,20 +47,20 @@
         {
           "date": "2026-12-05",
           "label": "12-05",
-          "seconds": 676
+          "seconds": 4093
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 3559,
+      "total_seconds": 6976,
       "reading_days": 5,
-      "daily_average_seconds": 711,
+      "daily_average_seconds": 1162,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 3504
+          "seconds": 6921
         }
       ],
       "trend": [
@@ -87,15 +87,15 @@
         {
           "date": "2026-12-05",
           "label": "12-05",
-          "seconds": 676
+          "seconds": 4093
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 301180,
+      "total_seconds": 304597,
       "reading_days": 76,
-      "daily_average_seconds": 888,
+      "daily_average_seconds": 895,
       "books": [
         {
           "title": "三体",
@@ -207,13 +207,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 3559
+          "seconds": 6976
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 301343,
+      "total_seconds": 304760,
       "reading_days": 77,
       "daily_average_seconds": null,
       "books": [
@@ -312,14 +312,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 301180
+          "seconds": 304597
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-05",
+    "through": "2026-12-06",
     "days": [
       {
         "date": "2026-01-01",
@@ -1675,11 +1675,11 @@
       },
       {
         "date": "2026-12-05",
-        "seconds": 676
+        "seconds": 4093
       },
       {
         "date": "2026-12-06",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-07",
@@ -1790,10 +1790,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 9,
+        "highlights": 15,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796396006
+        "sort": 1796484476
       },
       {
         "id": "24989207",
@@ -2055,6 +2055,54 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "维尔福想到这个犯人在寂寞和黑暗中咒骂他，不禁打了一个寒战；但是他已陷得太深，无法回头了，唐戴斯必得在他野心的齿轮之间被碾得粉碎。",
+        "original": "",
+        "chapter": "第13章 百日王朝",
+        "date": "2026-12-05"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“噢！事情很简单；你们执掌着权力，但你们所有的只是金钱能买到的东西，我们还没有执掌权力，但我们拥有的献身精神，使我们无往而不利。”",
+        "original": "",
+        "chapter": "第12章 父与子",
+        "date": "2026-12-05"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "在政治上，亲爱的，您应该和我同样明白，没有人的存在，只有思想的存在；没有感情，只有利益。在政治上，我们不说杀了一个人，只说清除了一个障碍。",
+        "original": "",
+        "chapter": "第12章 父与子",
+        "date": "2026-12-05"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "唐格拉尔照样按时上床，睡得很安稳。",
+        "original": "",
+        "chapter": "第9章 订婚之夜",
+        "date": "2026-12-05"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "她就这样度过了一个夜晚。油尽灯灭。刚才她看不见灯火，现在她看不见黑暗；到了白天，她也看不见光明。",
+        "original": "",
+        "chapter": "第9章 订婚之夜",
+        "date": "2026-12-05"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "他再次把过去的时日在头脑里重温一遍，扪心自问在他短短的一生里究竟做错了什么，要遭受到如此残酷的惩罚。",
+        "original": "",
+        "chapter": "第8章 伊夫堡",
+        "date": "2026-12-05"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3352,9 +3400,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1277,
+    "total_highlights": 1283,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-05T16:26:39+08:00"
+  "updated_at": "2026-12-06T04:54:16+08:00"
 }
