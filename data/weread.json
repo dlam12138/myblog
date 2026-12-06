@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-11-30",
-      "total_seconds": 7558,
-      "reading_days": 6,
-      "daily_average_seconds": 1079,
+      "total_seconds": 15611,
+      "reading_days": 7,
+      "daily_average_seconds": 2230,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 6921
+          "seconds": 14977
         },
         {
           "title": "摆脱贫困",
@@ -48,19 +48,24 @@
           "date": "2026-12-05",
           "label": "12-05",
           "seconds": 4093
+        },
+        {
+          "date": "2026-12-06",
+          "label": "12-06",
+          "seconds": 8053
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 6976,
-      "reading_days": 5,
-      "daily_average_seconds": 1162,
+      "total_seconds": 15029,
+      "reading_days": 6,
+      "daily_average_seconds": 2504,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 6921
+          "seconds": 14977
         }
       ],
       "trend": [
@@ -88,14 +93,19 @@
           "date": "2026-12-05",
           "label": "12-05",
           "seconds": 4093
+        },
+        {
+          "date": "2026-12-06",
+          "label": "12-06",
+          "seconds": 8053
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 304597,
-      "reading_days": 76,
-      "daily_average_seconds": 895,
+      "total_seconds": 312650,
+      "reading_days": 77,
+      "daily_average_seconds": 919,
       "books": [
         {
           "title": "三体",
@@ -116,6 +126,11 @@
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
           "seconds": 16423
+        },
+        {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 14980
         },
         {
           "title": "舞！舞！舞！",
@@ -141,11 +156,6 @@
           "title": "美丽新世界(译文经典)",
           "author": "奥尔德斯&#183;赫胥黎",
           "seconds": 11343
-        },
-        {
-          "title": "没有女人的男人们",
-          "author": "村上春树",
-          "seconds": 10486
         }
       ],
       "trend": [
@@ -207,14 +217,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 6976
+          "seconds": 15029
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 304760,
-      "reading_days": 77,
+      "total_seconds": 312813,
+      "reading_days": 78,
       "daily_average_seconds": null,
       "books": [
         {
@@ -236,6 +246,11 @@
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
           "seconds": 16423
+        },
+        {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 14980
         },
         {
           "title": "舞！舞！舞！",
@@ -261,11 +276,6 @@
           "title": "美丽新世界(译文经典)",
           "author": "奥尔德斯&#183;赫胥黎",
           "seconds": 11343
-        },
-        {
-          "title": "没有女人的男人们",
-          "author": "村上春树",
-          "seconds": 10486
         }
       ],
       "trend": [
@@ -312,7 +322,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 304597
+          "seconds": 312650
         }
       ]
     }
@@ -1679,7 +1689,7 @@
       },
       {
         "date": "2026-12-06",
-        "seconds": 0
+        "seconds": 8053
       },
       {
         "date": "2026-12-07",
@@ -1790,10 +1800,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 15,
+        "highlights": 25,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796484476
+        "sort": 1796537975
       },
       {
         "id": "24989207",
@@ -2055,6 +2065,86 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我们常常同快乐擦身而过，却对它视而不见；即使我们看到它而且注意到了它，可还是认不出它。",
+        "original": "",
+        "chapter": "第31章 意大利——水手辛巴德",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“心灵高尚的人，祝你幸福；但愿天主为你已做和将做的善事赐福于你；但愿我的感谢如同你的善行一样不为人所知。”",
+        "original": "",
+        "chapter": "第30章 九月五日",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "愿意让人安慰的人，你才能去安慰他呀。",
+        "original": "",
+        "chapter": "第27章 往事",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "今天，我抱有希望，所以看不起他们的这点儿钱，觉得他们寒碜；明天，一旦我的幻想破灭，也许我也不得不把这点寒碜的小钱看得天一样大",
+        "original": "",
+        "chapter": "第23章 基督山岛",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "幸而，唐戴斯已经学会了等待。他等待自由等了十四年，现在自由了，为财富再等一年半载又算得了什么呢？",
+        "original": "",
+        "chapter": "第22章 走私贩子",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "在我悲惨的一生中，唯有你让我感到了慰藉，上天把你给我虽说迟了一些，但毕竟是给了。这是一件无比珍贵的礼物，我感谢天主。快要和你永远分手了，我祝愿你获得应该得到的一切幸福和成功。我的儿子，我为你祝福！”",
+        "original": "",
+        "chapter": "第19章 第三次发病",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“你是我的儿子，唐戴斯！”老人大声说，“你是囚禁生活赐给我的儿子。我的职业决定我只能过单身生活，上帝把你赐给我是为了抚慰一个不能当父亲的人，也是为了抚慰一个不能获得自由的囚徒。”",
+        "original": "",
+        "chapter": "第18章 宝藏",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我因为对你的爱而宽恕了世界，我看见你这么年轻，前途无量，想到我说出这个秘密以后将会给你带来的幸福，我就生怕耽误了时间，不能确保把埋藏在地下的巨大财富交到真正值得享有它的人手中。”",
+        "original": "",
+        "chapter": "第18章 宝藏",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "学过的东西，不一定是懂得的东西。有两种人，一种是书蠹，一种是学者：记忆造就前一种人，哲学造就后一种人。",
+        "original": "",
+        "chapter": "第17章 长老的牢房",
+        "date": "2026-12-06"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "犯人责备自己没有早点想到这么做，把漫长的岁月浪费在期待和祈祷上，在绝望中虚掷光阴。",
+        "original": "",
+        "chapter": "第15章 三十四号和二十七号",
+        "date": "2026-12-06"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3400,9 +3490,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1283,
+    "total_highlights": 1293,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-06T04:54:16+08:00"
+  "updated_at": "2026-12-06T16:11:40+08:00"
 }
