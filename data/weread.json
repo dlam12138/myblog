@@ -2,70 +2,23 @@
   "schema_version": 2,
   "periods": {
     "weekly": {
-      "period": "2026-11-30",
-      "total_seconds": 15611,
-      "reading_days": 7,
-      "daily_average_seconds": 2230,
-      "books": [
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 14977
-        },
-        {
-          "title": "摆脱贫困",
-          "author": "习近平",
-          "seconds": 582
-        }
-      ],
-      "trend": [
-        {
-          "date": "2026-11-30",
-          "label": "11-30",
-          "seconds": 582
-        },
-        {
-          "date": "2026-12-01",
-          "label": "12-01",
-          "seconds": 595
-        },
-        {
-          "date": "2026-12-02",
-          "label": "12-02",
-          "seconds": 586
-        },
-        {
-          "date": "2026-12-03",
-          "label": "12-03",
-          "seconds": 962
-        },
-        {
-          "date": "2026-12-04",
-          "label": "12-04",
-          "seconds": 740
-        },
-        {
-          "date": "2026-12-05",
-          "label": "12-05",
-          "seconds": 4093
-        },
-        {
-          "date": "2026-12-06",
-          "label": "12-06",
-          "seconds": 8053
-        }
-      ]
+      "period": "2026-12-07",
+      "total_seconds": 0,
+      "reading_days": 0,
+      "daily_average_seconds": 0,
+      "books": [],
+      "trend": []
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 15029,
+      "total_seconds": 15651,
       "reading_days": 6,
-      "daily_average_seconds": 2504,
+      "daily_average_seconds": 2235,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 14977
+          "seconds": 15599
         }
       ],
       "trend": [
@@ -97,15 +50,15 @@
         {
           "date": "2026-12-06",
           "label": "12-06",
-          "seconds": 8053
+          "seconds": 8675
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 312650,
+      "total_seconds": 313272,
       "reading_days": 77,
-      "daily_average_seconds": 919,
+      "daily_average_seconds": 918,
       "books": [
         {
           "title": "三体",
@@ -130,7 +83,7 @@
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 14980
+          "seconds": 15602
         },
         {
           "title": "舞！舞！舞！",
@@ -217,13 +170,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 15029
+          "seconds": 15651
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 312813,
+      "total_seconds": 313435,
       "reading_days": 78,
       "daily_average_seconds": null,
       "books": [
@@ -250,7 +203,7 @@
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 14980
+          "seconds": 15602
         },
         {
           "title": "舞！舞！舞！",
@@ -322,14 +275,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 312650
+          "seconds": 313272
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-06",
+    "through": "2026-12-07",
     "days": [
       {
         "date": "2026-01-01",
@@ -1689,11 +1642,11 @@
       },
       {
         "date": "2026-12-06",
-        "seconds": 8053
+        "seconds": 8675
       },
       {
         "date": "2026-12-07",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-08",
@@ -3494,5 +3447,5 @@
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-06T16:11:40+08:00"
+  "updated_at": "2026-12-07T04:55:55+08:00"
 }
