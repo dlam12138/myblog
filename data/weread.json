@@ -3,29 +3,41 @@
   "periods": {
     "weekly": {
       "period": "2026-12-07",
-      "total_seconds": 0,
-      "reading_days": 0,
-      "daily_average_seconds": 0,
-      "books": [],
-      "trend": []
-    },
-    "monthly": {
-      "period": "2026-12",
-      "total_seconds": 15651,
-      "reading_days": 6,
-      "daily_average_seconds": 2235,
+      "total_seconds": 8992,
+      "reading_days": 1,
+      "daily_average_seconds": 8992,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 15599
+          "seconds": 8992
+        }
+      ],
+      "trend": [
+        {
+          "date": "2026-12-07",
+          "label": "12-07",
+          "seconds": 8992
+        }
+      ]
+    },
+    "monthly": {
+      "period": "2026-12",
+      "total_seconds": 24644,
+      "reading_days": 7,
+      "daily_average_seconds": 3520,
+      "books": [
+        {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 24591
         }
       ],
       "trend": [
         {
           "date": "2026-12-01",
           "label": "12-01",
-          "seconds": 595
+          "seconds": 596
         },
         {
           "date": "2026-12-02",
@@ -51,14 +63,19 @@
           "date": "2026-12-06",
           "label": "12-06",
           "seconds": 8675
+        },
+        {
+          "date": "2026-12-07",
+          "label": "12-07",
+          "seconds": 8992
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 313272,
-      "reading_days": 77,
-      "daily_average_seconds": 918,
+      "total_seconds": 322265,
+      "reading_days": 78,
+      "daily_average_seconds": 945,
       "books": [
         {
           "title": "三体",
@@ -71,6 +88,11 @@
           "seconds": 32267
         },
         {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 24595
+        },
+        {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
           "author": "塔拉·韦斯特弗",
           "seconds": 16471
@@ -79,11 +101,6 @@
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
           "seconds": 16423
-        },
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 15602
         },
         {
           "title": "舞！舞！舞！",
@@ -170,14 +187,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 15651
+          "seconds": 24644
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 313435,
-      "reading_days": 78,
+      "total_seconds": 322428,
+      "reading_days": 79,
       "daily_average_seconds": null,
       "books": [
         {
@@ -191,6 +208,11 @@
           "seconds": 32267
         },
         {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 24595
+        },
+        {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
           "author": "塔拉·韦斯特弗",
           "seconds": 16471
@@ -199,11 +221,6 @@
           "title": "世界尽头与冷酷仙境（2023修订版）",
           "author": "[日]村上春树",
           "seconds": 16423
-        },
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 15602
         },
         {
           "title": "舞！舞！舞！",
@@ -275,7 +292,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 313272
+          "seconds": 322265
         }
       ]
     }
@@ -1622,7 +1639,7 @@
       },
       {
         "date": "2026-12-01",
-        "seconds": 595
+        "seconds": 596
       },
       {
         "date": "2026-12-02",
@@ -1646,7 +1663,7 @@
       },
       {
         "date": "2026-12-07",
-        "seconds": 0
+        "seconds": 8992
       },
       {
         "date": "2026-12-08",
@@ -1753,10 +1770,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 25,
+        "highlights": 29,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796537975
+        "sort": 1796625019
       },
       {
         "id": "24989207",
@@ -2018,6 +2035,38 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "时间和沉默，是治疗精神创伤的两帖药。",
+        "original": "",
+        "chapter": "第45章 血雨",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "伯爵神情得意地伫立在那儿，犹如一个叛逆的天神。",
+        "original": "",
+        "chapter": "第35章 锤刑",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "所以伯爵说得没错，人生中最令人兴味盎然的事情，就是看别人怎样死去。",
+        "original": "",
+        "chapter": "第35章 锤刑",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "人类的司法正义不足以抚平心灵的创伤：它至多只能做到以命抵命。对它只能提出它能满足的要求，仅此而已。",
+        "original": "",
+        "chapter": "第35章 锤刑",
+        "date": "2026-12-07"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3443,9 +3492,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1293,
+    "total_highlights": 1297,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-07T04:55:55+08:00"
+  "updated_at": "2026-12-07T16:56:53+08:00"
 }
