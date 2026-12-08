@@ -3,34 +3,39 @@
   "periods": {
     "weekly": {
       "period": "2026-12-07",
-      "total_seconds": 8992,
-      "reading_days": 1,
-      "daily_average_seconds": 8992,
+      "total_seconds": 14551,
+      "reading_days": 2,
+      "daily_average_seconds": 7275,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 8992
+          "seconds": 14552
         }
       ],
       "trend": [
         {
           "date": "2026-12-07",
           "label": "12-07",
-          "seconds": 8992
+          "seconds": 11463
+        },
+        {
+          "date": "2026-12-08",
+          "label": "12-08",
+          "seconds": 3088
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 24644,
-      "reading_days": 7,
-      "daily_average_seconds": 3520,
+      "total_seconds": 30203,
+      "reading_days": 8,
+      "daily_average_seconds": 3775,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 24591
+          "seconds": 30151
         }
       ],
       "trend": [
@@ -67,15 +72,20 @@
         {
           "date": "2026-12-07",
           "label": "12-07",
-          "seconds": 8992
+          "seconds": 11463
+        },
+        {
+          "date": "2026-12-08",
+          "label": "12-08",
+          "seconds": 3088
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 322265,
-      "reading_days": 78,
-      "daily_average_seconds": 945,
+      "total_seconds": 327824,
+      "reading_days": 79,
+      "daily_average_seconds": 958,
       "books": [
         {
           "title": "三体",
@@ -90,7 +100,7 @@
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 24595
+          "seconds": 30154
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -187,14 +197,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 24644
+          "seconds": 30203
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 322428,
-      "reading_days": 79,
+      "total_seconds": 327987,
+      "reading_days": 80,
       "daily_average_seconds": null,
       "books": [
         {
@@ -210,7 +220,7 @@
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 24595
+          "seconds": 30154
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -292,14 +302,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 322265
+          "seconds": 327824
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "days": [
       {
         "date": "2026-01-01",
@@ -1663,11 +1673,11 @@
       },
       {
         "date": "2026-12-07",
-        "seconds": 8992
+        "seconds": 11463
       },
       {
         "date": "2026-12-08",
-        "seconds": null
+        "seconds": 3088
       },
       {
         "date": "2026-12-09",
@@ -1770,10 +1780,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 29,
+        "highlights": 33,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796625019
+        "sort": 1796657476
       },
       {
         "id": "24989207",
@@ -2035,6 +2045,38 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "在他弥留之际，永恒的曙光给了他一种来自坟墓的启示，在这以前始终还在存疑的那个想法，成了一种确信，他临死前说的最后一句话，就是：‘马克西米利安，他是埃德蒙·唐戴斯！’",
+        "original": "",
+        "chapter": "第50章 莫雷尔一家",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“夫人，”基督山定睛看着朱丽脸颊上滚落的两滴清澈的泪珠，神色庄重地说，“要是威尔莫勋爵看见我在这里看见的情景，他一定还会珍爱生活，因为您洒下的泪水，会使他跟人类重归于好的。”",
+        "original": "",
+        "chapter": "第50章 莫雷尔一家",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "自知要比知人难得多，而知人要比自知有用得多。",
+        "original": "",
+        "chapter": "第48章 意识形态",
+        "date": "2026-12-07"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "让人见你自重，你就会被看重。",
+        "original": "",
+        "chapter": "第48章 意识形态",
+        "date": "2026-12-07"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3492,9 +3534,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1297,
+    "total_highlights": 1301,
     "total_thoughts": 12,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-07T16:56:53+08:00"
+  "updated_at": "2026-12-08T10:35:05+08:00"
 }
