@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-07",
-      "total_seconds": 19057,
+      "total_seconds": 35037,
       "reading_days": 3,
-      "daily_average_seconds": 6352,
+      "daily_average_seconds": 11679,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 19058
+          "seconds": 35013
         }
       ],
       "trend": [
@@ -27,20 +27,20 @@
         {
           "date": "2026-12-09",
           "label": "12-09",
-          "seconds": 787
+          "seconds": 16767
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 34709,
+      "total_seconds": 50689,
       "reading_days": 9,
-      "daily_average_seconds": 3856,
+      "daily_average_seconds": 5632,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 34657
+          "seconds": 50615
         }
       ],
       "trend": [
@@ -87,25 +87,25 @@
         {
           "date": "2026-12-09",
           "label": "12-09",
-          "seconds": 787
+          "seconds": 16767
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 332330,
+      "total_seconds": 348310,
       "reading_days": 80,
-      "daily_average_seconds": 968,
+      "daily_average_seconds": 1015,
       "books": [
+        {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 50640
+        },
         {
           "title": "三体",
           "author": "刘慈欣",
           "seconds": 41340
-        },
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 34660
         },
         {
           "title": "1Q84",
@@ -207,25 +207,25 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 34709
+          "seconds": 50689
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 332493,
+      "total_seconds": 348473,
       "reading_days": 81,
       "daily_average_seconds": null,
       "books": [
         {
+          "title": "基督山伯爵",
+          "author": "[法]大仲马",
+          "seconds": 50640
+        },
+        {
           "title": "三体",
           "author": "刘慈欣",
           "seconds": 41340
-        },
-        {
-          "title": "基督山伯爵",
-          "author": "[法]大仲马",
-          "seconds": 34660
         },
         {
           "title": "1Q84",
@@ -312,7 +312,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 332330
+          "seconds": 348310
         }
       ]
     }
@@ -1691,7 +1691,7 @@
       },
       {
         "date": "2026-12-09",
-        "seconds": 787
+        "seconds": 16767
       },
       {
         "date": "2026-12-10",
@@ -1790,10 +1790,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 34,
+        "highlights": 56,
         "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1796744962
+        "sort": 1796799727
       },
       {
         "id": "24989207",
@@ -2055,6 +2055,182 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我根本不爱任何人，先生，这一点您是清楚的，是吗？所以我不明白，既然没有任何非这样做不可的理由，我何必要让自己的生活拖上这么个永远甩不掉的累赘呢。",
+        "original": "",
+        "chapter": "第95章 父与女",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "基督山在这纯洁而美丽的额头上吻了一下，这个吻同时使两颗心怦然为之跳动，一颗是猛烈的，另一颗是悄然的。",
+        "original": "",
+        "chapter": "第92章 自杀",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "几天前，基督山知道了一件长久以来他始终不敢相信的事情，就是这世上有两个梅塞苔丝，就是他还可以得到幸福。",
+        "original": "",
+        "chapter": "第92章 自杀",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "哦！请您一定要理解我，理解我本可以拿出几百万钱来给这可怜的女人，却为什么只是把我离去后一直被遗忘在可怜小屋里的一块黑面包，给了我这心爱的女人。",
+        "original": "",
+        "chapter": "第91章 母与子",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "有些人曾经受过那么多苦，但他们非但没有死去，而且在上天曾给过他们幸福许诺的废墟上，凭着天主曾给过他们的那点希望，重新获得了财产和幸福！",
+        "original": "",
+        "chapter": "第91章 母与子",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "现在，我的过错得到了补救。我希望人们不会因为我做了良心要求我做的事，而把我看成懦夫。",
+        "original": "",
+        "chapter": "第90章 决斗",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我很清楚，这个世界就像一个客厅，应当彬彬有礼、体体面面地退出去，也就是说，应当先付清打牌输的钱，然后鞠躬离去。",
+        "original": "",
+        "chapter": "第90章 决斗",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“我真后悔，”他说，“在我下决心要复仇的那天，为什么不把自己的心给摘下来呢！”",
+        "original": "",
+        "chapter": "第89章 夜",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“哦！”她一边喊道，一边抓住伯爵的手按在自己的嘴唇上，“哦！谢谢，谢谢，埃德蒙！现在的您就是我一直梦见的您，就是我一直爱着的您。哦！现在我可以对您这么说了。”",
+        "original": "",
+        "chapter": "第89章 夜",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "而我，被出卖，被谋害，被埋葬在另一座坟墓中的我，靠着天主的仁慈从这座坟墓里爬出来了，我理当为天主来报这个仇。天主派我来就是为了报仇，现在我来了。",
+        "original": "",
+        "chapter": "第89章 夜",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "真正宽宏大量的人，每当对手遭遇的不幸超过他们的仇恨所能承受的限度时，往往会萌生出一种同情心来。",
+        "original": "",
+        "chapter": "第86章 审判",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "阿尔贝，我们的父辈在那个风云变幻的年代里所犯的过错，是不关子女的事的。阿尔贝，经历过我们出生时的那个革命年代，而能不在军人的制服或法官的长袍上留下污渍或血迹的人，实在是为数不多的。",
+        "original": "",
+        "chapter": "第84章 博尚",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "在他的人生经历中，他凭着早已下定的决不退缩的决心，从一次次斗争中尝到了别处无法体验的乐趣——这些斗争，有时是跟大自然，也就是跟天主斗，有时则是跟人，或者不妨说是跟魔鬼斗。",
+        "original": "",
+        "chapter": "第82章 撬锁夜盗",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "，“生活是什么？是在通向死亡的前厅短暂的停留。”",
+        "original": "",
+        "chapter": "第74章 维尔福家族墓室",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "瘦弱的人爱说自己能挑重担，胆怯的人爱说怎么迎战巨人，穷人会夸口有金银财宝，就连最卑微的农夫，自吹自擂时也会自称是朱庇特。",
+        "original": "",
+        "chapter": "第73章 诺言",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "别管这些陈规俗套，它们只能阻拦弱者去把握自己的未来。",
+        "original": "",
+        "chapter": "第72章 德·圣梅朗夫人",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“可是现在您很幸福？”“大概是吧，”伯爵回答说，“因为没人听到我在诉苦。”",
+        "original": "",
+        "chapter": "第71章 面包和盐",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“谢谢，先生，我在世上只有一件事看得特别重，那就是凡我布施的，必须是我自己的东西。”",
+        "original": "",
+        "chapter": "第69章 侦查",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“啊！瞧您这又骄傲又自私的模样！好极了，我算领教了，您对别人的自尊心可以抡起斧子去砍，别人用针戳您一下，您就叫起来了。”",
+        "original": "",
+        "chapter": "第68章 一次夏季舞会",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "我们的自私，往往会给属于自己的东西蒙上一层耀眼的光彩。",
+        "original": "",
+        "chapter": "第68章 一次夏季舞会",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "因而，我们的过错，十有八九是在‘必须如此’的似是而非的借口下铸成的。",
+        "original": "",
+        "chapter": "第67章 检察官的办公室",
+        "date": "2026-12-09"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "真是一点不错，我们做过的每件事，果然都留下了它的痕迹，有的模糊，有的清晰！我们在人生历程上每走过一步，就像爬虫在沙地上蠕行，留下的是一条长长的印痕！哦！对许多人来说，这条印痕就是他们的泪痕呵！”",
+        "original": "",
+        "chapter": "第67章 检察官的办公室",
+        "date": "2026-12-09"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3560,9 +3736,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1302,
+    "total_highlights": 1324,
     "total_thoughts": 13,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-09T03:04:49+08:00"
+  "updated_at": "2026-12-09T19:59:10+08:00"
 }
