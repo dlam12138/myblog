@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-07",
-      "total_seconds": 35037,
-      "reading_days": 3,
-      "daily_average_seconds": 11679,
+      "total_seconds": 40927,
+      "reading_days": 4,
+      "daily_average_seconds": 10231,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 35013
+          "seconds": 40928
         }
       ],
       "trend": [
@@ -28,19 +28,24 @@
           "date": "2026-12-09",
           "label": "12-09",
           "seconds": 16767
+        },
+        {
+          "date": "2026-12-10",
+          "label": "12-10",
+          "seconds": 5890
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 50689,
-      "reading_days": 9,
-      "daily_average_seconds": 5632,
+      "total_seconds": 56579,
+      "reading_days": 10,
+      "daily_average_seconds": 5657,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 50615
+          "seconds": 56530
         }
       ],
       "trend": [
@@ -88,19 +93,24 @@
           "date": "2026-12-09",
           "label": "12-09",
           "seconds": 16767
+        },
+        {
+          "date": "2026-12-10",
+          "label": "12-10",
+          "seconds": 5890
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 348310,
-      "reading_days": 80,
-      "daily_average_seconds": 1015,
+      "total_seconds": 354200,
+      "reading_days": 81,
+      "daily_average_seconds": 1029,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 50640
+          "seconds": 56530
         },
         {
           "title": "三体",
@@ -207,20 +217,20 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 50689
+          "seconds": 56579
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 348473,
-      "reading_days": 81,
+      "total_seconds": 354363,
+      "reading_days": 82,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 50640
+          "seconds": 56530
         },
         {
           "title": "三体",
@@ -312,14 +322,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 348310
+          "seconds": 354200
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-09",
+    "through": "2026-12-10",
     "days": [
       {
         "date": "2026-01-01",
@@ -1695,7 +1705,7 @@
       },
       {
         "date": "2026-12-10",
-        "seconds": null
+        "seconds": 5890
       },
       {
         "date": "2026-12-11",
@@ -1790,10 +1800,10 @@
         "title": "基督山伯爵",
         "author": "[法]大仲马",
         "cover": "",
-        "highlights": 56,
+        "highlights": 66,
         "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1796799727
+        "sort": 1796873096
       },
       {
         "id": "24989207",
@@ -2055,6 +2065,86 @@
       "3300057858"
     ],
     "entries": [
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "其实，往事就如同旅途的景色，随着岁月的流逝，是会在记忆中淡忘的。我现在的情形，就好比那些在梦中受伤的人，他们看到了伤口也感到了疼痛，可就是想不起自己曾经受过伤。",
+        "original": "",
+        "chapter": "第113章 往事",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "一个像伯爵这样性格刚毅的人，不会长久地沉浸在那种忧郁的状态里，那种精神状态，在平庸的人身上，能使他们的生活看上去有一种与众不同的地方，而在一个出类拔萃的人身上，却会毁了他。",
+        "original": "",
+        "chapter": "第113章 往事",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“埃德蒙，埃德蒙，埃德蒙！”",
+        "original": "",
+        "chapter": "第112章 启程",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "曾经是善良纯洁，信任别人，豁达大度的我，终于变成有仇必报，城府很深，铁石心肠，或者说，变成跟又聋又瞎的命运一样的冷酷无情。",
+        "original": "",
+        "chapter": "第112章 启程",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "要是一直待在您的身边，他会感到自己虚度年华，会无法习惯在您的悲哀中生活的；他会为自己的无能而憎恨周围的一切。而在跟厄运的搏斗中，他会变得高大而强壮，他会战胜厄运，得到好运。",
+        "original": "",
+        "chapter": "第112章 启程",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "您要对我说的这些话，永远抵不上我从您眼睛里所看到的，您在心里所想的，以及我在我的心里所感觉到的那一切。",
+        "original": "",
+        "chapter": "第112章 启程",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "痛苦就像生活本身一样，也经常会伴有一些意想不到的事情吗？",
+        "original": "",
+        "chapter": "第105章 拉雪兹神甫公墓",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“喔！”莫雷尔打断伯爵的话喊道，“您仅仅失去了您的自由；我父亲仅仅失去了他的财产；而我，我失去了瓦朗蒂娜。”",
+        "original": "",
+        "chapter": "第105章 拉雪兹神甫公墓",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "“因为是我，有一天当你父亲像你今天一样想要自杀的时候，曾经救过他的命；因为是我，曾经把那只钱袋送给你年轻的妹妹，而把法老号给了年迈的莫雷尔；因为我就是在你小时候把你抱在膝上逗着玩的埃德蒙·唐戴斯！”",
+        "original": "",
+        "chapter": "第105章 拉雪兹神甫公墓",
+        "date": "2026-12-10"
+      },
+      {
+        "book_id": "853107",
+        "kind": "highlight",
+        "text": "这世界的一大不幸就是每人都有自己的看法，而正是这种看法妨碍了我们去看清别人的看法",
+        "original": "",
+        "chapter": "第99章 法律",
+        "date": "2026-12-10"
+      },
       {
         "book_id": "853107",
         "kind": "highlight",
@@ -3736,9 +3826,9 @@
         "date": "2026-11-14"
       }
     ],
-    "total_highlights": 1324,
+    "total_highlights": 1334,
     "total_thoughts": 13,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-09T19:59:10+08:00"
+  "updated_at": "2026-12-10T11:39:57+08:00"
 }
