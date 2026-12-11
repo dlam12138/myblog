@@ -3,9 +3,9 @@
   "periods": {
     "weekly": {
       "period": "2026-12-07",
-      "total_seconds": 44862,
-      "reading_days": 4,
-      "daily_average_seconds": 8972,
+      "total_seconds": 47847,
+      "reading_days": 5,
+      "daily_average_seconds": 9569,
       "books": [
         {
           "title": "基督山伯爵",
@@ -15,7 +15,7 @@
         {
           "title": "夜晚的潜水艇",
           "author": "陈春成",
-          "seconds": 1932
+          "seconds": 4913
         }
       ],
       "trend": [
@@ -38,14 +38,19 @@
           "date": "2026-12-10",
           "label": "12-10",
           "seconds": 9825
+        },
+        {
+          "date": "2026-12-11",
+          "label": "12-11",
+          "seconds": 2985
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 60514,
-      "reading_days": 10,
-      "daily_average_seconds": 5501,
+      "total_seconds": 63499,
+      "reading_days": 11,
+      "daily_average_seconds": 5772,
       "books": [
         {
           "title": "基督山伯爵",
@@ -55,7 +60,7 @@
         {
           "title": "夜晚的潜水艇",
           "author": "陈春成",
-          "seconds": 1932
+          "seconds": 4913
         }
       ],
       "trend": [
@@ -108,19 +113,24 @@
           "date": "2026-12-10",
           "label": "12-10",
           "seconds": 9825
+        },
+        {
+          "date": "2026-12-11",
+          "label": "12-11",
+          "seconds": 2985
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 358135,
-      "reading_days": 81,
-      "daily_average_seconds": 1038,
+      "total_seconds": 361120,
+      "reading_days": 82,
+      "daily_average_seconds": 1046,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 58533
+          "seconds": 58537
         },
         {
           "title": "三体",
@@ -227,20 +237,20 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 60514
+          "seconds": 63499
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 358298,
-      "reading_days": 82,
+      "total_seconds": 361283,
+      "reading_days": 83,
       "daily_average_seconds": null,
       "books": [
         {
           "title": "基督山伯爵",
           "author": "[法]大仲马",
-          "seconds": 58533
+          "seconds": 58537
         },
         {
           "title": "三体",
@@ -332,7 +342,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 358135
+          "seconds": 361120
         }
       ]
     }
@@ -1719,7 +1729,7 @@
       },
       {
         "date": "2026-12-11",
-        "seconds": 0
+        "seconds": 2985
       },
       {
         "date": "2026-12-12",
@@ -1810,10 +1820,10 @@
         "title": "夜晚的潜水艇",
         "author": "陈春成",
         "cover": "https://cdn.weread.qq.com/weread/cover/66/cpplatform_ev8stfj5zfgfny1ddve1nu/t6_cpplatform_ev8stfj5zfgfny1ddve1nu1684925171.jpg",
-        "highlights": 15,
+        "highlights": 22,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1796916323
+        "sort": 1796998301
       },
       {
         "id": "853107",
@@ -2085,6 +2095,62 @@
       "912325"
     ],
     "entries": [
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "当时我过分地年轻，倾向于把她的淡漠理解为一种古典气质，一种恬静和疏冷（后来知道在大多数情形下，那淡漠就只是淡漠）。",
+        "original": "",
+        "chapter": "李茵的湖",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "说宇宙的意义是《红楼梦》也好，《B小调弥撒》也好，或是《快雪时晴帖》、《灌篮高手》、共产主义、冰镇可乐、某个人的微笑或一个亲吻，对我来说没什么不同。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "违背命运的行为本身也包含在命运当中。",
+        "original": "",
+        "chapter": "一",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "更何况，云本来就该是椭圆的，我从小见过的云无不如此。这和人必须打领带一样，是不需要理由的事情。这些不需要理由的事情，是文明世界的基石，不容动摇。",
+        "original": "",
+        "chapter": "裁云记",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "“看人了。有的人注定会掉进某件事情里去，绕也绕不开。有的人就不会，一辈子活在洞穴和陷阱之外，一样活得好好的。通常会更好。”",
+        "original": "",
+        "chapter": "裁云记",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "我不知道哪个最适合我，又无法逐一尝试。选择其一，就意味着放弃了无穷减一种可能性。于是我就在分岔处耽搁了许多时日，感受着所有洞穴向我吹来的阴风。",
+        "original": "",
+        "chapter": "裁云记",
+        "date": "2026-12-11"
+      },
+      {
+        "book_id": "3300059686",
+        "kind": "highlight",
+        "text": "我意识到表达的畅快来自于阻碍和阻碍的消除，而当我的笔无往不利，思路开阔无碍，那种畅快也就不复存在，一切只是熟极而流的操作。",
+        "original": "",
+        "chapter": "传彩笔",
+        "date": "2026-12-11"
+      },
       {
         "book_id": "3300059686",
         "kind": "highlight",
@@ -3582,9 +3648,9 @@
         "date": "2026-11-15"
       }
     ],
-    "total_highlights": 1354,
+    "total_highlights": 1361,
     "total_thoughts": 14,
     "total_bookmarks": 0
   },
-  "updated_at": "2026-12-11T07:33:06+08:00"
+  "updated_at": "2026-12-11T23:47:04+08:00"
 }
