@@ -3,23 +3,28 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 96,
-      "reading_days": 1,
-      "daily_average_seconds": 48,
+      "total_seconds": 197,
+      "reading_days": 2,
+      "daily_average_seconds": 98,
       "books": [],
       "trend": [
         {
           "date": "2026-12-21",
           "label": "12-21",
           "seconds": 96
+        },
+        {
+          "date": "2026-12-22",
+          "label": "12-22",
+          "seconds": 101
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 125769,
-      "reading_days": 21,
-      "daily_average_seconds": 5716,
+      "total_seconds": 125870,
+      "reading_days": 22,
+      "daily_average_seconds": 5721,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -142,13 +147,18 @@
           "date": "2026-12-21",
           "label": "12-21",
           "seconds": 96
+        },
+        {
+          "date": "2026-12-22",
+          "label": "12-22",
+          "seconds": 101
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 423390,
-      "reading_days": 92,
+      "total_seconds": 423491,
+      "reading_days": 93,
       "daily_average_seconds": 1189,
       "books": [
         {
@@ -261,14 +271,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 125769
+          "seconds": 125870
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 423553,
-      "reading_days": 93,
+      "total_seconds": 423654,
+      "reading_days": 94,
       "daily_average_seconds": null,
       "books": [
         {
@@ -366,7 +376,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 423390
+          "seconds": 423491
         }
       ]
     }
@@ -1797,7 +1807,7 @@
       },
       {
         "date": "2026-12-22",
-        "seconds": 0
+        "seconds": 101
       },
       {
         "date": "2026-12-23",
@@ -3384,5 +3394,5 @@
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-22T00:14:08+08:00"
+  "updated_at": "2026-12-22T09:00:07+08:00"
 }
