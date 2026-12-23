@@ -5,7 +5,7 @@
       "period": "2026-12-21",
       "total_seconds": 4153,
       "reading_days": 3,
-      "daily_average_seconds": 1384,
+      "daily_average_seconds": 1038,
       "books": [
         {
           "title": "平凡的世界（全三册）",
@@ -35,7 +35,7 @@
       "period": "2026-12",
       "total_seconds": 129826,
       "reading_days": 23,
-      "daily_average_seconds": 5644,
+      "daily_average_seconds": 5409,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -180,7 +180,7 @@
       "period": "2026",
       "total_seconds": 427447,
       "reading_days": 94,
-      "daily_average_seconds": 1197,
+      "daily_average_seconds": 1193,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -404,7 +404,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-23",
+    "through": "2026-12-24",
     "days": [
       {
         "date": "2026-01-01",
@@ -1836,7 +1836,7 @@
       },
       {
         "date": "2026-12-24",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-25",
@@ -3439,5 +3439,5 @@
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-23T22:21:09+08:00"
+  "updated_at": "2026-12-24T07:30:38+08:00"
 }
