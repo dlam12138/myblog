@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 3549,
+      "total_seconds": 4153,
       "reading_days": 3,
-      "daily_average_seconds": 1183,
+      "daily_average_seconds": 1384,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 3549
+          "seconds": 4153
         }
       ],
       "trend": [
@@ -27,15 +27,15 @@
         {
           "date": "2026-12-23",
           "label": "12-23",
-          "seconds": 2131
+          "seconds": 2735
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 129222,
+      "total_seconds": 129826,
       "reading_days": 23,
-      "daily_average_seconds": 5618,
+      "daily_average_seconds": 5644,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -55,7 +55,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 3549
+          "seconds": 4153
         }
       ],
       "trend": [
@@ -172,15 +172,15 @@
         {
           "date": "2026-12-23",
           "label": "12-23",
-          "seconds": 2131
+          "seconds": 2735
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 426843,
+      "total_seconds": 427447,
       "reading_days": 94,
-      "daily_average_seconds": 1195,
+      "daily_average_seconds": 1197,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -292,13 +292,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 129222
+          "seconds": 129826
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 427006,
+      "total_seconds": 427610,
       "reading_days": 95,
       "daily_average_seconds": null,
       "books": [
@@ -397,7 +397,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 426843
+          "seconds": 427447
         }
       ]
     }
@@ -1832,7 +1832,7 @@
       },
       {
         "date": "2026-12-23",
-        "seconds": 2131
+        "seconds": 2735
       },
       {
         "date": "2026-12-24",
@@ -3439,5 +3439,5 @@
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-23T14:33:09+08:00"
+  "updated_at": "2026-12-23T22:21:09+08:00"
 }
