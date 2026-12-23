@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 1418,
-      "reading_days": 2,
-      "daily_average_seconds": 472,
+      "total_seconds": 3549,
+      "reading_days": 3,
+      "daily_average_seconds": 1183,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 1418
+          "seconds": 3549
         }
       ],
       "trend": [
@@ -23,14 +23,19 @@
           "date": "2026-12-22",
           "label": "12-22",
           "seconds": 1322
+        },
+        {
+          "date": "2026-12-23",
+          "label": "12-23",
+          "seconds": 2131
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 127091,
-      "reading_days": 22,
-      "daily_average_seconds": 5525,
+      "total_seconds": 129222,
+      "reading_days": 23,
+      "daily_average_seconds": 5618,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -50,7 +55,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 1418
+          "seconds": 3549
         }
       ],
       "trend": [
@@ -163,14 +168,19 @@
           "date": "2026-12-22",
           "label": "12-22",
           "seconds": 1322
+        },
+        {
+          "date": "2026-12-23",
+          "label": "12-23",
+          "seconds": 2131
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 424712,
-      "reading_days": 93,
-      "daily_average_seconds": 1189,
+      "total_seconds": 426843,
+      "reading_days": 94,
+      "daily_average_seconds": 1195,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -282,14 +292,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 127091
+          "seconds": 129222
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 424875,
-      "reading_days": 94,
+      "total_seconds": 427006,
+      "reading_days": 95,
       "daily_average_seconds": null,
       "books": [
         {
@@ -387,7 +397,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 424712
+          "seconds": 426843
         }
       ]
     }
@@ -1822,7 +1832,7 @@
       },
       {
         "date": "2026-12-23",
-        "seconds": 0
+        "seconds": 2131
       },
       {
         "date": "2026-12-24",
@@ -1865,10 +1875,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 3,
+        "highlights": 4,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1797909892
+        "sort": 1797995323
       },
       {
         "id": "847310",
@@ -2160,6 +2170,14 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他慢慢懂得，人活着，就得随时准备经受磨难。他已经看过一些书，知道不论是普通人还是了不起的人，都要在自己的一生中经受许多的磨难……",
+        "original": "",
+        "chapter": "第六章",
+        "date": "2026-12-23"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3417,9 +3435,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1391,
+    "total_highlights": 1392,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-23T07:33:02+08:00"
+  "updated_at": "2026-12-23T14:33:09+08:00"
 }
