@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 10932,
+      "total_seconds": 16535,
       "reading_days": 4,
-      "daily_average_seconds": 2733,
+      "daily_average_seconds": 4133,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 10932
+          "seconds": 16535
         }
       ],
       "trend": [
@@ -32,15 +32,15 @@
         {
           "date": "2026-12-24",
           "label": "12-24",
-          "seconds": 6779
+          "seconds": 12382
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 136605,
+      "total_seconds": 142208,
       "reading_days": 24,
-      "daily_average_seconds": 5691,
+      "daily_average_seconds": 5925,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -55,7 +55,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 10932
+          "seconds": 16535
         },
         {
           "title": "夜晚的潜水艇",
@@ -182,15 +182,15 @@
         {
           "date": "2026-12-24",
           "label": "12-24",
-          "seconds": 6779
+          "seconds": 12382
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 434226,
+      "total_seconds": 439829,
       "reading_days": 95,
-      "daily_average_seconds": 1212,
+      "daily_average_seconds": 1228,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -211,6 +211,11 @@
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 32267
+        },
+        {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 16535
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -236,11 +241,6 @@
           "title": "挪威的森林（村上春树代表作，残酷青春物语，现象级超级畅销书）",
           "author": "村上春树(Haruki Murakami)",
           "seconds": 12053
-        },
-        {
-          "title": "黄金时代",
-          "author": "王小波",
-          "seconds": 12000
         }
       ],
       "trend": [
@@ -302,13 +302,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 136605
+          "seconds": 142208
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 434389,
+      "total_seconds": 439992,
       "reading_days": 96,
       "daily_average_seconds": null,
       "books": [
@@ -331,6 +331,11 @@
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 32267
+        },
+        {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 16535
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -356,11 +361,6 @@
           "title": "挪威的森林（村上春树代表作，残酷青春物语，现象级超级畅销书）",
           "author": "村上春树(Haruki Murakami)",
           "seconds": 12053
-        },
-        {
-          "title": "黄金时代",
-          "author": "王小波",
-          "seconds": 12000
         }
       ],
       "trend": [
@@ -407,7 +407,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 434226
+          "seconds": 439829
         }
       ]
     }
@@ -1846,7 +1846,7 @@
       },
       {
         "date": "2026-12-24",
-        "seconds": 6779
+        "seconds": 12382
       },
       {
         "date": "2026-12-25",
@@ -1885,10 +1885,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 17,
+        "highlights": 28,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1798088052
+        "sort": 1798104753
       },
       {
         "id": "847310",
@@ -2180,6 +2180,94 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他相信总有一天，命运也会把报应之剑高悬于现在得意忘形之徒的头上。",
+        "original": "",
+        "chapter": "第五十一章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "把黑夜留给鬼魅吧，白天应该是属于人的……",
+        "original": "",
+        "chapter": "第四十三章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "我不是为了扬名天下或挖金子发财。不知为什么，我心里和身上攒着一种劲，希望自己扛着很重的东西，在一个不为人所知的地方，不断头地走啊走……或者什么地方失火了，没人敢去救，让我冲进去，哪怕当下烧死都可以……",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "满嘴说的都是吃；肩膀上搭着个褡裢，在石圪节街上瞅着买个便宜猪娃；为几根柴火或者一颗鸡蛋，和邻居打得头破血流。牙也不刷，书都扯着糊了粮食囤……",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "肯定会的！我还从没回去看大爹大妈呢！再说，就是没他们，我也会去看你的！你要是到县城来，也一定要来找我！行不行？​”",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "别了，无忧无虑的少年时代……",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "命运啊，多么无情！这不是婚礼，而是她青春的葬礼……",
+        "original": "",
+        "chapter": "第四十章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "但是两个家庭贫富的差别，就把两个相爱的人隔在了两个世界。他们是不得已，才各自找了自己的归宿。人生啊，有多少悲哀与辛酸！",
+        "original": "",
+        "chapter": "第四十章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "一年半是漫长的。他在这期间忍饥、忍辱、忍冻，心中留下数不清的痛苦记忆。",
+        "original": "",
+        "chapter": "第三十七章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "这是一次怀旧而伤感的出游，也是对那已被埋葬的爱情梦想的祭奠。",
+        "original": "",
+        "chapter": "第三十五章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人们宁愿去关心一个蹩脚电影演员的吃喝拉撒和鸡毛蒜皮，而不愿了解一个普通人波涛汹涌的内心世界……",
+        "original": "",
+        "chapter": "第三十五章",
+        "date": "2026-12-24"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3549,9 +3637,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1405,
+    "total_highlights": 1416,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-24T14:43:27+08:00"
+  "updated_at": "2026-12-24T22:24:18+08:00"
 }
