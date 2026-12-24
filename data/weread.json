@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 4153,
-      "reading_days": 3,
-      "daily_average_seconds": 1038,
+      "total_seconds": 10932,
+      "reading_days": 4,
+      "daily_average_seconds": 2733,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 4153
+          "seconds": 10932
         }
       ],
       "trend": [
@@ -28,14 +28,19 @@
           "date": "2026-12-23",
           "label": "12-23",
           "seconds": 2735
+        },
+        {
+          "date": "2026-12-24",
+          "label": "12-24",
+          "seconds": 6779
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 129826,
-      "reading_days": 23,
-      "daily_average_seconds": 5409,
+      "total_seconds": 136605,
+      "reading_days": 24,
+      "daily_average_seconds": 5691,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -48,14 +53,14 @@
           "seconds": 58533
         },
         {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 10932
+        },
+        {
           "title": "夜晚的潜水艇",
           "author": "陈春成",
           "seconds": 7897
-        },
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 4153
         }
       ],
       "trend": [
@@ -173,14 +178,19 @@
           "date": "2026-12-23",
           "label": "12-23",
           "seconds": 2735
+        },
+        {
+          "date": "2026-12-24",
+          "label": "12-24",
+          "seconds": 6779
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 427447,
-      "reading_days": 94,
-      "daily_average_seconds": 1193,
+      "total_seconds": 434226,
+      "reading_days": 95,
+      "daily_average_seconds": 1212,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -292,14 +302,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 129826
+          "seconds": 136605
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 427610,
-      "reading_days": 95,
+      "total_seconds": 434389,
+      "reading_days": 96,
       "daily_average_seconds": null,
       "books": [
         {
@@ -397,7 +407,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 427447
+          "seconds": 434226
         }
       ]
     }
@@ -1836,7 +1846,7 @@
       },
       {
         "date": "2026-12-24",
-        "seconds": 0
+        "seconds": 6779
       },
       {
         "date": "2026-12-25",
@@ -1875,10 +1885,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 4,
+        "highlights": 17,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1797995323
+        "sort": 1798088052
       },
       {
         "id": "847310",
@@ -2170,6 +2180,110 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "在米家镇的青石板街上，秀莲深情地对他说：“两个人只要合心，又不在几件衣服上！我知道你们家光景不好，这钱肯定是你借人家的。何必这样呢？借下钱，咱们结婚后还要给人家还……”",
+        "original": "",
+        "chapter": "第三十一章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "孙玉厚坐在这里，心里忍不住感慨万端：十五年前，他为弟弟的婚事，就是这样难肠地到别人门上去借钱。十五年后的今天，他又为儿子的婚事来向别人借钱了。庄稼人的生活啊，什么时候才能有个改变呢？",
+        "original": "",
+        "chapter": "第三十章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "快乐和苦恼在他心中像两条纠缠在一起的绳索，乱翻翻地找不见各自的头绪。",
+        "original": "",
+        "chapter": "第二十九章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "再没有比金波更可爱的人了！他会忠诚而精明地为朋友着想，总是在最关键的时候，给你最周到的帮助。",
+        "original": "",
+        "chapter": "第二十五章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "孙少平已经隐约地认识到，一个人要活得有意思，不仅是吃好的和穿好的，还应该具备许许多多他现在也不能全部说清楚的东西。",
+        "original": "",
+        "chapter": "第二十五章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他站在山顶上，望着县城的方向，两只手抓着自己的胸口。他面对黄昏中连绵不断的群山，热泪在脸颊上刷刷地流淌着。原谅我吧，润叶！我将要远足他乡，去寻找一个陌生的姑娘。别了，我亲爱的人……",
+        "original": "",
+        "chapter": "第二十四章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "一切都毫无办法。对于一个普通人来说，只好听命于生活的裁决。这不是宿命，而是无法超越客观条件。在这个世界上，不是所有合理的和美好的都能按照自己的愿望存在或者实现。",
+        "original": "",
+        "chapter": "第二十四章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "不，他应该像往常一样，精神抖擞地跳上这辆生活的马车，坐在驾辕的位置上，绷紧全身的肌肉和神经，吆喝着，呐喊着，继续走向前去。如果他垮了，说不定人仰马翻，一切都完了……",
+        "original": "",
+        "chapter": "第二十三章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "不要这样，亲爱的人！让我们还是像过去那样友爱。我会永远在心间保持对你的温暖的感情，并且像爱妹妹、爱姐姐、爱母亲一样热爱你。原谅我吧……",
+        "original": "",
+        "chapter": "第二十章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "在最平常的事情中都可以显示出一个人人格的伟大来！",
+        "original": "",
+        "chapter": "第十八章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他现在认识到，他是一个普普通通的人，应该按照普通人的条件正正常常的生活，而不要做太多的非分之想。当然，普通并不等于庸俗。他也许一辈子就是个普通人，但他要做一个不平庸的人。",
+        "original": "",
+        "chapter": "第十八章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "原谅他吧！想想我们在十七八岁的时候，也许都有过类似他这样的经历。这是人生的一个火山活跃期，熔岩奔突，炽流横溢，在每一个感情的缝隙中，随时都可能咝咝地冒烟和喷火！",
+        "original": "",
+        "chapter": "第十八章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他常想，读书多，想的事多，苦恼自然也就多。还不如像他岳父一样，不读书，不看报，心里不搁多少事；退休以后，再养一只猫，种几棵庄稼……他忍不住笑了：他真正要是那样，恐怕又一天也活不下去了……",
+        "original": "",
+        "chapter": "第十三章",
+        "date": "2026-12-24"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3435,9 +3549,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1392,
+    "total_highlights": 1405,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-24T07:30:38+08:00"
+  "updated_at": "2026-12-24T14:43:27+08:00"
 }
