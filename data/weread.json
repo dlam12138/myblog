@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 16535,
+      "total_seconds": 19486,
       "reading_days": 4,
-      "daily_average_seconds": 4133,
+      "daily_average_seconds": 3897,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 16535
+          "seconds": 19486
         }
       ],
       "trend": [
@@ -32,15 +32,15 @@
         {
           "date": "2026-12-24",
           "label": "12-24",
-          "seconds": 12382
+          "seconds": 15333
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 142208,
+      "total_seconds": 145159,
       "reading_days": 24,
-      "daily_average_seconds": 5925,
+      "daily_average_seconds": 5806,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -55,7 +55,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 16535
+          "seconds": 19486
         },
         {
           "title": "夜晚的潜水艇",
@@ -182,15 +182,15 @@
         {
           "date": "2026-12-24",
           "label": "12-24",
-          "seconds": 12382
+          "seconds": 15333
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 439829,
+      "total_seconds": 442780,
       "reading_days": 95,
-      "daily_average_seconds": 1228,
+      "daily_average_seconds": 1233,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -215,7 +215,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 16535
+          "seconds": 19486
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -302,13 +302,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 142208
+          "seconds": 145159
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 439992,
+      "total_seconds": 442943,
       "reading_days": 96,
       "daily_average_seconds": null,
       "books": [
@@ -335,7 +335,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 16535
+          "seconds": 19486
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -407,14 +407,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 439829
+          "seconds": 442780
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-24",
+    "through": "2026-12-25",
     "days": [
       {
         "date": "2026-01-01",
@@ -1846,11 +1846,11 @@
       },
       {
         "date": "2026-12-24",
-        "seconds": 12382
+        "seconds": 15333
       },
       {
         "date": "2026-12-25",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-26",
@@ -1885,10 +1885,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 28,
+        "highlights": 33,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1798104753
+        "sort": 1798125558
       },
       {
         "id": "847310",
@@ -2180,6 +2180,46 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "中国人把多少心思和精力都投入到了这种可怕的损耗之中……",
+        "original": "",
+        "chapter": "第四章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "现在，孙少安更加痛切地感到，这光景日月过得太恓惶了！儿子来到这个世界上，他作为父亲，能给予他什么呢？别说让他享福了，连口饭都不能给他吃饱！这算什么父亲啊……",
+        "original": "",
+        "chapter": "第五十三章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "一方面，他摆脱不了农村的影响；另一方面，他又不愿受农村的局限。因而不可避免地表现出既不纯粹是农村的状态，又非纯粹的城市型状态。",
+        "original": "",
+        "chapter": "第五十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "在一个人的思想还没有强大到自己能完全把握自己的时候，就需要在精神上依托另一个比自己更强的人。",
+        "original": "",
+        "chapter": "第五十二章",
+        "date": "2026-12-24"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "活在这世界上，有人爱你，这总不是一件坏事。",
+        "original": "",
+        "chapter": "第五十二章",
+        "date": "2026-12-24"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3637,9 +3677,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1416,
+    "total_highlights": 1421,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-24T22:24:18+08:00"
+  "updated_at": "2026-12-25T07:15:16+08:00"
 }
