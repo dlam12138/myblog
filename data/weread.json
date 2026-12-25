@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 22684,
+      "total_seconds": 30474,
       "reading_days": 5,
-      "daily_average_seconds": 4536,
+      "daily_average_seconds": 5079,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 22684
+          "seconds": 30474
         }
       ],
       "trend": [
@@ -37,15 +37,15 @@
         {
           "date": "2026-12-25",
           "label": "12-25",
-          "seconds": 3198
+          "seconds": 10988
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 148357,
+      "total_seconds": 156147,
       "reading_days": 25,
-      "daily_average_seconds": 5934,
+      "daily_average_seconds": 6005,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -60,7 +60,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 22684
+          "seconds": 30474
         },
         {
           "title": "夜晚的潜水艇",
@@ -192,15 +192,15 @@
         {
           "date": "2026-12-25",
           "label": "12-25",
-          "seconds": 3198
+          "seconds": 10988
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 445978,
+      "total_seconds": 453768,
       "reading_days": 96,
-      "daily_average_seconds": 1242,
+      "daily_average_seconds": 1260,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -225,7 +225,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 22684
+          "seconds": 30474
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -312,13 +312,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 148357
+          "seconds": 156147
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 446141,
+      "total_seconds": 453931,
       "reading_days": 97,
       "daily_average_seconds": null,
       "books": [
@@ -345,7 +345,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 22684
+          "seconds": 30474
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -417,14 +417,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 445978
+          "seconds": 453768
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-25",
+    "through": "2026-12-26",
     "days": [
       {
         "date": "2026-01-01",
@@ -1860,11 +1860,11 @@
       },
       {
         "date": "2026-12-25",
-        "seconds": 3198
+        "seconds": 10988
       },
       {
         "date": "2026-12-26",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-27",
@@ -1895,10 +1895,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 38,
+        "highlights": 49,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1798176087
+        "sort": 1798212236
       },
       {
         "id": "847310",
@@ -2190,6 +2190,94 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人的生命力正是在这样的煎熬中才强大起来的。",
+        "original": "",
+        "chapter": "第五十三章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "爱情啊，无论是橄榄还是黄连，得先自己一个人嚼一嚼！",
+        "original": "",
+        "chapter": "第五十三章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "哪怕他今生一世黯淡无光，可他在自己生命的历程中，仍然还有值得骄傲和怀恋的东西啊！而不至于像一些可怜的乡下人，老了的时候，坐在冬日里冰凉的土炕上，可以回忆和夸耀的仅仅是自己年轻时的饭量和力气……",
+        "original": "",
+        "chapter": "第五十二章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "首先要自强自立，勇敢地面对我们不熟悉的世界。不要怕苦难！如果能深刻理解苦难，苦难就会给人带来崇高感。",
+        "original": "",
+        "chapter": "第四十三章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人的一生总应有个觉悟时期（当然也有人终生不悟）​。但这个觉悟时期的早晚，对我们的一生将起决定性的作用。",
+        "original": "",
+        "chapter": "第四十三章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "生活啊，这是为什么？贫穷让人痛苦，可有了钱还为什么让人这么痛苦？",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "什么是人生？人生就是永不休止的奋斗！只有选定了目标并在奋斗中感到自己的努力没有虚掷，这样的生活才是充实的，精神也会永远年轻！",
+        "original": "",
+        "chapter": "第四十二章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "如果我们是善良的，我们就会普遍同情所有人的不幸和苦难。",
+        "original": "",
+        "chapter": "第三十七章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他想叹息，想歌唱，想流泪，尤其想和什么人谈一谈他曾有过的幸福和不幸；以及那早已流逝但永远不能忘却的往事……",
+        "original": "",
+        "chapter": "第三十五章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "但是，和过去不同的是，他已经开始独立地生活，独立地思考，并且选择了一条艰难的奋斗之路。",
+        "original": "",
+        "chapter": "第二十三章",
+        "date": "2026-12-25"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "主要是精神境界很可能被小农意识的汪洋大海所淹没……",
+        "original": "",
+        "chapter": "第二十三章",
+        "date": "2026-12-25"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3727,9 +3815,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1426,
+    "total_highlights": 1437,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-25T14:58:14+08:00"
+  "updated_at": "2026-12-26T03:00:23+08:00"
 }
