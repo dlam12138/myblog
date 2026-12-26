@@ -36,10 +36,14 @@ jobs:
       - name: Read public records
         env:
           FULL_HISTORY: ${{ inputs.full_history == true || github.event.schedule == '17 0 * * *' }}
+          IS_SCHEDULE: ${{ github.event_name == 'schedule' }}
         run: |
           sync_args=()
           if [ "$FULL_HISTORY" = "true" ]; then
             sync_args+=(--full-history)
+          fi
+          if [ "$IS_SCHEDULE" = "true" ]; then
+            sync_args+=(--allow-access-restricted)
           fi
           python scripts/sync_douban.py "${sync_args[@]}"
       - name: Publish only when records change

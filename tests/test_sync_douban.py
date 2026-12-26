@@ -1,4 +1,5 @@
-from io import BytesIO
+import contextlib
+from io import BytesIO, StringIO
 from pathlib import Path
 import sys
 import tempfile
@@ -202,6 +203,72 @@ class DoubanSyncTests(unittest.TestCase):
                     patch.object(sync, "cache_covers", return_value=0):
                 self.assertFalse(sync.synchronize(path, False, 0))
             self.assertEqual(path.read_bytes(), original)
+
+    def test_all_sources_access_restricted_raises_access_restricted_error_and_preserves_archive(self):
+        for statuses in ((403, 403, 403), (429, 403, 403)):
+            with self.subTest(statuses=statuses), tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / "records.yaml"
+                path.write_text(yaml.safe_dump({"douban_user_id": "123", "entries": [movie()]}), encoding="utf-8")
+                original = path.read_bytes()
+                errors = [HTTPError("https://www.douban.com/", code, "Forbidden", {}, None) for code in statuses]
+                with patch.object(sync, "urlopen", side_effect=errors) as urlopen, \
+                        patch.object(sync.time, "sleep") as sleep, patch.object(sync, "cache_covers") as cache_covers:
+                    with self.assertRaises(sync.AccessRestrictedError) as cm:
+                        sync.synchronize(path, False, 0)
+                    self.assertIsInstance(cm.exception, RuntimeError)
+                    self.assertEqual(urlopen.call_count, 3)
+                    sleep.assert_not_called()
+                    cache_covers.assert_not_called()
+                self.assertEqual(path.read_bytes(), original)
+
+    def test_mixed_access_restricted_and_network_error_raises_plain_runtime_error(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "records.yaml"
+            path.write_text(yaml.safe_dump({"douban_user_id": "123", "entries": [movie()]}), encoding="utf-8")
+            side_effects = [
+                URLError("offline"),
+                URLError("offline"),
+                URLError("offline"),
+                HTTPError("https://movie.douban.com/", 403, "Forbidden", {}, None),
+                HTTPError("https://book.douban.com/", 403, "Forbidden", {}, None),
+            ]
+            with patch.object(sync, "urlopen", side_effect=side_effects) as urlopen, \
+                    patch.object(sync.time, "sleep"), patch.object(sync, "cache_covers") as cache_covers:
+                with self.assertRaises(RuntimeError) as cm:
+                    sync.synchronize(path, False, 0)
+                self.assertIs(type(cm.exception), RuntimeError)
+                self.assertEqual(urlopen.call_count, 5)
+                cache_covers.assert_not_called()
+
+    def test_cli_allow_access_restricted_behavior(self):
+        with patch.object(sync, "synchronize", side_effect=sync.AccessRestrictedError("blocked")):
+            stderr = StringIO()
+            with contextlib.redirect_stderr(stderr):
+                self.assertEqual(sync.main([]), 1)
+            self.assertIn("blocked", stderr.getvalue())
+
+            stdout = StringIO()
+            with patch.dict(sync.os.environ, {"GITHUB_ACTIONS": "true"}, clear=False), \
+                    contextlib.redirect_stdout(stdout):
+                self.assertEqual(sync.main(["--allow-access-restricted"]), 0)
+            self.assertEqual(
+                stdout.getvalue().strip(),
+                "::warning title=Douban sync skipped (HTTP 403/429)::blocked",
+            )
+
+            env_without_actions = dict(sync.os.environ)
+            env_without_actions.pop("GITHUB_ACTIONS", None)
+            stderr = StringIO()
+            with patch.dict(sync.os.environ, env_without_actions, clear=True), \
+                    contextlib.redirect_stderr(stderr):
+                self.assertEqual(sync.main(["--allow-access-restricted"]), 0)
+            self.assertIn("Warning: blocked", stderr.getvalue())
+
+        with patch.object(sync, "synchronize", side_effect=RuntimeError("No source was readable")):
+            stderr = StringIO()
+            with contextlib.redirect_stderr(stderr):
+                self.assertEqual(sync.main(["--allow-access-restricted"]), 1)
+            self.assertIn("No source was readable", stderr.getvalue())
 
 
 if __name__ == "__main__":

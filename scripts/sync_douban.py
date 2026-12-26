@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -22,6 +23,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SHANGHAI = timezone(timedelta(hours=8))
 SUBJECT = re.compile(r"^https://(movie|book)\.douban\.com/subject/(\d+)/?(?:\?.*)?$")
 RATINGS = {"很差": 1, "较差": 2, "还行": 3, "推荐": 4, "力荐": 5}
+ACCESS_RESTRICTED_CODES = {403, 429}
+
+
+class AccessRestrictedError(RuntimeError):
+    """All Douban public sources returned HTTP 403/429 access restrictions."""
 
 
 def fetch(url: str, *, referer: str = "", limit: int = 4_000_000, attempts: int = 3) -> bytes:
@@ -268,11 +274,13 @@ def synchronize(path: Path, full: bool, max_covers: int) -> bool:
     existing = before.get("entries", [])
     feed_url = f"https://www.douban.com/feed/people/{user_id}/interests"
     updates, removed, complete, succeeded = [], set(), {}, False
+    errors: list[Exception] = []
     try:
         records, removed = parse_feed(fetch(feed_url))
         updates.extend(records)
         succeeded = True
     except (HTTPError, URLError, TimeoutError, OSError, ValueError, ET.ParseError) as exc:
+        errors.append(exc)
         print(f"RSS unavailable; keeping saved records: {exc}", file=sys.stderr)
     sync = dict(before.get("sync", {}))
     history = dict(sync.get("history_complete", {}))
@@ -290,9 +298,14 @@ def synchronize(path: Path, full: bool, max_covers: int) -> bool:
                 history[kind] = True
             succeeded = True
         except (HTTPError, URLError, TimeoutError, OSError, ValueError) as exc:
+            errors.append(exc)
             history.setdefault(kind, False)
             print(f"{kind} collection unavailable; keeping saved history: {exc}", file=sys.stderr)
     if not succeeded:
+        if errors and all(isinstance(exc, HTTPError) and exc.code in ACCESS_RESTRICTED_CODES for exc in errors):
+            raise AccessRestrictedError(
+                "All Douban public sources returned HTTP 403/429; archive has not been changed"
+            )
         raise RuntimeError("No source was readable; archive has not been changed")
     entries = merge_records(existing, updates, removed, complete)
     downloaded = cache_covers(entries, max_covers)
@@ -314,13 +327,32 @@ def synchronize(path: Path, full: bool, max_covers: int) -> bool:
     return True
 
 
-if __name__ == "__main__":
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full-history", action="store_true", help="Read every accessible collection page")
     parser.add_argument("--max-covers", type=int, default=50)
-    arguments = parser.parse_args()
+    parser.add_argument(
+        "--allow-access-restricted",
+        action="store_true",
+        help="Skip with exit code 0 when all public sources return HTTP 403/429",
+    )
+    arguments = parser.parse_args(argv)
     try:
         synchronize(ROOT / "data/records.yaml", arguments.full_history, arguments.max_covers)
+    except AccessRestrictedError as exc:
+        if arguments.allow_access_restricted:
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                print(f"::warning title=Douban sync skipped (HTTP 403/429)::{exc}")
+            else:
+                print(f"Warning: {exc}", file=sys.stderr)
+            return 0
+        print(f"Douban sync failed: {exc}", file=sys.stderr)
+        return 1
     except Exception as exc:
         print(f"Douban sync failed: {exc}", file=sys.stderr)
-        sys.exit(1)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
