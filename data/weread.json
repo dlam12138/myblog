@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 30474,
-      "reading_days": 5,
-      "daily_average_seconds": 5079,
+      "total_seconds": 40123,
+      "reading_days": 6,
+      "daily_average_seconds": 6687,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 30474
+          "seconds": 40123
         }
       ],
       "trend": [
@@ -38,14 +38,19 @@
           "date": "2026-12-25",
           "label": "12-25",
           "seconds": 10988
+        },
+        {
+          "date": "2026-12-26",
+          "label": "12-26",
+          "seconds": 9649
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 156147,
-      "reading_days": 25,
-      "daily_average_seconds": 6005,
+      "total_seconds": 165796,
+      "reading_days": 26,
+      "daily_average_seconds": 6376,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -60,7 +65,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 30474
+          "seconds": 40123
         },
         {
           "title": "夜晚的潜水艇",
@@ -193,14 +198,19 @@
           "date": "2026-12-25",
           "label": "12-25",
           "seconds": 10988
+        },
+        {
+          "date": "2026-12-26",
+          "label": "12-26",
+          "seconds": 9649
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 453768,
-      "reading_days": 96,
-      "daily_average_seconds": 1260,
+      "total_seconds": 463417,
+      "reading_days": 97,
+      "daily_average_seconds": 1287,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -218,14 +228,14 @@
           "seconds": 41340
         },
         {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 40123
+        },
+        {
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 32267
-        },
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 30474
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -312,14 +322,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 156147
+          "seconds": 165796
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 453931,
-      "reading_days": 97,
+      "total_seconds": 463580,
+      "reading_days": 98,
       "daily_average_seconds": null,
       "books": [
         {
@@ -338,14 +348,14 @@
           "seconds": 41340
         },
         {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 40123
+        },
+        {
           "title": "1Q84",
           "author": "[日]村上春树",
           "seconds": 32267
-        },
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 30474
         },
         {
           "title": "你当像鸟飞往你的山（超越《成为》的年度好书！比尔·盖茨年度选书，美亚top1,登顶《纽约时报》畅销榜80周！）",
@@ -417,7 +427,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 453768
+          "seconds": 463417
         }
       ]
     }
@@ -1864,7 +1874,7 @@
       },
       {
         "date": "2026-12-26",
-        "seconds": 0
+        "seconds": 9649
       },
       {
         "date": "2026-12-27",
@@ -1895,10 +1905,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 49,
+        "highlights": 62,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1798212236
+        "sort": 1798263251
       },
       {
         "id": "847310",
@@ -2190,6 +2200,110 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "某些生命达到了高度完美，精神就不再需要物质肉体，就好像是生活在纯粹的精神世界。",
+        "original": "",
+        "chapter": "第三十六章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "坚冰打碎，一河水全开了！",
+        "original": "",
+        "chapter": "第三十五章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "指针没有在那一时刻停留。时间继续走向前去，永远也不再返回到它经过的地方了……",
+        "original": "",
+        "chapter": "第三十三章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "你有没有决心为他（她）而付出自己的最大牺牲，这是衡量是不是真正爱情的标准，否则就是被自己的感情所欺骗……",
+        "original": "",
+        "chapter": "第三十三章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "在最后一瞬间，她眼前只闪过孙少平的面影，并伸出一只手，似乎要抓住她亲爱人的手，接着就在洪水中消失了……",
+        "original": "",
+        "chapter": "第三十一章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "爱情，应该真正建立在现实生活坚实的基础上，否则，它就是在活生生的生活之树上盛开的一朵不结果实的花……",
+        "original": "",
+        "chapter": "第二十七章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人哪，活着是这么的苦！一旦你从幸福的彼岸被抛到苦难的此岸，你真是处处走投无路；而现在你才知道，在天堂与地狱之间原本也只有一步之遥！",
+        "original": "",
+        "chapter": "第二十六章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人本身就是自私的，可我却真诚地相信人，真是咎由自取！",
+        "original": "",
+        "chapter": "第二十六章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "生活就是如此。难道自己吃苦，就妒忌别人的幸福？",
+        "original": "",
+        "chapter": "第十九章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "他知道，人的痛苦只能在生活和劳动中慢慢消磨掉。劳动，在这样的时候不仅仅是生活的要求，而且是自身的需要。没有什么灵丹妙药比得上劳动更能医治人的精神创伤了。少平对此已经有过极为深刻的体会。",
+        "original": "",
+        "chapter": "第十八章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "当一个人集中地凝视着自己的不幸时，他就很难想象别人的苦难。",
+        "original": "",
+        "chapter": "第十六章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "晓霞在和别人说话时，却用筷子不断给他往小碟里夹菜。在这样的场合，少平心中涌上许多难言的滋味。骄傲？自卑？高兴？屈辱？也许这些心绪都有一点……",
+        "original": "",
+        "chapter": "第九章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "这和风水屁不相干，也不是他们个人有多大能耐；如果世事不变化，他孙少安还是当年的孙少安！",
+        "original": "",
+        "chapter": "第六章",
+        "date": "2026-12-26"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3815,9 +3929,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1437,
+    "total_highlights": 1450,
     "total_thoughts": 16,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-26T03:00:23+08:00"
+  "updated_at": "2026-12-26T14:40:05+08:00"
 }
