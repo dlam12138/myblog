@@ -1,6 +1,16 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:1292001
+  source: douban
+  type: movie
+  title: 海上钢琴师
+  url: https://movie.douban.com/subject/1292001/
+  date: '2026-12-26'
+  rating: 3
+  cover_url: https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2914698334.jpg
+  cover: /images/records/douban-movie-1292001.jpg
+  cover_version: 2
 - id: douban:movie:1828115
   source: douban
   type: movie
@@ -1728,6 +1738,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-12-23T13:58:41+08:00'
+  updated_at: '2026-12-26T19:57:45+08:00'
   collection_totals:
-    movie: 162
+    movie: 163
