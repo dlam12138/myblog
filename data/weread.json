@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-21",
-      "total_seconds": 40123,
+      "total_seconds": 44012,
       "reading_days": 6,
-      "daily_average_seconds": 6687,
+      "daily_average_seconds": 7335,
       "books": [
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 40123
+          "seconds": 44012
         }
       ],
       "trend": [
@@ -42,15 +42,15 @@
         {
           "date": "2026-12-26",
           "label": "12-26",
-          "seconds": 9649
+          "seconds": 13538
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 165796,
+      "total_seconds": 169685,
       "reading_days": 26,
-      "daily_average_seconds": 6376,
+      "daily_average_seconds": 6526,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -65,7 +65,7 @@
         {
           "title": "平凡的世界（全三册）",
           "author": "路遥",
-          "seconds": 40123
+          "seconds": 44012
         },
         {
           "title": "夜晚的潜水艇",
@@ -202,15 +202,15 @@
         {
           "date": "2026-12-26",
           "label": "12-26",
-          "seconds": 9649
+          "seconds": 13538
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 463417,
+      "total_seconds": 467306,
       "reading_days": 97,
-      "daily_average_seconds": 1287,
+      "daily_average_seconds": 1298,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -223,14 +223,14 @@
           "seconds": 58537
         },
         {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 44012
+        },
+        {
           "title": "三体",
           "author": "刘慈欣",
           "seconds": 41340
-        },
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 40123
         },
         {
           "title": "1Q84",
@@ -322,13 +322,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 165796
+          "seconds": 169685
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 463580,
+      "total_seconds": 467469,
       "reading_days": 98,
       "daily_average_seconds": null,
       "books": [
@@ -343,14 +343,14 @@
           "seconds": 58537
         },
         {
+          "title": "平凡的世界（全三册）",
+          "author": "路遥",
+          "seconds": 44012
+        },
+        {
           "title": "三体",
           "author": "刘慈欣",
           "seconds": 41340
-        },
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 40123
         },
         {
           "title": "1Q84",
@@ -427,7 +427,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 463417
+          "seconds": 467306
         }
       ]
     }
@@ -1874,7 +1874,7 @@
       },
       {
         "date": "2026-12-26",
-        "seconds": 9649
+        "seconds": 13538
       },
       {
         "date": "2026-12-27",
@@ -1905,10 +1905,10 @@
         "title": "平凡的世界（全三册）",
         "author": "路遥",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/yuewen_24965201/t6_yuewen_249652011682413401.jpg",
-        "highlights": 62,
-        "thoughts": 0,
+        "highlights": 64,
+        "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1798263251
+        "sort": 1798283245
       },
       {
         "id": "847310",
@@ -2200,6 +2200,22 @@
       "3300061198"
     ],
     "entries": [
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "青年，青年！无论受怎样的挫折和打击，都要咬着牙关挺住，因为你们完全有机会重建生活；只要不灰心丧气，每一次挫折就只不过是通往新境界的一块普通的绊脚石，而绝不会置人于死命。人啊，忍、韧、仁……",
+        "original": "",
+        "chapter": "第四十三章",
+        "date": "2026-12-26"
+      },
+      {
+        "book_id": "24965201",
+        "kind": "highlight",
+        "text": "人啊！很难仅仅用男欢女悦来说明我们生命大地的富饶与贫瘠……",
+        "original": "",
+        "chapter": "第四十三章",
+        "date": "2026-12-26"
+      },
       {
         "book_id": "24965201",
         "kind": "highlight",
@@ -3929,9 +3945,9 @@
         "date": "2026-11-23"
       }
     ],
-    "total_highlights": 1450,
-    "total_thoughts": 16,
+    "total_highlights": 1452,
+    "total_thoughts": 17,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-26T14:40:05+08:00"
+  "updated_at": "2026-12-26T21:43:59+08:00"
 }
