@@ -2,65 +2,18 @@
   "schema_version": 2,
   "periods": {
     "weekly": {
-      "period": "2026-12-21",
-      "total_seconds": 44685,
-      "reading_days": 7,
-      "daily_average_seconds": 6383,
-      "books": [
-        {
-          "title": "平凡的世界（全三册）",
-          "author": "路遥",
-          "seconds": 44012
-        },
-        {
-          "title": "第七天",
-          "author": "余华",
-          "seconds": 673
-        }
-      ],
-      "trend": [
-        {
-          "date": "2026-12-21",
-          "label": "12-21",
-          "seconds": 96
-        },
-        {
-          "date": "2026-12-22",
-          "label": "12-22",
-          "seconds": 1322
-        },
-        {
-          "date": "2026-12-23",
-          "label": "12-23",
-          "seconds": 2735
-        },
-        {
-          "date": "2026-12-24",
-          "label": "12-24",
-          "seconds": 15333
-        },
-        {
-          "date": "2026-12-25",
-          "label": "12-25",
-          "seconds": 10988
-        },
-        {
-          "date": "2026-12-26",
-          "label": "12-26",
-          "seconds": 13538
-        },
-        {
-          "date": "2026-12-27",
-          "label": "12-27",
-          "seconds": 673
-        }
-      ]
+      "period": "2026-12-28",
+      "total_seconds": 0,
+      "reading_days": 0,
+      "daily_average_seconds": 0,
+      "books": [],
+      "trend": []
     },
     "monthly": {
       "period": "2026-12",
       "total_seconds": 170358,
       "reading_days": 27,
-      "daily_average_seconds": 6309,
+      "daily_average_seconds": 6084,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -230,7 +183,7 @@
       "period": "2026",
       "total_seconds": 467979,
       "reading_days": 98,
-      "daily_average_seconds": 1296,
+      "daily_average_seconds": 1292,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -454,7 +407,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-27",
+    "through": "2026-12-28",
     "days": [
       {
         "date": "2026-01-01",
@@ -1902,7 +1855,7 @@
       },
       {
         "date": "2026-12-28",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-29",
@@ -3747,5 +3700,5 @@
     "total_thoughts": 17,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-27T14:34:41+08:00"
+  "updated_at": "2026-12-28T06:39:27+08:00"
 }
