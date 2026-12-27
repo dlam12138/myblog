@@ -1,6 +1,16 @@
 douban_user_id: '252607676'
 profile_url: https://www.douban.com/people/252607676/
 entries:
+- id: douban:movie:10748120
+  source: douban
+  type: movie
+  title: 真探 第一季
+  url: https://movie.douban.com/subject/10748120/
+  date: '2026-12-27'
+  rating: 4
+  cover_url: https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2161543367.jpg
+  cover: /images/records/douban-movie-10748120.jpg
+  cover_version: 2
 - id: douban:movie:1292001
   source: douban
   type: movie
@@ -1738,6 +1748,6 @@ sync:
   history_complete:
     movie: false
     book: false
-  updated_at: '2026-12-26T19:57:45+08:00'
+  updated_at: '2026-12-27T21:23:58+08:00'
   collection_totals:
-    movie: 163
+    movie: 164
