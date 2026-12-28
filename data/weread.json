@@ -5,7 +5,7 @@
       "period": "2026-12-28",
       "total_seconds": 721,
       "reading_days": 1,
-      "daily_average_seconds": 721,
+      "daily_average_seconds": 360,
       "books": [
         {
           "title": "第七天",
@@ -25,7 +25,7 @@
       "period": "2026-12",
       "total_seconds": 171079,
       "reading_days": 28,
-      "daily_average_seconds": 6109,
+      "daily_average_seconds": 5899,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -200,7 +200,7 @@
       "period": "2026",
       "total_seconds": 468700,
       "reading_days": 99,
-      "daily_average_seconds": 1294,
+      "daily_average_seconds": 1291,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -424,7 +424,7 @@
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-28",
+    "through": "2026-12-29",
     "days": [
       {
         "date": "2026-01-01",
@@ -1876,7 +1876,7 @@
       },
       {
         "date": "2026-12-29",
-        "seconds": null
+        "seconds": 0
       },
       {
         "date": "2026-12-30",
@@ -3749,5 +3749,5 @@
     "total_thoughts": 17,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-28T15:24:34+08:00"
+  "updated_at": "2026-12-29T06:59:07+08:00"
 }
