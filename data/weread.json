@@ -3,17 +3,29 @@
   "periods": {
     "weekly": {
       "period": "2026-12-28",
-      "total_seconds": 0,
-      "reading_days": 0,
-      "daily_average_seconds": 0,
-      "books": [],
-      "trend": []
+      "total_seconds": 721,
+      "reading_days": 1,
+      "daily_average_seconds": 721,
+      "books": [
+        {
+          "title": "第七天",
+          "author": "余华",
+          "seconds": 721
+        }
+      ],
+      "trend": [
+        {
+          "date": "2026-12-28",
+          "label": "12-28",
+          "seconds": 721
+        }
+      ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 170358,
-      "reading_days": 27,
-      "daily_average_seconds": 6084,
+      "total_seconds": 171079,
+      "reading_days": 28,
+      "daily_average_seconds": 6109,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -38,7 +50,7 @@
         {
           "title": "第七天",
           "author": "余华",
-          "seconds": 673
+          "seconds": 1394
         }
       ],
       "trend": [
@@ -176,14 +188,19 @@
           "date": "2026-12-27",
           "label": "12-27",
           "seconds": 673
+        },
+        {
+          "date": "2026-12-28",
+          "label": "12-28",
+          "seconds": 721
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 467979,
-      "reading_days": 98,
-      "daily_average_seconds": 1292,
+      "total_seconds": 468700,
+      "reading_days": 99,
+      "daily_average_seconds": 1294,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -295,14 +312,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 170358
+          "seconds": 171079
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 468142,
-      "reading_days": 99,
+      "total_seconds": 468863,
+      "reading_days": 100,
       "daily_average_seconds": null,
       "books": [
         {
@@ -400,7 +417,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 467979
+          "seconds": 468700
         }
       ]
     }
@@ -1855,7 +1872,7 @@
       },
       {
         "date": "2026-12-28",
-        "seconds": 0
+        "seconds": 721
       },
       {
         "date": "2026-12-29",
@@ -1878,10 +1895,10 @@
         "title": "第七天",
         "author": "余华",
         "cover": "https://cdn.weread.qq.com/weread/cover/71/yuewen_728774/t6_yuewen_7287741682413408.jpg",
-        "highlights": 1,
+        "highlights": 5,
         "thoughts": 0,
         "bookmarks": 0,
-        "sort": 1798341393
+        "sort": 1798430170
       },
       {
         "id": "24965201",
@@ -2183,6 +2200,38 @@
       "24989207"
     ],
     "entries": [
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "他在公司工作五年，可是对他来说公司里的同事与大街上的陌生人没有什么两样。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-28"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我的悲伤还来不及出发，就已经到站下车。",
+        "original": "",
+        "chapter": "第一天",
+        "date": "2026-12-28"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "这个男子扭过头来对我说：“他们说的话，我连标点符号都不信。”",
+        "original": "",
+        "chapter": "第一天",
+        "date": "2026-12-28"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "那七八个砸了市政府门窗的人一路小跑过来，他们向站在我前面的两个警察点点头后跳上面包车，面包车疾驶而去时，我看清这是一辆没有牌照的面包车。",
+        "original": "",
+        "chapter": "第一天",
+        "date": "2026-12-28"
+      },
       {
         "book_id": "728774",
         "kind": "highlight",
@@ -3696,9 +3745,9 @@
         "date": "2026-11-27"
       }
     ],
-    "total_highlights": 1453,
+    "total_highlights": 1457,
     "total_thoughts": 17,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-28T06:39:27+08:00"
+  "updated_at": "2026-12-28T15:24:34+08:00"
 }
