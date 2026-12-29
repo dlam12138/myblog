@@ -3,29 +3,34 @@
   "periods": {
     "weekly": {
       "period": "2026-12-28",
-      "total_seconds": 721,
-      "reading_days": 1,
-      "daily_average_seconds": 360,
+      "total_seconds": 5096,
+      "reading_days": 2,
+      "daily_average_seconds": 2548,
       "books": [
         {
           "title": "第七天",
           "author": "余华",
-          "seconds": 721
+          "seconds": 5090
         }
       ],
       "trend": [
         {
           "date": "2026-12-28",
           "label": "12-28",
-          "seconds": 721
+          "seconds": 727
+        },
+        {
+          "date": "2026-12-29",
+          "label": "12-29",
+          "seconds": 4369
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 171079,
-      "reading_days": 28,
-      "daily_average_seconds": 5899,
+      "total_seconds": 175454,
+      "reading_days": 29,
+      "daily_average_seconds": 6050,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -50,7 +55,7 @@
         {
           "title": "第七天",
           "author": "余华",
-          "seconds": 1394
+          "seconds": 5769
         }
       ],
       "trend": [
@@ -192,15 +197,20 @@
         {
           "date": "2026-12-28",
           "label": "12-28",
-          "seconds": 721
+          "seconds": 727
+        },
+        {
+          "date": "2026-12-29",
+          "label": "12-29",
+          "seconds": 4369
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 468700,
-      "reading_days": 99,
-      "daily_average_seconds": 1291,
+      "total_seconds": 473075,
+      "reading_days": 100,
+      "daily_average_seconds": 1303,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -312,14 +322,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 171079
+          "seconds": 175454
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 468863,
-      "reading_days": 100,
+      "total_seconds": 473238,
+      "reading_days": 101,
       "daily_average_seconds": null,
       "books": [
         {
@@ -417,7 +427,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 468700
+          "seconds": 473075
         }
       ]
     }
@@ -1872,11 +1882,11 @@
       },
       {
         "date": "2026-12-28",
-        "seconds": 721
+        "seconds": 727
       },
       {
         "date": "2026-12-29",
-        "seconds": 0
+        "seconds": 4369
       },
       {
         "date": "2026-12-30",
@@ -1895,10 +1905,10 @@
         "title": "第七天",
         "author": "余华",
         "cover": "https://cdn.weread.qq.com/weread/cover/71/yuewen_728774/t6_yuewen_7287741682413408.jpg",
-        "highlights": 5,
-        "thoughts": 0,
+        "highlights": 19,
+        "thoughts": 1,
         "bookmarks": 0,
-        "sort": 1798430170
+        "sort": 1798516167
       },
       {
         "id": "24965201",
@@ -2200,6 +2210,118 @@
       "24989207"
     ],
     "entries": [
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "“我在这里每天都想见到你，可是我不想这么快就见到你。”",
+        "original": "",
+        "chapter": "第七天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "李月珍的声音暂停在这里。我知道父亲在哪里了，殡仪馆候烧大厅里那个身穿蓝色衣服戴着白手套的人，那个脸上只有骨头没有皮肉的人，那个声音疲惫而又忧伤的人，就是我的父亲。",
+        "original": "",
+        "chapter": "第五天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "“他妈的这还用问吗，这年月不想活的人多了去了。”",
+        "original": "",
+        "chapter": "第四天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "“我不怕死，一点也不怕，我怕的是再也见不到你。”",
+        "original": "",
+        "chapter": "第三天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我在他二十一岁的时候突然闯进他的生活，而且完全挤满他的生活，他本来应有的幸福一点也挤不进来了。当他含辛茹苦把我养育成人，我却不知不觉把他抛弃在站台上。",
+        "original": "",
+        "chapter": "第三天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我乘坐的火车驶离车站时，他站在那里看着离去的火车挥手，虽然站台上有很多人在来去，可是我觉得他是孤单一人站在那里。",
+        "original": "",
+        "chapter": "第三天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我将会是这个家庭冲突和麻烦的导火索。我父亲痛苦不堪，他就像是一条情感湿润的毛巾，我和这位姑娘抓住这条毛巾的两端使劲绞着，直到把里面的情感绞干为止。",
+        "original": "",
+        "chapter": "第三天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我想起小时候曾经拉着父亲的手，想方设法走到月亮底下，可是走了很长的路，月亮和我们的距离一直没有变化。",
+        "original": "",
+        "chapter": "第三天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我心里再次涌上奇怪的感觉，我知道自己和一个熟悉的女人躺在一起，可是她说话的陌生声音让我觉得是和一位素不相识的女人躺在一起。我把这样的感觉告诉她，她说她也有这样的奇怪感觉，她正和一个陌生男人躺在一起。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我和她共同生活的日子里，她悄无声息地改造了我，她在我心里举世无双。在和那些姑娘约会的时候，我总是忍不住将她们和她比较，然后在失望里不能自拔。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "“我仍然爱你。”我说：“我永远爱你。”",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我预感到他们之间谈话的内容发生了变化，我什么都不说，但是心里涌上了阵阵悲哀。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "她是一个能够改变自己命运的人，而我只会在自己的命运里随波逐流。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
+      {
+        "book_id": "728774",
+        "kind": "highlight",
+        "text": "我在情感上的愚钝就像是门窗紧闭的屋子，虽然爱情的脚步在屋前走过去又走过来，我也听到了，可是我觉得那是路过的脚步，那是走向别人的脚步。直到有一天，这个脚步停留在这里，然后门铃响了。",
+        "original": "",
+        "chapter": "第二天",
+        "date": "2026-12-29"
+      },
       {
         "book_id": "728774",
         "kind": "highlight",
@@ -3745,9 +3867,9 @@
         "date": "2026-11-27"
       }
     ],
-    "total_highlights": 1457,
-    "total_thoughts": 17,
+    "total_highlights": 1471,
+    "total_thoughts": 18,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-29T06:59:07+08:00"
+  "updated_at": "2026-12-29T15:40:26+08:00"
 }
