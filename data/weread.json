@@ -3,14 +3,19 @@
   "periods": {
     "weekly": {
       "period": "2026-12-28",
-      "total_seconds": 5243,
+      "total_seconds": 5470,
       "reading_days": 3,
-      "daily_average_seconds": 1747,
+      "daily_average_seconds": 1367,
       "books": [
         {
           "title": "第七天",
           "author": "余华",
           "seconds": 5096
+        },
+        {
+          "title": "Blue",
+          "author": "[日]叶真中显",
+          "seconds": 370
         }
       ],
       "trend": [
@@ -27,15 +32,15 @@
         {
           "date": "2026-12-30",
           "label": "12-30",
-          "seconds": 147
+          "seconds": 374
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 175601,
+      "total_seconds": 175828,
       "reading_days": 30,
-      "daily_average_seconds": 5853,
+      "daily_average_seconds": 5671,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -61,6 +66,11 @@
           "title": "第七天",
           "author": "余华",
           "seconds": 5773
+        },
+        {
+          "title": "Blue",
+          "author": "[日]叶真中显",
+          "seconds": 370
         }
       ],
       "trend": [
@@ -212,15 +222,15 @@
         {
           "date": "2026-12-30",
           "label": "12-30",
-          "seconds": 147
+          "seconds": 374
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 473222,
+      "total_seconds": 473449,
       "reading_days": 101,
-      "daily_average_seconds": 1300,
+      "daily_average_seconds": 1297,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -332,13 +342,13 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 175601
+          "seconds": 175828
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 473385,
+      "total_seconds": 473612,
       "reading_days": 102,
       "daily_average_seconds": null,
       "books": [
@@ -437,14 +447,14 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 473222
+          "seconds": 473449
         }
       ]
     }
   },
   "calendar": {
     "year": 2026,
-    "through": "2026-12-30",
+    "through": "2026-12-31",
     "days": [
       {
         "date": "2026-01-01",
@@ -1900,11 +1910,11 @@
       },
       {
         "date": "2026-12-30",
-        "seconds": 147
+        "seconds": 374
       },
       {
         "date": "2026-12-31",
-        "seconds": null
+        "seconds": 0
       }
     ]
   },
@@ -3881,5 +3891,5 @@
     "total_thoughts": 18,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-30T15:17:29+08:00"
+  "updated_at": "2026-12-31T03:54:26+08:00"
 }
