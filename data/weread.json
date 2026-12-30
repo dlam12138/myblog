@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-28",
-      "total_seconds": 5096,
-      "reading_days": 2,
-      "daily_average_seconds": 1698,
+      "total_seconds": 5243,
+      "reading_days": 3,
+      "daily_average_seconds": 1747,
       "books": [
         {
           "title": "第七天",
           "author": "余华",
-          "seconds": 5090
+          "seconds": 5096
         }
       ],
       "trend": [
@@ -23,14 +23,19 @@
           "date": "2026-12-29",
           "label": "12-29",
           "seconds": 4369
+        },
+        {
+          "date": "2026-12-30",
+          "label": "12-30",
+          "seconds": 147
         }
       ]
     },
     "monthly": {
       "period": "2026-12",
-      "total_seconds": 175454,
-      "reading_days": 29,
-      "daily_average_seconds": 5848,
+      "total_seconds": 175601,
+      "reading_days": 30,
+      "daily_average_seconds": 5853,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -55,7 +60,7 @@
         {
           "title": "第七天",
           "author": "余华",
-          "seconds": 5769
+          "seconds": 5773
         }
       ],
       "trend": [
@@ -203,14 +208,19 @@
           "date": "2026-12-29",
           "label": "12-29",
           "seconds": 4369
+        },
+        {
+          "date": "2026-12-30",
+          "label": "12-30",
+          "seconds": 147
         }
       ]
     },
     "annually": {
       "period": "2026",
-      "total_seconds": 473075,
-      "reading_days": 100,
-      "daily_average_seconds": 1299,
+      "total_seconds": 473222,
+      "reading_days": 101,
+      "daily_average_seconds": 1300,
       "books": [
         {
           "title": "大明王朝1566（全集）",
@@ -322,14 +332,14 @@
         {
           "date": "2026-12-01",
           "label": "12月",
-          "seconds": 175454
+          "seconds": 175601
         }
       ]
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 473238,
-      "reading_days": 101,
+      "total_seconds": 473385,
+      "reading_days": 102,
       "daily_average_seconds": null,
       "books": [
         {
@@ -427,7 +437,7 @@
         {
           "date": "2026-01-01",
           "label": "2026",
-          "seconds": 473075
+          "seconds": 473222
         }
       ]
     }
@@ -1890,7 +1900,7 @@
       },
       {
         "date": "2026-12-30",
-        "seconds": 0
+        "seconds": 147
       },
       {
         "date": "2026-12-31",
@@ -3871,5 +3881,5 @@
     "total_thoughts": 18,
     "total_bookmarks": 1
   },
-  "updated_at": "2026-12-30T04:28:21+08:00"
+  "updated_at": "2026-12-30T15:17:29+08:00"
 }
