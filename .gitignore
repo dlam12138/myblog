@@ -9,5 +9,6 @@
 .env.*
 /头像/
 /摄影/
+/年度总结/
 __pycache__/
 /.superdesign/

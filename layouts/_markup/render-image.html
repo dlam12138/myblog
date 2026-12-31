@@ -1,0 +1,29 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- $img := false -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path -}}
+  {{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+    {{- $img = . -}}
+    {{- $src = .RelPermalink -}}
+    {{- with $u.RawQuery -}}
+      {{- $src = printf "%s?%s" $src . -}}
+    {{- end -}}
+    {{- with $u.Fragment -}}
+      {{- $src = printf "%s#%s" $src . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $defaults := dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy" "decoding" "async" -}}
+{{- if and $img (in (slice "jpeg" "png" "webp" "gif") $img.MediaType.SubType) -}}
+  {{- $ratio := div (float $img.Width) (float $img.Height) -}}
+  {{- $defaults = merge $defaults (dict "width" (printf "%d" $img.Width) "height" (printf "%d" $img.Height) "style" (printf "--img-ratio: %.6f" $ratio)) -}}
+{{- end -}}
+{{- $attributes := merge $defaults .Attributes -}}
+<img
+  {{- range $k, $v := $attributes -}}
+    {{- if $v -}}
+      {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+{{- /**/ -}}
