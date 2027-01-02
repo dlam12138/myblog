@@ -3,14 +3,14 @@
   "periods": {
     "weekly": {
       "period": "2026-12-28",
-      "total_seconds": 11322,
-      "reading_days": 5,
-      "daily_average_seconds": 1887,
+      "total_seconds": 15847,
+      "reading_days": 6,
+      "daily_average_seconds": 2641,
       "books": [
         {
           "title": "Blue",
           "author": "[日]叶真中显",
-          "seconds": 6222
+          "seconds": 10747
         },
         {
           "title": "第七天",
@@ -43,19 +43,24 @@
           "date": "2027-01-01",
           "label": "01-01",
           "seconds": 5651
+        },
+        {
+          "date": "2027-01-02",
+          "label": "01-02",
+          "seconds": 4525
         }
       ]
     },
     "monthly": {
       "period": "2027-01",
-      "total_seconds": 5651,
-      "reading_days": 1,
-      "daily_average_seconds": 2825,
+      "total_seconds": 10176,
+      "reading_days": 2,
+      "daily_average_seconds": 5088,
       "books": [
         {
           "title": "Blue",
           "author": "[日]叶真中显",
-          "seconds": 5651
+          "seconds": 10176
         }
       ],
       "trend": [
@@ -63,26 +68,31 @@
           "date": "2027-01-01",
           "label": "01-01",
           "seconds": 5651
+        },
+        {
+          "date": "2027-01-02",
+          "label": "01-02",
+          "seconds": 4525
         }
       ]
     },
     "annually": {
       "period": "2027",
-      "total_seconds": 5651,
-      "reading_days": 1,
-      "daily_average_seconds": 2825,
+      "total_seconds": 10176,
+      "reading_days": 2,
+      "daily_average_seconds": 5088,
       "books": [
         {
           "title": "Blue",
           "author": "[日]叶真中显",
-          "seconds": 5651
+          "seconds": 10176
         }
       ],
       "trend": [
         {
           "date": "2027-01-01",
           "label": "01月",
-          "seconds": 5651
+          "seconds": 10176
         },
         {
           "date": "2027-02-01",
@@ -143,8 +153,8 @@
     },
     "overall": {
       "period": "overall",
-      "total_seconds": 479464,
-      "reading_days": 104,
+      "total_seconds": 483989,
+      "reading_days": 105,
       "daily_average_seconds": null,
       "books": [
         {
@@ -247,7 +257,7 @@
         {
           "date": "2027-01-01",
           "label": "2027",
-          "seconds": 5651
+          "seconds": 10176
         }
       ]
     }
@@ -262,7 +272,7 @@
       },
       {
         "date": "2027-01-02",
-        "seconds": 0
+        "seconds": 4525
       },
       {
         "date": "2027-01-03",
@@ -3691,5 +3701,5 @@
     "total_thoughts": 18,
     "total_bookmarks": 1
   },
-  "updated_at": "2027-01-02T04:29:51+08:00"
+  "updated_at": "2027-01-02T15:08:39+08:00"
 }
